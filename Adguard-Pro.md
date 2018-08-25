@@ -1,0 +1,74 @@
+# Ứng dụng Adguard Pro
+
+![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/85/7d/d8857d9a-3564-d926-121d-94c552880f93/mzl.svltsiwi.png/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/52/94/a2/5294a266-99c7-558f-3f22-16412432c011/mzl.ydqeltcs.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/d2/77/74/d277744d-1142-5d57-0b9f-35433bcc51b8/mzl.vnvhofii.png/230x0w.jpg)
+
+Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
+
+Lưu ý:
+* Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
+* Hiện tại ứng dụng đã không còn cập nhật do vi phạm quy định của Apple nhưng nhà phát triển sẽ không xóa ứng dụng khỏi AppStore. Thông tin chi tiết xem tại đây https://adguard.com/en/blog/adguard-pro-discontinued/
+* Tuy ứng dụng đã ngừng phát triển nhưng Adguard Pro vẫn chặn quảng cáo bằng VPN rất tốt.
+
+## Hướng dẫn thêm danh sách chặn
+
+Bước 1: Sau khi tải ứng dụng, chọn `Privacy Setting`
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/9737d7c5ed1762ef4e615b916ff097c1.md.jpg)
+
+Bước 2: Chọn `Add Subscription`
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/ec06472aa7b2aca818ce5ca4dbfeac47.md.jpg)
+
+Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://github.com/bigdargon/hostsVN/raw/master/hosts vào trường `URL` và nhấn nút `Done`
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/ec05b5814cce52646197ed2f3674a1c0.md.jpg)
+
+Và đợi một lát để ứng dụng tải tập tin `hosts` vào
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/16d399d85d0dd42048d06fd6d3f64e5f.md.jpg)
+
+Bước 4: Adguard hiện như hình là đã thêm thành công
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/0a171f86d4c5c23586eef628dd84e77e.md.jpg)
+
+## Cấu hình Adguard Pro để chặn theo danh sách đã thêm
+
+Bước 1: Sau đã thêm danh sách vào ứng dụng, bật nút tại dòng `Status` như hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/99ef6e2b0b555c1690a1c36172395ea7.md.jpg)
+
+Bước 2: Chọn `Allow` hoặc `Cho phép` tại popup hiện lên để tiến hành cho phép ứng dụng thêm VPN
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/4b8d41198e344dac65802dd0d19cadfb.md.jpg)
+
+Bước 3: iOS chuyển sang mục VPN để tiến hành thêm VPN, sau khi hoàn tất iOS sẽ chuyển trở về Adguard Pro
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/3b5fde4cae4ecfb0fb3301c8d015979c.md.png)
+
+Bước 4: Sau khi trở về ứng dụng, bật tại mục `Status` như hình là thành công
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/926f0c1b46c1ce5d978599b764895e75.md.jpg)
+
+## Thêm danh sách Adguard đã cài sẵn
+
+Ngoài ra, bạn nên thêm danh sách của Adguard để chặn tốt hơn. Thực hiện như bước 1 và 2 ở như hướng dẫn thêm danh sách chặn.
+
+Bước 3: Chọn `here` được đánh dấu như hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/23a5447bfa4420d5dda689c652f872d3.md.jpg)
+
+Bước 4: Chọn dòng `Adguard SDN filter`
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/39b1f3e08766dd9351333bb70da031ce.md.jpg)
+
+Ứng dụng sẽ tự động điền các mục, chọn `Done` để ứng dụng tải danh sách
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/d8db06ecca8a54640c6138d488b5d486.md.jpg)
+
+Bước 5: Sau khi ứng dụng hoàn tất như hình là đã thêm thành công
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5b61b169f08b18bcf09436f1883ad0.md.jpg)
+
+## Cập nhật danh sách
+
+Nếu iOS có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo bước 1 và chọn `Check for Updates`
