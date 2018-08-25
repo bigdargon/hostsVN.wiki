@@ -33,7 +33,7 @@ Bước 4: Adguard hiện như hình là đã thêm thành công
 
 ## Cấu hình Adguard Pro để chặn theo danh sách đã thêm
 
-Bước 1: Sau đã thêm danh sách vào ứng dụng, bật nút tại dòng `Status` như hình
+Bước 1: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/99ef6e2b0b555c1690a1c36172395ea7.md.jpg)
 
@@ -53,7 +53,7 @@ Bước 4: Sau khi trở về ứng dụng, bật tại mục `Status` như hìn
 
 Ngoài ra, bạn nên thêm danh sách của Adguard để chặn tốt hơn. Thực hiện như bước 1 và 2 ở như hướng dẫn thêm danh sách chặn.
 
-Bước 3: Chọn `here` được đánh dấu như hình
+Bước 3: Chọn `Here` được đánh dấu như hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/23a5447bfa4420d5dda689c652f872d3.md.jpg)
 
@@ -73,4 +73,4 @@ Bước 5: Sau khi ứng dụng hoàn tất như hình là đã thêm thành cô
 
 ## Cập nhật danh sách
 
-Nếu iOS có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo bước 1 và chọn `Check for Updates`
+Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo bước 1 và chọn `Check for Updates`
