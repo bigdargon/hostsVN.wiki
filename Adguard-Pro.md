@@ -69,6 +69,8 @@ Bước 5: Sau khi ứng dụng hoàn tất như hình là đã thêm thành cô
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5b61b169f08b18bcf09436f1883ad0.md.jpg)
 
+> Bạn có thể thêm danh sách chặn khác tùy ý nhưng thêm quá nhiều sẽ gây tràn bộ nhớ dẫn đến VPN bị lỗi liên tục. Theo kinh nghiệm sử dụng của mình thêm 2 địa chỉ như trên là chặn ổn định.
+
 ## Cập nhật danh sách
 
 Nếu iOS có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo bước 1 và chọn `Check for Updates`
