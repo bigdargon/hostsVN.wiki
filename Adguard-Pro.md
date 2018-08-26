@@ -1,8 +1,8 @@
-# Ứng dụng Adguard Pro
-
-![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/85/7d/d8857d9a-3564-d926-121d-94c552880f93/mzl.svltsiwi.png/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/52/94/a2/5294a266-99c7-558f-3f22-16412432c011/mzl.ydqeltcs.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/d2/77/74/d277744d-1142-5d57-0b9f-35433bcc51b8/mzl.vnvhofii.png/230x0w.jpg)
+# Ứng dụng Adguard Pro v2
 
 Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
+
+![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/85/7d/d8857d9a-3564-d926-121d-94c552880f93/mzl.svltsiwi.png/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/52/94/a2/5294a266-99c7-558f-3f22-16412432c011/mzl.ydqeltcs.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/d2/77/74/d277744d-1142-5d57-0b9f-35433bcc51b8/mzl.vnvhofii.png/230x0w.jpg)
 
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
@@ -74,3 +74,7 @@ Bước 5: Sau khi ứng dụng hoàn tất như hình là đã thêm thành cô
 ## Cập nhật danh sách
 
 Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo bước 1 và chọn `Check for Updates`
+
+## Ứng dụng Adguard Pro v1
+
+Một số bạn vẫn còn sử dụng phiên bản cũ v1.2.1 (phiên bản chặn quá mạnh nên Apple đã tuýt còi), bạn copy tên miền từ địa chỉ https://github.com/bigdargon/hostsVN/raw/master/option/domain.txt rồi dán vào mục `Blacklist` là được.
