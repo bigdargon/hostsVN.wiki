@@ -1,0 +1,65 @@
+# Ứng dụng Shadowrocket
+
+Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
+
+![](https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/68/e6/32/68e632e0-6e3f-9299-9c38-6cbe9834fe83/pr_source.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e5/0b/2f/e50b2f00-78d9-8794-9617-51f4fea42971/pr_source.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/ca/68/6e/ca686ea7-5327-6e3c-93ea-88844b3a3ace/pr_source.png/230x0w.jpg)
+
+Lưu ý:
+* Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VNĐ` để tải ứng dụng.
+* Shadowrocket có tính năng tương tự như Surge Pro như kết nối thông qua `Proxy` hay lọc từ khóa tên miền, nhưng giá rẻ hơn rất nhiều.
+* Tính năng lọc `HTTPS` phân giải tên miền sử dụng giao thức https tuy nhiên một số tên miền sẽ gây lỗi trong ứng dụng (vd như ứng dụng `Facebook`) do chứng chỉ không được xác thực. Mặc dù vậy bạn thích vọc phá có thể thử!
+* Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn START để bật trở lại.
+
+## Hướng dẫn thêm cấu hình vào Shadowrocket
+
+Bước 1: Sau khi tải Shadowrocket, tại màn hình chính chọn tab `Config` sau đó chọn `Add Configuration`
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5f1a86dc8498b8f027e4eec42bd9f0.md.jpg)
+
+Bước 2: Dán đường dẫn cấu hình https://github.com/bigdargon/hostsVN/raw/master/option/hostsVN.conf vào popup `Download config form given url...` hiện lên, sau đó nhấn `Download` để ứng dụng thêm tập tin cấu hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/99e6c1bb46215e4d9aa3762a06cff6ef.md.jpg)
+
+Bước 3: Sau khi đã thêm thành công, chọn dòng cấu hình đã thêm
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/af90b94f41b3e8cf9b27adbdc670db48.md.jpg)
+
+Bước 4: Chọn `Use config`
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/7a320967442918fa60c0ad443e15ce21.md.jpg)
+
+Và đợi ứng dụng tải tập tin cấu hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/bba6708fa3aa26072af435a705d1408d.md.jpg)
+
+Bước 5: Sau khi tải tập tin cấu hình hoàn tất, popup `Save Proxy Servers` xuất hiện, bạn phải chọn `Save` để lưu lại. Nếu `Cancel` ở bước này khi bật cấu hình sẽ dẫn đến mất kết nối mạng.
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/5f7bd1473b8638aa7e1abcac6bbd87cb.md.jpg)
+
+Bước 6: Sau khi hoàn tất, tại dòng `hostsVN` có hiện nút màu cam phía trước và dấu tick xanh phía sau là đã thực hiện thành công
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/343dfa1149ea130a604469617d8f2b97.md.jpg)
+
+## Cấu hình Shadowrocket để chặn với cấu hình đã thêm
+
+Bước 7: Trở về tab `Home` tại dòng `Not Connected`, bật lên để tiến hành thêm VPN. Lưu ý, nếu ở `Bước 5` bạn đã chọn lưu proxy thì tại mục `SERVER` sẽ có dòng `hostsVN` như hình, nếu không có bạn thực hiện lại từ `Bước 4` vì nếu không có bật VPN sẽ bị mất kết nối mạng.
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/a2035bed7ac9e3b623d2fc3ef35d7f7d.md.jpg)
+
+Bước 8: Chọn `Allow` hoặc `Cho phép` để chuyển sang màn hình cài đặt VPN
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/132b221aabac6b11eddc860ef0c4a649.md.jpg)
+
+Tiến hành thực hiện theo các hướng dẫn của iOS để thêm VPN
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/264ace1f22a024bfafd03cbaba051c0d.md.png)
+
+Bước 9: Sau khi trở về màn hình chính ứng dụng, bật công tắc tại dòng `Not Connected`. Khi `Not Connected` chuyển thành `hostsVN` là đã thành công
+
+![](https://sv1.uphinhnhanh.com/images/2018/08/25/a13ed3e3b2fbdadb3d11b6277e135f66.md.jpg)
+
+## Cập nhật tập tin cấu hình
+
+> Ứng dụng Shadowrocket không tự động cập nhật tập tin cấu hình, kể cả bạn có bật tính năng chạy nền của iOS. Do đó, bắt buộc bạn phải cập nhật thủ công tập tin cấu hình.
+
+Bạn thực hiện theo các `Bước 4` và `Bước 5` như trên để cập nhật tập tin cấu hình, sau đó trở về tab `Home` tắt và bật lại để cấu hình mới có hiệu lực.
