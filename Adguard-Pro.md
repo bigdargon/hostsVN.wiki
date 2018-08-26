@@ -8,6 +8,7 @@ Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
 * Hiện tại ứng dụng đã không còn cập nhật do vi phạm quy định của Apple nhưng nhà phát triển sẽ không xóa ứng dụng khỏi AppStore. Thông tin chi tiết xem tại đây https://adguard.com/en/blog/adguard-pro-discontinued/
 * Tuy ứng dụng đã ngừng phát triển nhưng Adguard Pro vẫn chặn quảng cáo bằng VPN rất tốt.
+* VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
 ## Hướng dẫn thêm danh sách chặn
 
