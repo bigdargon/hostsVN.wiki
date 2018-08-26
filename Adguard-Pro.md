@@ -34,19 +34,19 @@ Bước 4: Adguard hiện như hình là đã thêm thành công
 
 ## Cấu hình Adguard Pro để chặn theo danh sách đã thêm
 
-Bước 1: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
+Bước 5: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/99ef6e2b0b555c1690a1c36172395ea7.md.jpg)
 
-Bước 2: Chọn `Allow` hoặc `Cho phép` tại popup hiện lên để tiến hành cho phép ứng dụng thêm VPN
+Bước 6: Chọn `Allow` hoặc `Cho phép` tại popup hiện lên để tiến hành cho phép ứng dụng thêm VPN
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/4b8d41198e344dac65802dd0d19cadfb.md.jpg)
 
-Bước 3: iOS chuyển sang mục VPN để tiến hành thêm VPN, sau khi hoàn tất iOS sẽ chuyển trở về Adguard Pro
+Bước 7: iOS chuyển sang mục VPN để tiến hành thêm VPN, sau khi hoàn tất iOS sẽ chuyển trở về Adguard Pro
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3b5fde4cae4ecfb0fb3301c8d015979c.md.png)
 
-Bước 4: Sau khi trở về ứng dụng, bật tại mục `Status` như hình là thành công
+Bước 8: Sau khi trở về ứng dụng, bật tại mục `Status` như hình là thành công
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/926f0c1b46c1ce5d978599b764895e75.md.jpg)
 
@@ -54,11 +54,11 @@ Bước 4: Sau khi trở về ứng dụng, bật tại mục `Status` như hìn
 
 Ngoài ra, bạn nên thêm danh sách của Adguard để chặn tốt hơn. Thực hiện như bước 1 và 2 ở như hướng dẫn thêm danh sách chặn.
 
-Bước 3: Chọn `Here` được đánh dấu như hình
+Bước 9: Chọn `Here` được đánh dấu như hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/23a5447bfa4420d5dda689c652f872d3.md.jpg)
 
-Bước 4: Chọn dòng `Adguard SDN filter`
+Bước 10: Chọn dòng `Adguard SDN filter`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/39b1f3e08766dd9351333bb70da031ce.md.jpg)
 
@@ -66,7 +66,7 @@ Bước 4: Chọn dòng `Adguard SDN filter`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/d8db06ecca8a54640c6138d488b5d486.md.jpg)
 
-Bước 5: Sau khi ứng dụng hoàn tất như hình là đã thêm thành công
+Bước 11: Sau khi ứng dụng hoàn tất như hình là đã thêm thành công
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5b61b169f08b18bcf09436f1883ad0.md.jpg)
 
@@ -74,7 +74,7 @@ Bước 5: Sau khi ứng dụng hoàn tất như hình là đã thêm thành cô
 
 ## Cập nhật danh sách
 
-Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo bước 1 và chọn `Check for Updates`
+Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo `Bước 1` và chọn `Check for Updates`
 
 ## Ứng dụng Adguard Pro v1
 
