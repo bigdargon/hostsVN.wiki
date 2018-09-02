@@ -7,10 +7,10 @@ Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
 * Hiện tại ứng dụng đã không còn cập nhật do vi phạm quy định của Apple nhưng nhà phát triển sẽ không xóa ứng dụng khỏi AppStore. Thông tin chi tiết xem tại đây https://adguard.com/en/blog/adguard-pro-discontinued/
-* Tuy ứng dụng đã ngừng phát triển nhưng Adguard Pro vẫn chặn quảng cáo bằng VPN rất tốt.
+* Tuy ứng dụng đã ngừng phát triển nhưng Adguard Pro vẫn chặn quảng cáo bằng VPN khá tốt.
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
-## Hướng dẫn thêm danh sách chặn
+## Thêm danh sách chặn
 
 Bước 1: Sau khi tải ứng dụng, chọn `Privacy Setting`
 
@@ -32,7 +32,7 @@ Bước 4: Adguard hiện như hình là đã thêm thành công
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/0a171f86d4c5c23586eef628dd84e77e.md.jpg)
 
-## Cấu hình Adguard Pro để chặn theo danh sách đã thêm
+## Bật VPN của Adguard Pro
 
 Bước 5: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
 
@@ -79,3 +79,15 @@ Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụn
 ## Ứng dụng Adguard Pro v1
 
 Một số bạn vẫn còn sử dụng phiên bản cũ v1.2.1 (phiên bản chặn quá mạnh nên Apple đã tuýt còi), bạn copy tên miền từ địa chỉ https://github.com/bigdargon/hostsVN/raw/master/option/domain.txt rồi dán vào mục `Blacklist` là được.
+
+## Báo lỗi
+
+> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
+
+Bước 12: Tại màn hình chính, nhấn vào vị trí được đánh dấu trên hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/11df2f545d1ecd39e3c0a5cf65a478b5.md.jpg)
+
+Bước 13: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adguard Pro và chụp phần log tô màu đỏ như hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/4b705bde11619a3bdf1fc7c70a97a5f1.md.jpg)
