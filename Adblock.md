@@ -6,9 +6,10 @@ Tải ứng dụng: https://itunes.apple.com/app/adblock/id691121579?mt=8
 
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VNĐ` để tải ứng dụng.
+* Khi cập nhật tên miền mới, ứng dụng chỉ thêm mới chứ không xóa những tên miền bị chặn đã xóa (xóa những tên miền chặn nhầm hoặc gây lỗi ứng dụng khác).
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
-## Hướng dẫn thêm danh sách chặn
+## Thêm danh sách chặn
 
 Bước 1: Sau khi tải về và mở ứng dụng, chọn `Setting` để bắt đầu thêm danh sách chặn
 
@@ -36,7 +37,7 @@ Bước 6: Tại màn hình `Setting` chọn `Import DNS rules`
 
 Bước 7: Dán địa chỉ https://github.com/bigdargon/hostsVN/raw/master/hosts vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
 
-* Lưu ý: Nếu bạn muốn chặn thu hồi chứng chỉ của Apple đối với ứng dụng tải ngoài Appstore, bạn sử dụng địa chỉ https://github.com/bigdargon/hostsVN/raw/master/option/hostsVN4iOS
+* Lưu ý: Nếu bạn muốn chặn thu hồi chứng chỉ của Apple đối với ứng dụng tải ngoài Appstore, bạn sử dụng địa chỉ https://github.com/bigdargon/hostsVN/raw/master/option/domain.txt
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3794102f3c9dd876633798158a937651.md.jpg)
 
@@ -50,7 +51,7 @@ Bước 8: Sau khi quá trình load DNS hoàn tất, ứng dụng sẽ hiển th
 
 Bước 9: Trở về màn hình chính để bắt đầu thêm VPN
 
-## Cấu hình Adblock để chặn theo danh sách đã thêm
+## Bật VPN của Adblock
 
 Bước 10: Từ màn hình chính ứng dụng, kéo dòng "Slide up to enable" theo hướng mũi tên
 
@@ -72,10 +73,30 @@ Bước 14: Sau khi cài đặt VPN hoàn tất, iOS tự động chuyển về 
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/9b10c6c9772f5ef5279541f167741477.md.png)
 
-## Cập nhật tên miền
+## Cập nhật danh sách
 
 > Ứng dụng Adblock không có tính năng cập nhật tên miền định kỳ, việc cập nhật tên miền mới bạn phải làm hoàn toàn thủ công nhưng sẽ không mất thời gian như lần đầu thêm tên miền vào ứng dụng
 
 Thực theo các `Bước 6` và `Bước 7` để thực hiện cập nhật tên miền. Nếu tên miền trên địa chỉ đã có và trùng với tên miền đã thêm trong ứng dụng, Adblock sẽ tự động bỏ qua và hiển thị popup thông báo như hình, bạn nhấn `OK` để cho qua.
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/606641060cb000f73a8b6c2ceaeffafe.md.jpg)
+
+## Báo lỗi
+
+> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
+
+Bạn thực hiện vào `Setting` như `Bước 1` sau đó làm theo các bước tiếp theo
+
+Bước 15: Tại mục `ADBLOCK DNS PROXY LOG` bật tùy chọn `Enable DNS logging`
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/4c48a9e29c04fee641b33707afdbac46.md.jpg)
+
+Bật như hình là đã thành công
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/ffcea3c40ce9b4030bc50b28ab85f483.md.jpg)
+
+Bước 16: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adblock và chụp phần log có dấu như hình dưới
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/b835f9ef5e89230699a4d2b46e20327a.md.jpg)
+
+Bước 17: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
