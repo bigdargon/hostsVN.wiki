@@ -91,3 +91,5 @@ Bước 12: Tại màn hình chính, nhấn vào vị trí được đánh dấu
 Bước 13: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adguard Pro và chụp phần log tô màu đỏ như hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/09/02/4b705bde11619a3bdf1fc7c70a97a5f1.md.jpg)
+
+Bước 14: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
