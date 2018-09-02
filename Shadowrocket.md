@@ -76,7 +76,7 @@ Bước 11: Bật tại tùy chọn `Enable logging`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/09/02/499cf8d1eeede183292c0e6ef8b45e87.md.jpg)
 
-Như hình là đã thành công, trở về mục trước sau khi bật
+Như hình là đã thành công
 
 ![](https://sv1.uphinhnhanh.com/images/2018/09/02/f38aa4cc966d854862799b82fb26ddd4.md.jpg)
 
