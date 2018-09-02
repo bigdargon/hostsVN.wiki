@@ -9,7 +9,7 @@ Lưu ý:
 * Bản `PRO` có nhiều tính năng hơn, tuy nhiên theo cá nhân mình thấy bản miễn phí đã đủ dùng không nhất thiết phải mua `PRO`
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn `START` để bật trở lại.
 
-## Hướng dẫn thêm cấu hình vào ứng dụng Surge
+## Thêm cấu hình vào Surge
 
 Bước 1: Sau khi tải và mở ứng dụng, chọn `Default` như hình
 
@@ -27,7 +27,7 @@ Bước 4: Sau khi ứng dụng tải về và hiện như hình là đã thành
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/e3253b56cd9c73cceccf31300a627efe.md.jpg)
 
-## Cấu hình Surge để chặn theo cấu hình đã thêm
+## Bật VPN của Surge
 
 Bước 5: Tại màn hình chính của Surge, bạn kiểm tra mục đánh dấu đã hiện đúng `hostsVN` chưa. Nếu đã đúng, nhấn `SETUP` để bắt đầu
 
@@ -49,7 +49,7 @@ Bước 8: Nhấn `START` để bắt đầu chặn, ứng dụng hiện `STOP` 
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/ffd313ec02c44911dc0b50d06f188fa0.md.jpg)
 
-## Cập nhật tập tin cấu hình
+## Cập nhật cấu hình
 
 > Mặc định, cứ sau 12 tiếng Surge sẽ tự động cập nhật. Tuy nhiên, nếu muốn buộc ứng dụng Surge cập nhật bạn thực hiện như `Bước 1` để vào mục `Profile` và tiếp tục các bước dưới đây
 
@@ -60,3 +60,17 @@ Bước 9: Sau khi vào mục `Profile` tại dòng cấu hình `hostsVN` vuốt
 Bước 10: Đợi ứng dụng tải tập tin cấu hình về để cập nhật. Sau khi hoàn tất nhấn `Done` để kết thúc
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/206def05938ddf2dacb54d4de0bcc5d5.md.png)
+
+## Báo lỗi
+
+> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
+
+Bước 11: Surge mặc luôn ghi nhận log trong quá trình truy cập nên bạn không cần phải bật. Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi
+
+Bước 12: Từ màn hình chính của ứng dụng, chọn tab `Analytis` tại mục `CURRENT SESSION` chọn dòng `Recent requests`
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/7ba47e540eb782f908f7e73192952aac.md.jpg)
+
+Bước 13: Chụp ảnh màn hình log và gửi báo lỗi đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/eb065b0cd39334f2a131deb069b8f23e.md.jpg)
