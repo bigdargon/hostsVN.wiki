@@ -83,3 +83,5 @@ Như hình là đã thành công
 Bước 12: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Shadowrocket, chọn log mà ứng dụng vừa tạo ra, chọn tab `REJECT` và chụp màn hình tại tab này để đính kèm báo lỗi
 
 ![](https://sv1.uphinhnhanh.com/images/2018/09/02/d3bebaeb8b3c207f9e3aa08832188902.md.jpg)
+
+Bước 13: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
