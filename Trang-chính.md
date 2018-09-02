@@ -1,0 +1,31 @@
+# Tổng quát
+
+Chặn tên miền quảng cáo và theo dõi người dùng sẽ làm giảm doanh thu của nhà quảng cáo và lập trình viên viết ứng dụng. Tuy nhiên, mình tạo ra Github với nhu cầu để giảm tải băng thông khi sử dụng mạng internet nói chung và tiết kiệm dung lượng cho gói 3G/4G nói riêng.
+
+# Câu hỏi thường gặp
+
+### Tôi phải sử dụng ứng dụng nào để chặn tên miền quảng cáo?
+
+Bạn có thể sử dụng một số ứng dụng và tham khảo hướng dẫn sử dụng dưới đây
+
+* Adblock của FutureMind - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adblock)
+* Adguard Pro - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)
+* Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
+* Surge - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Surge)
+
+### Trong quá trình sử dụng, danh sách chặn gây lỗi trong một số ứng dụng. Vậy tôi phải làm gì?
+
+Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình lỗi chi tiết và gửi báo lỗi [tại đây](https://github.com/bigdargon/hostsVN/issues)
+
+* Adblock của FutureMind - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adblock#b%C3%A1o-l%E1%BB%97i)
+* Adguard Pro - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
+* Shadowrocket - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
+* Surge - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
+
+### Tại sao tôi đã sử dụng chặn quảng cáo nhưng vẫn thấy một số quảng cáo ở ứng dụng Facebook, Youtube...?
+
+Việc chặn quảng cáo chỉ áp dụng theo tên miền hoặc chặn trên giao thức `http`, các ứng dụng Facebook hay Youtube sử dụng giao thức `https`, những ứng dụng bên thứ 3 chặn quảng cáo bằng VPN không thể phân giải được tên miền đã mã hóa. Mình khuyên bạn sử dụng các ứng dụng tùy chỉnh như `Facebook++` `Youtube++` hay `Youtube Cercube` để chặn hoàn toàn quảng cáo.
+
+### Tại sao tôi vẫn nhìn thấy quảng cáo của Facebook ở các ứng dụng khác?
+
+Như đã giải thích ở trên, `Faceook` sử dụng giao thức `https` mã hóa và mặt khác `Facebook` đặt quảng cáo, đăng nhập, phân tích... vào tên miền `graph.facebook.com`. Nếu bạn không sử dụng các ứng dụng của `Facebook` bạn hãy thêm tên miền `graph.facebook.com` vào danh sách chặn, lý do nếu chặn tên miền này các ứng dụng của `Facebook` sẽ không hoạt động.
