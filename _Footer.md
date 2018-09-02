@@ -1,1 +1,1 @@
-Copyright © BigDargon
+Chúc bạn thành công! Copyright © BigDargon
