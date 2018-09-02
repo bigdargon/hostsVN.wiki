@@ -10,7 +10,7 @@ Lưu ý:
 * Tính năng lọc `HTTPS` phân giải tên miền sử dụng giao thức https tuy nhiên một số tên miền sẽ gây lỗi trong ứng dụng (vd như ứng dụng `Facebook`) do chứng chỉ không được xác thực. Mặc dù vậy bạn thích vọc phá có thể thử!
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn START để bật trở lại.
 
-## Hướng dẫn thêm cấu hình vào Shadowrocket
+## Thêm cấu hình vào Shadowrocket
 
 Bước 1: Sau khi tải Shadowrocket, tại màn hình chính chọn tab `Config` sau đó chọn `Add Configuration`
 
@@ -40,7 +40,7 @@ Bước 6: Sau khi hoàn tất, tại dòng `hostsVN` có hiện nút màu cam p
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/343dfa1149ea130a604469617d8f2b97.md.jpg)
 
-## Cấu hình Shadowrocket để chặn với cấu hình đã thêm
+## Bật VPN của Shadowrocket
 
 Bước 7: Trở về tab `Home` tại dòng `Not Connected`, bật lên để tiến hành thêm VPN. Lưu ý, nếu ở `Bước 5` bạn đã chọn lưu proxy thì tại mục `SERVER` sẽ có dòng `hostsVN` như hình, nếu không có bạn thực hiện lại từ `Bước 4` vì nếu không có bật VPN sẽ bị mất kết nối mạng.
 
@@ -58,8 +58,28 @@ Bước 9: Sau khi trở về màn hình chính ứng dụng, bật công tắc 
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/a13ed3e3b2fbdadb3d11b6277e135f66.md.jpg)
 
-## Cập nhật tập tin cấu hình
+## Cập nhật cấu hình
 
 > Ứng dụng Shadowrocket không tự động cập nhật tập tin cấu hình, kể cả bạn có bật tính năng chạy nền của iOS. Do đó, bắt buộc bạn phải cập nhật thủ công tập tin cấu hình.
 
 Bạn thực hiện theo các `Bước 4` và `Bước 5` như trên để cập nhật tập tin cấu hình, sau đó trở về tab `Home` tắt và bật lại để cấu hình mới có hiệu lực.
+
+## Báo lỗi
+
+> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
+
+Bước 10: Chuyển sang tab `Data` tại mục `LOGGING` chọn `Proxy` như hình
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/f245f1921d0e22dea78be2c1ade25d06.md.jpg)
+
+Bước 11: Bật tại tùy chọn `Enable logging`
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/499cf8d1eeede183292c0e6ef8b45e87.md.jpg)
+
+Như hình là đã thành công, trở về mục trước sau khi bật
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/f38aa4cc966d854862799b82fb26ddd4.md.jpg)
+
+Bước 12: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Shadowrocket, chọn log mà ứng dụng vừa tạo ra, chọn tab `REJECT` và chụp màn hình tại tab này để đính kèm báo lỗi
+
+![](https://sv1.uphinhnhanh.com/images/2018/09/02/d3bebaeb8b3c207f9e3aa08832188902.md.jpg)
