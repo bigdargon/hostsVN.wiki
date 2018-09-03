@@ -21,10 +21,10 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 |   |[**Adblock**](https://github.com/bigdargon/hostsVN/wiki/Adblock)|[**Adguard Pro**](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[**Shadowrocket**](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[**Surge**](https://github.com/bigdargon/hostsVN/wiki/Surge)|
 |:-|:-:|:-:|:-:|:-:|
 |Giá|45.000 VND|22.000 VND|69.000 VND|**Miễn phí**|
-|Nâng cấp trong ứng dụng|**Không**|**Không**|**Không**|1.099.000 VND|
+|Mua trong ứng dụng|**Không**|**Không**|**Không**|1.099.000 VND|
 |VPN tự bật khi khởi động thiết bị|**Có**|**Có**|Không|Không|
 |Tự động cập nhật danh sách|Không|**Có**|Không|**Có**|
-|Điều chỉnh sau cập nhật|Chỉ thêm mới|**Có thêm & xóa lỗi**|**Có thêm & xóa lỗi**|**Có thêm & xóa lỗi**|
+|Điều chỉnh sau khi cập nhật|Chỉ thêm mới|**Có thêm & xóa lỗi**|**Có thêm & xóa lỗi**|**Có thêm & xóa lỗi**|
 |Tải về|[Tại đây](https://itunes.apple.com/app/adblock/id691121579?mt=8)|[Tại đây](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tại đây](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tại đây](https://itunes.apple.com/app/surge-3-web-developer-tool/id1329879957?mt=8)|
 
 > Theo quan điểm cá nhân, mình cảm thấy `Surge` chặn quảng cáo ổn định và mạnh mẽ nhất, không cần nâng cấp bản `PRO` vẫn sử dụng được các tính năng cơ bản để chặn. Ứng dụng không tự động bật VPN sau mỗi lần mở hay khởi động lại thiết bị, nhưng chỉ cần vào ứng dụng bật VPN lại là sử dụng xuyên suốt mà VPN không bị ngắt hoặc bạn có thể thêm widget để bật nhanh hơn từ màn hình chính.
