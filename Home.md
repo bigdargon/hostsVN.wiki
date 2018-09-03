@@ -14,6 +14,8 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 |Tự động cập nhật|Không|**Có**|Không|**Có**|
 |Tải về|[Tại đây](https://itunes.apple.com/app/adblock/id691121579?mt=8)|[Tại đây](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tại đây](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tại đây](https://itunes.apple.com/app/surge-3-web-developer-tool/id1329879957?mt=8)|
 
+> Theo quan điểm cá nhân, mình cảm thấy `Surge` chặn quảng cáo ổn định và mạnh mẽ nhất, không cần nâng cấp bản `PRO` vẫn sử dụng được các tính năng cơ bản để chặn. Ứng dụng không tự động bật VPN sau mỗi lần mở hay khởi động lại thiết bị, nhưng chỉ cần vào ứng dụng bật VPN lại là sử dụng xuyên suốt mà VPN không bị ngắt hoặc bạn có thể thêm widget để bật nhanh hơn từ màn hình chính.
+
 # Câu hỏi thường gặp
 
 ### Tôi phải sử dụng ứng dụng nào để chặn tên miền quảng cáo?
