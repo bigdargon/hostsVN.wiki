@@ -5,7 +5,7 @@ Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
 ![](https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/68/e6/32/68e632e0-6e3f-9299-9c38-6cbe9834fe83/pr_source.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e5/0b/2f/e50b2f00-78d9-8794-9617-51f4fea42971/pr_source.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/ca/68/6e/ca686ea7-5327-6e3c-93ea-88844b3a3ace/pr_source.png/230x0w.jpg)
 
 Lưu ý:
-* Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VNĐ` để tải ứng dụng.
+* Đây là ứng dụng trả phí, bạn sẽ phải tốn `69.000 VND` để tải ứng dụng.
 * Shadowrocket có tính năng tương tự như Surge Pro như kết nối thông qua `Proxy` hay lọc từ khóa tên miền, nhưng giá rẻ hơn rất nhiều.
 * Tính năng lọc `HTTPS` phân giải tên miền sử dụng giao thức https tuy nhiên một số tên miền sẽ gây lỗi trong ứng dụng (vd như ứng dụng `Facebook`) do chứng chỉ không được xác thực. Mặc dù vậy bạn thích vọc phá có thể thử!
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn START để bật trở lại.
