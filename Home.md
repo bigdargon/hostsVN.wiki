@@ -6,7 +6,9 @@
 
 # Địa chỉ
 
-Trang Github: https://github.com/bigdargon/hostsVN
+Trang chủ: https://bigdargon.github.io/hostsVN
+
+Github: https://github.com/bigdargon/hostsVN
 
 Báo lỗi: https://github.com/bigdargon/hostsVN/issues
 
@@ -46,6 +48,10 @@ Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình l�
 * Shadowrocket - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
 * Surge - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
 
+## Tôi thấy ở một số trang sử dụng địa chỉ `127.0.0.1` để chặn quảng cáo, nhưng ở đây lại sử dụng địa chỉ `0.0.0.0` để chặn?
+
+Sau nhiều lần thử và tham khảo từ nhiều nguồn nước ngoài, mình nhận thấy một số thiết bị sử dụng địa chỉ `127.0.0.1` làm địa chỉ cục bộ, khi sử dụng địa chỉ này để chặn sẽ tạo vòng lặp dẫn đến việc chậm trong việc truy cập. Khi sử dụng địa chỉ `0.0.0.0` các truy vấn sẽ trả về ngay lập tức mà không bị lặp, nên thời gian truy cập sẽ nhanh hơn.
+
 ## Tại sao tôi đã sử dụng chặn quảng cáo nhưng vẫn thấy một số quảng cáo ở ứng dụng Facebook, Youtube...?
 
 Việc chặn quảng cáo chỉ áp dụng theo tên miền hoặc chặn trên giao thức `http`, các ứng dụng Facebook hay Youtube sử dụng giao thức `https`, những ứng dụng bên thứ 3 chặn quảng cáo bằng VPN không thể phân giải được tên miền đã mã hóa. Mình khuyên bạn sử dụng các ứng dụng tùy chỉnh như `Facebook++` `Youtube++` hay `Youtube Cercube` để chặn hoàn toàn quảng cáo.
@@ -74,7 +80,3 @@ Ví dụ:
 Mac OS X, iOS, Android, Linux: `/etc/hosts`
 
 Winodws: `%SystemRoot%\system32\drivers\etc\hosts`
-
-## Tôi thấy tập tin `hosts` ở một số trang sử dụng địa chỉ `127.0.0.1` để chặn quảng cáo, nhưng ở đây lại sử dụng địa chỉ `0.0.0.0` để chặn?
-
-Sau nhiều lần thử và tham khảo từ nhiều nguồn nước ngoài, mình nhận thấy một số thiết bị sử dụng địa chỉ `127.0.0.1` làm địa chỉ cục bộ, khi sử dụng địa chỉ này để chặn sẽ tạo vòng lặp dẫn đến việc chậm trong việc truy cập. Khi sử dụng địa chỉ `0.0.0.0` các truy vấn sẽ trả về ngay lập tức mà không bị lặp, nên thời gian truy cập sẽ nhanh hơn.
