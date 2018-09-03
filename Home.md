@@ -2,6 +2,18 @@
 
 Chặn tên miền quảng cáo và theo dõi người dùng sẽ làm giảm doanh thu của nhà quảng cáo và lập trình viên viết ứng dụng. Tuy nhiên, mình tạo ra Github với nhu cầu để giảm tải băng thông khi sử dụng mạng internet nói chung và tiết kiệm dung lượng cho gói 3G/4G nói riêng.
 
+# So sánh
+
+Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặn quảng cáo, mỗi ứng dụng có ưu và khuyết điểm khác nhau.  Tùy vào nhu cầu mỗi người mà chọn ứng dụng cho phù hợp. 
+
+|   |[**Adblock**](https://github.com/bigdargon/hostsVN/wiki/Adblock)|[**Adguard Pro**](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[**Shadowrocket**](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[**Surge**](https://github.com/bigdargon/hostsVN/wiki/Surge)|
+|:-|:-:|:-:|:-:|:-:|
+|Giá|45.000 VND|22.000 VND|69.000 VND|**Miễn phí**|
+|Nâng cấp trong apps|**Không**|**Không**|**Không**|1.099.000 VND|
+|VPN bật khi khởi động|**Có**|**Có**|Không|Không|
+|Tự động cập nhật|Không|**Có**|Không|**Có**|
+|Tải về|[Tại đây](https://itunes.apple.com/app/adblock/id691121579?mt=8)|[Tại đây](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tại đây](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tại đây](https://itunes.apple.com/app/surge-3-web-developer-tool/id1329879957?mt=8)|
+
 # Câu hỏi thường gặp
 
 ### Tôi phải sử dụng ứng dụng nào để chặn tên miền quảng cáo?
