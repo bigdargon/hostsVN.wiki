@@ -8,7 +8,7 @@ Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `69.000 VND` để tải ứng dụng. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng mình tận dụng nó để trở thành công cụ chặn quảng cáo.
 * Shadowrocket có tính năng tương tự như Surge Pro như kết nối thông qua `Proxy` hay lọc từ khóa tên miền, nhưng giá rẻ hơn rất nhiều.
 * Tính năng lọc `HTTPS` phân giải tên miền sử dụng giao thức https tuy nhiên một số tên miền sẽ gây lỗi trong ứng dụng (vd như ứng dụng `Facebook`) do chứng chỉ không được xác thực. Mặc dù vậy bạn thích vọc phá có thể thử!
-* Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn START để bật trở lại.
+* Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng để bật trở lại. Bạn có thể thêm widget từ màn hình thông báo để bật nhanh hơn.
 
 ## Thêm cấu hình vào Shadowrocket
 
