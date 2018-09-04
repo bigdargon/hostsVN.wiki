@@ -22,6 +22,7 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 |:-|:-:|:-:|:-:|:-:|
 |Giá|45.000 VND|22.000 VND|69.000 VND|**Miễn phí**|
 |Mua trong ứng dụng|**Không**|**Không**|**Không**|1.099.000 VND|
+|Đặc điểm|Chặn quảng cáo|Chặn quảng cáo|Tool phân tích|Tool phân tích|
 |VPN tự bật khi khởi động thiết bị|**Có**|**Có**|Không|Không|
 |Tự động cập nhật danh sách|Không|**Có**|Không|**Có**|
 |Điều chỉnh cập nhật|Chỉ thêm mới|**Có thêm & xóa lỗi**|**Có thêm & xóa lỗi**|**Có thêm & xóa lỗi**|
