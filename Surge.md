@@ -5,7 +5,7 @@ Tải ứng dụng: https://itunes.apple.com/app/surge-3-web-developer-tool/id13
 ![](https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/e2/07/69/e2076996-2cd3-7aa1-3ec0-dc1100882eb2/pr_source.png/230x0w.jpg) ![](https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/58/67/e3/5867e3d8-228e-7046-200d-28894b335686/pr_source.png/230x0w.jpg) ![](https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/6d/b5/d0/6db5d047-1680-6422-5029-d2c3b790b93a/pr_source.png/230x0w.jpg)
 
 Lưu ý:
-* Đây là ứng dụng được tải về miễn phí, tuy nhiên trong ứng dụng có thể nâng cấp lên phiên bản `PRO` với giá `1.099.000 VNĐ`
+* Đây là ứng dụng được tải về miễn phí, tuy nhiên trong ứng dụng có thể nâng cấp lên phiên bản `PRO` với giá `1.099.000 VNĐ`. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng mình tận dụng nó để trở thành công cụ chặn quảng cáo.
 * Bản `PRO` có nhiều tính năng hơn, tuy nhiên theo cá nhân mình thấy bản miễn phí đã đủ dùng không nhất thiết phải mua `PRO`
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn `START` để bật trở lại.
 
