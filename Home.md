@@ -41,6 +41,12 @@ Bạn có thể sử dụng một số ứng dụng và tham khảo hướng d�
 * Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
 * Surge - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Surge)
 
+> Adblock và Adguard Pro là các ứng dụng chặn quảng cáo. Còn Shadowrocket và Surge là các ứng dụng lập trình, kiểm tra trang web và mình tận dụng để chặn quảng cáo.
+
+## `VPN` ứng dụng tạo ra liệu có an toàn không?
+
+Ứng dụng tạo `Local VPN` nhằm lọc các truy vấn DNS ngay trên thiết bị. Những tên miền nằm trong danh sách sẽ bị chặn lại và các truy vấn của bạn `VPN` sẽ không bao giờ định hướng đến máy chủ nào khác nên bạn hoàn toàn yên tâm.
+
 ## Trong quá trình sử dụng, danh sách chặn gây lỗi trong một số ứng dụng. Vậy tôi phải làm gì?
 
 Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình lỗi chi tiết và gửi báo lỗi [tại đây](https://github.com/bigdargon/hostsVN/issues)
@@ -62,6 +68,12 @@ Việc chặn quảng cáo chỉ áp dụng theo tên miền hoặc chặn trên
 
 Như đã giải thích ở trên, `Faceook` sử dụng giao thức `https` mã hóa và mặt khác `Facebook` đặt quảng cáo, đăng nhập, phân tích... vào tên miền `graph.facebook.com`. Nếu bạn không sử dụng các ứng dụng của `Facebook` bạn hãy thêm tên miền `graph.facebook.com` vào danh sách chặn, lý do nếu chặn tên miền này các ứng dụng của `Facebook` sẽ không hoạt động.
 
+## Các ứng dụng ở trên sử dụng cho hệ điều hành iOS, vậy tôi có thể dùng cho các hệ điều hành khác hay không?
+
+Tất nhiên là được, bạn có thể dùng tập tin `hosts` (tải về [tại đây](https://github.com/bigdargon/hostsVN/raw/master/hosts)) để dùng cho các các hệ điều khác như Windows, Mac OS X, iOS (đã jailbreak), Android (đã root), Linux. Nếu bạn sử dụng hệ điều hành Android (chưa root) không cho phép truy cập hệ thống thì bạn có thể tham khảo 1 số ứng dụng lọc DNS như [Blokada](https://blokada.org/#download), [DNS66](https://f-droid.org/packages/org.jak_linux.dns66/).
+
+> Mình sẽ cập nhật bài hướng dẫn cho các ứng dụng Android sau
+
 ## Tập tin `hosts` là gì?
 
 Trong các hệ điều hành Windows, Linux, Mac, File Hosts được lưu trữ thông tin IP của các máy chủ và tên miền tại máy tính mỗi người. Hiểu đơn giản là bạn có thể điều hướng tên miền sang 1 IP nào khác hoặc chặn truy cập. Mặc định nội dung trong file hosts chỉ là những gợi ý, chú thích. Bạn có thể thêm mới không giới hạn Ip, tên miền phục vụ cho mục đích của mình.
@@ -81,4 +93,4 @@ Ví dụ:
 
 Mac OS X, iOS, Android, Linux: `/etc/hosts`
 
-Winodws: `%SystemRoot%\system32\drivers\etc\hosts`
+Windows: `%SystemRoot%\system32\drivers\etc\hosts`
