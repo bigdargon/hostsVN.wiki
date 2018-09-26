@@ -37,8 +37,6 @@ Bước 6: Tại màn hình `Setting` chọn `Import DNS rules`
 
 Bước 7: Dán địa chỉ https://github.com/bigdargon/hostsVN/raw/master/hosts vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
 
-* Lưu ý: Nếu bạn muốn chặn thu hồi chứng chỉ của Apple đối với ứng dụng tải ngoài Appstore, bạn sử dụng địa chỉ https://github.com/bigdargon/hostsVN/raw/master/option/domain.txt
-
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3794102f3c9dd876633798158a937651.md.jpg)
 
 Nếu lần đầu thêm danh sách chặn, ứng dụng sẽ load khá lâu để tạo DNS
