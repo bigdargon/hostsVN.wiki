@@ -19,7 +19,7 @@ Bước 2: Tại mục `IMPORT` chọn dòng `Download Profile form URL`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/b6a0d382cec1e22bb05e3afe3248f807.md.jpg)
 
-Bước 3: Dán đường dẫn cấu hình https://github.com/bigdargon/hostsVN/raw/master/option/hostsVN.conf vào popup `Download Profile` hiện lên, sau đó nhấn `OK` để ứng dụng tải tập tin cấu hình
+Bước 3: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download Profile` hiện lên, sau đó nhấn `OK` để ứng dụng tải tập tin cấu hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3551aa825a52ff4eb0a70edf5d216a50.md.jpg)
 
