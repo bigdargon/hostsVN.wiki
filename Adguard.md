@@ -1,0 +1,58 @@
+# Ứng dụng Adguard
+
+Tải ứng dụng https://itunes.apple.com/app/adguard-adblock-privacy/id1047223162?mt=8
+
+![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/85/7d/d8857d9a-3564-d926-121d-94c552880f93/mzl.svltsiwi.png/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/52/94/a2/5294a266-99c7-558f-3f22-16412432c011/mzl.ydqeltcs.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/d2/77/74/d277744d-1142-5d57-0b9f-35433bcc51b8/mzl.vnvhofii.png/230x0w.jpg)
+
+Lưu ý:
+* Đây là ứng dụng miễn phí, chỉ có tác dụng với ứng dụng `Safari`. 
+* Sử dụng bộ lọc của ứng dụng để chặn hoàn toàn quảng cáo khi sử dụng `Safari` để lướt web, xem phim, nghe nhạc,...
+* Nếu đã mua ứng dụng `Adguard Pro` thì chỉ cần bật thêm bộ lọc mà không cần phải tải thêm.
+
+## Bật bộ lọc
+
+Bước 1: Tại màn hình chính chọn `Filters`
+
+![](https://uphinhnhanh.com/images/2018/10/18/7096d087cb59d14f0e41d931d8820b6d.md.jpg)
+
+Bước 2: Chọn `Edit` tại giao diện kết tiếp
+
+![](https://uphinhnhanh.com/images/2018/10/18/ab109e6447853895f304ecfa0d047d25.md.jpg)
+
+Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần bật thêm 3 bộ lọc `AdGuard Annoyances filter` (Chặn bớt popup thông báo không cần thiết), `Adblock Warning Removal list` (Chặn cảnh báo khi bạn dùng Adblock) và `ABPVN list` (Bộ lọc cho các trang của VN) nữa là đủ
+
+![](https://uphinhnhanh.com/images/2018/10/18/4a4e49a0c3e0c950283fde9fc55fa126.md.jpg)
+
+![](https://uphinhnhanh.com/images/2018/10/18/284807d8f2a1ef0134308aeeac4d0793.md.jpg)
+
+Bước 4: Đợi một lát để ứng dụng để tải về
+
+![](https://uphinhnhanh.com/images/2018/10/18/81ae5f53fec55ea81fb6a4e64ab01b20.md.jpg)
+
+Ứng dụng hiển thị như hình là đã hoàn tất
+
+![](https://uphinhnhanh.com/images/2018/10/18/06c61ced111c0c2d4fe525333387622f.md.jpg)
+
+> Theo kinh nghiệm cá nhân của mình, sử dụng 8 bộ lọc này là sạch sẽ hoàn toàn quảng cáo khi dùng `Safari` để lướt web, xem phim, nghe nhạc,...
+
+## Kích hoạt bộ lọc
+
+Sau khi bật bộ lọc hoàn tất, bạn cần phải kích hoạt bộ lọc trên `Safari` mới có hiệu lực
+
+Bước 5: Vào phần cài đặt của iOS, chọn `Safari`
+
+![](https://uphinhnhanh.com/images/2018/10/18/f092317d8b10f693a48020d02d51e611.md.jpg)
+
+Bước 6: Tại tab `GENARAL`, chọn `Content Blockers`
+
+![](https://uphinhnhanh.com/images/2018/10/18/380f6812c497823b060d4b222d59073e.md.jpg)
+
+Bước 7: Bật `Adguard` (nếu dùng bản Pro là `Adguard Pro`) tại tab `ALLOW THESE CONTENT BLOCKERS`
+
+![](https://uphinhnhanh.com/images/2018/10/18/236e057d8bff80176a705f76174125e8.md.jpg)
+
+## Cập nhật bộ lọc
+
+Bước 8: Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật, hoặc chọn `Check for Updates` để cập nhật thủ công
+
+![](https://uphinhnhanh.com/images/2018/10/18/1b00e836d27063a47e7bb8b536bca397.md.jpg)
