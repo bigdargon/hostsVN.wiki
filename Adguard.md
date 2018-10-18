@@ -43,11 +43,11 @@ Bước 5: Vào phần cài đặt của iOS, chọn `Safari`
 
 ![](https://uphinhnhanh.com/images/2018/10/18/f092317d8b10f693a48020d02d51e611.md.jpg)
 
-Bước 6: Tại tab `GENARAL`, chọn `Content Blockers`
+Bước 6: Tại tab `GENARAL` (Ngôn ngữ Tiếng Việt sẽ là `CÀI ĐẶT CHUNG`), chọn `Content Blockers` (Ngôn ngữ Tiếng Việt sẽ là `Trình chặn nội dung`)
 
 ![](https://uphinhnhanh.com/images/2018/10/18/380f6812c497823b060d4b222d59073e.md.jpg)
 
-Bước 7: Bật `Adguard` (nếu dùng bản Pro là `Adguard Pro`) tại tab `ALLOW THESE CONTENT BLOCKERS`
+Bước 7: Bật `Adguard` (nếu dùng bản Pro là `Adguard Pro`) tại tab `ALLOW THESE CONTENT BLOCKERS` (Ngôn ngữ Tiếng Việt sẽ là `CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
 
 ![](https://uphinhnhanh.com/images/2018/10/18/236e057d8bff80176a705f76174125e8.md.jpg)
 
