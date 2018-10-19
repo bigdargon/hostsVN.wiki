@@ -1,1 +1,1 @@
-**Copyright © BigDargon**
+[![HitCount](http://hits.dwyl.io/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/wiki) **Copyright © [BigDargon](https://github.com/bigdargon).**
