@@ -1,1 +1,0 @@
-[![HitCount](http://hits.dwyl.io/bigdargon/hostsVN.svg)](http://hits.dwyl.io/bigdargon/hostsVN) 
