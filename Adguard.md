@@ -25,6 +25,8 @@ Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần 
 
 ![](https://uphinhnhanh.com/images/2018/10/18/284807d8f2a1ef0134308aeeac4d0793.md.jpg)
 
+> Nếu bạn muốn quảng cáo hữu ích được hiển thị nhằm giúp họ có khoản doanh thu từ quảng cáo để duy trì trang web, bạn có thể bật thêm bộ lọc `Filter unblocking search ads and self-promotion`. Bạn muốn chặn hoàn toàn thì không cần bật bộ lọc này!
+
 Bước 4: Đợi một lát để ứng dụng để tải về
 
 ![](https://uphinhnhanh.com/images/2018/10/18/81ae5f53fec55ea81fb6a4e64ab01b20.md.jpg)
