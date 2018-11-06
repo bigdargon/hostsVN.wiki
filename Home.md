@@ -1,22 +1,12 @@
+![](https://github.com/bigdargon/hostsVN/raw/gh-pages/logo.png)
+
 [![created](https://img.shields.io/badge/created-02%20jul%202018-brightgreen.svg)](https://bigdargon.github.io/hostsVN/) [![GitHub last commit](https://img.shields.io/github/last-commit/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/commits/master) [![GitHub repo size in bytes](https://img.shields.io/github/repo-size/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN) [![license](https://img.shields.io/github/license/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/blob/master/LICENSE) [![GitHub issues](https://img.shields.io/github/issues-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aopen+is%3Aissue) [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aissue+is%3Aclosed) [![GitHub pull requests](https://img.shields.io/github/issues-pr-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/pulls) [![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/pulls?q=is%3Apr+is%3Aclosed) [![GitHub stars](https://img.shields.io/github/stars/bigdargon/hostsVN.svg?style=social&label=Stars)](https://github.com/bigdargon/hostsVN/stargazers) [![GitHub forks](https://img.shields.io/github/forks/bigdargon/hostsVN.svg?style=social&label=Fork)](https://github.com/bigdargon/hostsVN/network/members)
 
-# Tổng quát
+# **[Trang chủ](https://bigdargon.github.io/hostsVN) | [Github](https://github.com/bigdargon/hostsVN) | [Báo lỗi](https://github.com/bigdargon/hostsVN/issues) | [Wiki](https://github.com/bigdargon/hostsVN/wiki) | [hostsVN](https://github.com/bigdargon/hostsVN/raw/master/hosts)**
 
-* Mình tạo ra Github với nhu cầu để giảm tải băng thông khi sử dụng mạng internet nói chung và tiết kiệm dung lượng cho gói 3G/4G nói riêng. Github của mình tập trung chặn các quảng cáo tại Việt Nam.
+* Mình tạo ra Github với nhu cầu để giảm tải băng thông khi sử dụng mạng internet nói chung và tiết kiệm dung lượng cho gói 3G/4G nói riêng.
 * Một số ứng dụng lạm dụng việc chèn quảng cáo vào ứng dụng làm rối mắt người dùng, hoặc đặt quảng cáo tại những vị trí dễ nhấn nhầm nhằm tăng lượt nhấn vào quảng cáo, làm cho người sử dụng khó chịu khi chuyển trở về ứng dụng.
 * Ngoài ra, việc chặn theo dõi cũng chặn các nhà quảng cáo thu thập dữ liệu, theo dõi hành vi người dùng.
-
-# Địa chỉ
-
-HostsVN: https://github.com/bigdargon/hostsVN/raw/master/hosts
-
-Trang chủ: https://bigdargon.github.io/hostsVN
-
-Github: https://github.com/bigdargon/hostsVN
-
-Báo lỗi: https://github.com/bigdargon/hostsVN/issues
-
-Wiki hướng dẫn: https://github.com/bigdargon/hostsVN/wiki
 
 # So sánh
 
@@ -74,9 +64,9 @@ Như đã giải thích ở trên, `Faceook` sử dụng giao thức `https` mã
 
 ## Các ứng dụng ở trên sử dụng cho hệ điều hành iOS, vậy tôi có thể dùng cho các hệ điều hành khác hay không?
 
-Tất nhiên là được, bạn có thể dùng tập tin `hosts` (tải về [tại đây](https://github.com/bigdargon/hostsVN/raw/master/hosts)) để dùng cho các các hệ điều khác như Windows, Mac OS X, iOS (đã jailbreak), Android (đã root), Linux. Nếu bạn sử dụng hệ điều hành Android (chưa root) không cho phép truy cập hệ thống thì bạn có thể tham khảo 1 số ứng dụng lọc DNS như [Blokada](https://blokada.org/#download), [DNS66](https://f-droid.org/packages/org.jak_linux.dns66/).
+Tất nhiên là được, bạn có thể dùng tập tin `hosts` (tải về [tại đây](https://github.com/bigdargon/hostsVN/raw/master/hosts)) để dùng cho các các hệ điều khác như Windows, Mac OS X, iOS (đã jailbreak), Android (đã root), Linux. Nếu bạn sử dụng hệ điều hành Android (chưa root) không cho phép truy cập hệ thống thì bạn có thể tham khảo 1 số ứng dụng lọc DNS như [Blokada](https://blokada.org/#download), [DNS66](https://f-droid.org/packages/org.jak_linux.dns66/)...
 
-> Mình sẽ cập nhật bài hướng dẫn cho các ứng dụng Android sau
+Bạn có thể xem thêm bài viết cho hệ điều hành Android tại đây https://github.com/bigdargon/hostsVN/wiki/Android
 
 ## Tập tin `hosts` là gì?
 
