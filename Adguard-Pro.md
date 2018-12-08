@@ -1,4 +1,14 @@
-# Ứng dụng Adguard Pro v2
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Adguard Pro
+
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
+3. [Bật VPN của Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adguard-pro)
+4. [Thêm danh sách Adguard đã cài sẵn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-adguard-%C4%91%C3%A3-c%C3%A0i-s%E1%BA%B5n)
+5. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
+6. [Ứng dụng Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#%E1%BB%A8ng-d%E1%BB%A5ng-adguard-pro-v1)
+7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
+
+# Giới thiệu
 
 Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
 
@@ -20,7 +30,7 @@ Bước 2: Chọn `Add Subscription`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/ec06472aa7b2aca818ce5ca4dbfeac47.md.jpg)
 
-Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://github.com/bigdargon/hostsVN/raw/master/hosts vào trường `URL` và nhấn nút `Done`
+Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts vào trường `URL` và nhấn nút `Done`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/ec05b5814cce52646197ed2f3674a1c0.md.jpg)
 
@@ -78,7 +88,7 @@ Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụn
 
 ## Ứng dụng Adguard Pro v1
 
-Một số bạn vẫn còn sử dụng phiên bản cũ v1.2.1 (phiên bản chặn quá mạnh nên Apple đã tuýt còi), bạn copy tên miền từ địa chỉ https://github.com/bigdargon/hostsVN/raw/master/option/domain.txt rồi dán vào mục `Blacklist` là được.
+Một số bạn vẫn còn sử dụng phiên bản cũ v1.2.1 (phiên bản chặn quá mạnh nên Apple đã tuýt còi), bạn copy tên miền từ địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt rồi dán vào mục `Blacklist` là được.
 
 ## Báo lỗi
 
