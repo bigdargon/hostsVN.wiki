@@ -1,4 +1,11 @@
-# Hệ điều hành Android
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành Android
+
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Android#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [DNS66](https://github.com/bigdargon/hostsVN/wiki/Android#dns66)
+3. [Blokada](https://github.com/bigdargon/hostsVN/wiki/Android#blokada)
+4. [Virtual Hosts](https://github.com/bigdargon/hostsVN/wiki/Android#virtual-hosts)
+
+# Giới thiệu
 
 * Các ứng dụng chặn tên miền quảng cáo trên Android là hoàn toàn `MIỄN PHÍ`
 * Ứng dụng sẽ tạo `VPN` nhưng đây chỉ là local VPN nên toàn bộ truy cập sẽ `KHÔNG` gửi hay lưu trữ trên bất cứ máy chủ nào
@@ -10,7 +17,7 @@ _Chân thành cám ơn bạn **@duonghungmanh89** đã đóng góp ảnh chụp 
 
 [Github](https://github.com/julian-klode/dns66) | [Tải từ F-Droid](https://f-droid.org/app/org.jak_linux.dns66) | [Phiên bản](https://github.com/julian-klode/dns66/releases) ![](https://img.shields.io/github/release/julian-klode/dns66.svg)
 
-Tải về https://f-droid.org/repo/org.jak_linux.dns66_20.apk
+Tải về https://github.com/julian-klode/dns66/releases/download/v0.5.8/org.jak_linux.dns66_20.apk
 
 ## Hướng dẫn sử dụng DNS66
 
