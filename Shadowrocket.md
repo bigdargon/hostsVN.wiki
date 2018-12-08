@@ -1,4 +1,4 @@
-# Ứng dụng Shadowrocket
+# Giới thiệu
 
 Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
 
@@ -8,7 +8,7 @@ Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `69.000 VND` để tải ứng dụng. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng mình tận dụng nó để trở thành công cụ chặn quảng cáo.
 * Shadowrocket có tính năng tương tự như Surge Pro như kết nối thông qua `Proxy` hay lọc từ khóa tên miền, nhưng giá rẻ hơn rất nhiều.
 * Tính năng lọc `HTTPS` phân giải tên miền sử dụng giao thức https tuy nhiên một số tên miền sẽ gây lỗi trong ứng dụng (vd như ứng dụng `Facebook`) do chứng chỉ không được xác thực. Mặc dù vậy bạn thích vọc phá có thể thử!
-* Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng để bật trở lại. Bạn có thể thêm widget từ màn hình thông báo để bật nhanh hơn.
+* VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
 ## Thêm cấu hình vào Shadowrocket
 
@@ -85,3 +85,29 @@ Bước 12: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiệ
 ![](https://sv1.uphinhnhanh.com/images/2018/09/02/d3bebaeb8b3c207f9e3aa08832188902.md.jpg)
 
 Bước 13: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
+
+## Tính năng On Demand
+
+`On Demand` là tiện ích mở rộng của Apple, chức năng này sẽ tự bật `VPN` khi iOS kết nối đến tên miền nào đó. Tận dụng điều này để kích hoạt tính năng tự bật `VPN` mỗi khi khởi động.
+
+Bước 14: Truy cập thẻ `Setings` chọn dòng `On Demand`
+
+![](https://uphinhnhanh.com/images/2018/12/08/IMG-0983.md.jpg)
+
+Bước 15: Bật dòng `On Demand` như hình
+
+![](https://uphinhnhanh.com/images/2018/12/08/IMG-0984.md.jpg)
+
+Ứng dụng thông báo `Success` là đã bật thành công
+
+![](https://uphinhnhanh.com/images/2018/12/08/IMG-0986.md.png)
+
+Bước 16: Lần lượt thêm 4 dòng sau vào ô `Add Domain` nhấn `Xong` sau khi nhập mỗi dòng để ứng dụng lưu lại
+* `*.icloud.com`
+* `icloud.com`
+* `*.apple.com`
+* `apple.com`
+
+![](https://uphinhnhanh.com/images/2018/12/08/IMG-0985.md.jpg)
+
+Sau khi nhập và ứng dụng lưu các tên miền đã nhập là đã hoàn thành bật tính năng tự động kích hoạt `VPN` mỗi khi khởi động thiết bị.
