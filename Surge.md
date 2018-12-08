@@ -1,4 +1,12 @@
-# Ứng dụng Surge 3
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Surge
+
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Surge#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [Thêm cấu hình vào Surge](https://github.com/bigdargon/hostsVN/wiki/Surge#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-surge)
+3. [Bật VPN của Surge](https://github.com/bigdargon/hostsVN/wiki/Surge#b%E1%BA%ADt-vpn-c%E1%BB%A7a-surge)
+4. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Surge#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
+5. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
+
+# Giới thiệu
 
 Tải ứng dụng: https://itunes.apple.com/app/surge-3/id1442620678?mt=8
 
@@ -19,7 +27,7 @@ Bước 2: Tại mục `IMPORT` chọn dòng `Download Profile form URL`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/b6a0d382cec1e22bb05e3afe3248f807.md.jpg)
 
-Bước 3: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download Profile` hiện lên, sau đó nhấn `OK` để ứng dụng tải tập tin cấu hình
+Bước 3: Xóa `http://` (hoặc bất kỳ ký tự trong popup bật lên) sau đó dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download Profile` hiện lên, sau đó nhấn `OK` để ứng dụng tải tập tin cấu hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3551aa825a52ff4eb0a70edf5d216a50.md.jpg)
 
