@@ -1,4 +1,12 @@
-# Ứng dụng Adblock của FutureMind
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Adblock của FutureMind
+
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adblock#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adblock#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
+3. [Bật VPN của Adblock](https://github.com/bigdargon/hostsVN/wiki/Adblock#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adblock)
+4. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adblock#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
+5. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adblock#b%C3%A1o-l%E1%BB%97i)
+
+# Giới thiệu
 
 Tải ứng dụng: https://itunes.apple.com/app/adblock/id691121579?mt=8
 
@@ -35,7 +43,7 @@ Bước 6: Tại màn hình `Setting` chọn `Import DNS rules`
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3f16796916d2ca1723e782bcc79c46bf.md.jpg)
 
-Bước 7: Dán địa chỉ https://github.com/bigdargon/hostsVN/raw/master/hosts vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
+Bước 7: Dán địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/3794102f3c9dd876633798158a937651.md.jpg)
 
