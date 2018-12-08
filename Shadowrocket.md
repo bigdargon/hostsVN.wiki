@@ -1,3 +1,12 @@
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Shadowrocket
+
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [Thêm cấu hình vào Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-shadowrocket)
+3. [Bật VPN của Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%E1%BA%ADt-vpn-c%E1%BB%A7a-shadowrocket)
+4. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
+5. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
+6. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
+
 # Giới thiệu
 
 Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
@@ -16,7 +25,7 @@ Bước 1: Sau khi tải Shadowrocket, tại màn hình chính chọn tab `Confi
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5f1a86dc8498b8f027e4eec42bd9f0.md.jpg)
 
-Bước 2: Dán đường dẫn cấu hình https://github.com/bigdargon/hostsVN/raw/master/option/hostsVN.conf vào popup `Download config form given url...` hiện lên, sau đó nhấn `Download` để ứng dụng thêm tập tin cấu hình
+Bước 2: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download config form given url...` hiện lên, sau đó nhấn `Download` để ứng dụng thêm tập tin cấu hình
 
 ![](https://sv1.uphinhnhanh.com/images/2018/08/25/99e6c1bb46215e4d9aa3762a06cff6ef.md.jpg)
 
