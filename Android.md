@@ -4,6 +4,7 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 2. [DNS66](https://github.com/bigdargon/hostsVN/wiki/Android#dns66)
 3. [Blokada](https://github.com/bigdargon/hostsVN/wiki/Android#blokada)
 4. [Virtual Hosts](https://github.com/bigdargon/hostsVN/wiki/Android#virtual-hosts)
+5. [Adhell](https://github.com/bigdargon/hostsVN/wiki/Android#adhell)
 
 # Giới thiệu
 
@@ -98,3 +99,69 @@ Bước 3: Nhấn vào vị trí đã đánh dấu như hình để bắt đầu
 Bước 4: Android sẽ bắt đầu cài đặt VPN lên thiết bị, nhấn `OK` để hoàn tất việc cài đặt VPN
 
 ![](https://uphinhnhanh.com/images/2018/11/06/b3bb250e0f7b39ef0bd3a9d8570467f7.md.jpg)
+
+## Adhell
+
+Adhell 3 - App chặn quảng cáo hiệu quả nhất cho riêng dòng máy Samsung
+
+Riêng đối với Samsung, hãng này có tích hợp module Knox trong các dòng máy của họ để thực hiện các tính năng bảo mật đặc biệt độc quyền, trong đó có tính năng tường lửa. Tận dụng module này, các nhà phát triển đã viết app Adhell 3 để hỗ trợ chặn quảng cáo trên máy Samsung với các ưu điểm sau:
+
+- **KHÔNG CẦN** root
+- cực kỳ nhanh và hiệu quả do dùng sẵn module tường lửa chính hãng tích hợp sẵn
+- nhờ lý do trên nên app không cần chạy nền, giúp tối ưu dung lượng pin
+- vô hiệu hóa thành phần của app (vd một số app đòi nhiều quyền truy cập danh bạ, hình ảnh không cần thiết)
+- vô hiệu hóa các app ít dùng
+
+### Thông tin về cách cài đặt
+
+- Samsung không thích các loại app này. Nên app này sẽ không bao giờ có bản public chính thức hoặc trên Play Store vì Samsung có thể chặn id của app để không hoạt động được. Do đó, **mỗi người sẽ tự làm 2 thao tác sau**: a) sửa id của app, b) lấy key cài đặt.
+- Để tránh bị Samsung kiện tụng, bản thân tác giả chính không build sẵn app để chúng ta tải về. Tuy nhiên, trong cộng đồng có một người khác (CitizenXVIL) hỗ trợ build và đưa lên Mediafire. Nên cơ bản mà nói, ở phía chúng ta sẽ không có gì khác biệt, mà đây chỉ là thông tin thêm cho các bạn rõ.
+
+### Tải về
+
+[MediaFire](https://www.mediafire.com/folder/sb37c6gmhqgbn/AdHell+3)
+Các bạn sẽ tải 2 file:
+1. App để sửa id của apk: apkEditorPro
+2. App Adhell 3:
+- Bản thông thường phù hợp đa số (hỗ trợ Knox 2.6 trở lên): ah3_v3.**1.1**.xxx
+- Bản cho Android Pie sẽ có thêm chú thích "supports pie" trong tên.
+- Bản cho Knox 2.5 trở xuống: ah3_v3.0.0.xxx
+(Để biết phiên bản Knox máy mình là gì, bạn vào `Settings> About Phone> Software Information (Cài đặt> Về điện thoại> Thông tin phần mềm)` )
+
+### Lấy key Knox
+
+1. Vào đây tạo tài khoản Samsung và đăng ký là nhà phát triển: https://seap.samsung.com/enrollment
+2. Sau đó, vào link sau để tạo key: https://seap.samsung.com/license-keys/create#section-knox-sdk
+Bạn chọn loại key KPE (Knox Platform for Enterprise)
+Hệ thống đăng nhập của Samsung hình như hơi lỗi nên có thể bạn sẽ phải đăng nhập 2-3 lần.
+3. Key này có hiệu lực trong 3 tháng. Hết 3 tháng, bạn vào lại trang Samsung để tạo key mới.
+
+### Tiến hành cài đặt Adhell 3
+
+1. Cài apkEditorPro và chạy app này.
+2. Chọn "Select an APK File" rồi tìm đến file apk của Adhell
+3. Chọn "Common Edit".
+(Riêng cho Galaxy Note 9 (Pie): chọn "XML File Edit", chọn file "AndroidManifest.xml", tìm khoảng dòng thứ 6 sẽ có đoạn `package id: package=`. Từ đây làm tiếp bước 4)
+4. Ở phần "Package name", đổi tên sao cho khác biệt nhưng dễ nhớ với bạn
+- Tên mặc định Adhell là "com.frontend.adblocker", tốt nhất đổi vẫn nên giữ nguyên độ dài là 3.8.9 kí tự
+- Sau này với các bản Adhell mới, nếu bạn vẫn đổi theo tên này thì bạn sẽ cập nhật được Adhell. (Nếu dùng tên khác thì sẽ thành cài bản mới, máy sẽ hiện 2 bản Adhell!)
+Vd: Bạn tên Hải người yêu tên Hồng Hương thì có thể đổi thành "**hai**.**hong**tend.**huong**cker".
+5. Để ý "Rename the package name in resources.arsc" vẫn phải được chọn.
+6. Nhấn "Save"
+7. Nhấn "Install" để cài đặt Adhell 3.
+8. Mở Adhell 3. Lần đầu tiên chạy:
+- app sẽ đề nghị kích hoạt chức năng Admin, chọn "Enable Admin permission". 
+- điền key Knox vào rồi Submit/Activate License. Kể từ bây giờ Adhell 3 sẽ chạy bình thường.
+9. Vào Domains> Providers, thêm hostsVN-dạng-domain theo link sau:
+https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt
+10. Vào Domains> Blacklist, tạo thêm rule sau:
+com.android.chrome|*|53
+11. Về Home, gạt để kích hoạt Domain rules và Firewall rules.
+12. Do Google tích hợp thêm khả năng cho phép Chrome tự bỏ qua DNS trên máy để dùng trực tiếp 8.8.8.8, khiến bộ lọc có thể không còn tác dụng. Khi đó, bạn có thể tắt tính năng này bằng cách sau:
+- Trong Chrome, mở link "chrome://flags"
+- Ở ô tìm kiếm, gõ "async", bạn sẽ thấy "Async DNS Resolver". Chọn Disable tính năng này.
+
+Như vậy là đã hoàn thành. Chúc mừng bạn đã chịu khó làm theo hướng dẫn của chúng tôi. Hãy thử trải nghiệm nhé, đảm bảo bạn sẽ thấy cách chặn quảng cáo trên Samsung hiệu quả hơn rất nhiều trên các máy Android khác và bên iOS.
+
+Hình ảnh:
+http://imgur.com/gallery/aKhDQvu
