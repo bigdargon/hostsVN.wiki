@@ -12,7 +12,9 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 * Ứng dụng sẽ tạo `VPN` nhưng đây chỉ là local VPN nên toàn bộ truy cập sẽ `KHÔNG` gửi hay lưu trữ trên bất cứ máy chủ nào
 * Tương thích hoàn toàn với cả máy đã root hoặc chưa root
 
-_Chân thành cám ơn bạn **@duonghungmanh89** đã đóng góp ảnh chụp màn hình android để mình thực hiện viết bài wiki này!_
+_Chân thành cám ơn bạn **@duonghungmanh89** đã đóng góp ảnh chụp màn hình android để mình thực hiện viết bài wiki DNS66, Blokada và Virtual Hosts_
+
+_Chân thành cám ơn bạn **@nmhung1985** đã đóng góp bài viết wiki Adhell [#88](https://github.com/bigdargon/hostsVN/issues/88)_
 
 # DNS66
 
@@ -101,6 +103,8 @@ Bước 4: Android sẽ bắt đầu cài đặt VPN lên thiết bị, nhấn `
 ![](https://uphinhnhanh.com/images/2018/11/06/b3bb250e0f7b39ef0bd3a9d8570467f7.md.jpg)
 
 ## Adhell
+
+
 
 Adhell 3 - App chặn quảng cáo hiệu quả nhất cho riêng dòng máy Samsung
 
