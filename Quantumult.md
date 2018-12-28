@@ -57,7 +57,7 @@ Bước 9: Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`)
 
 ![](https://uphinhnhanh.com/images/2018/12/28/IMG-1154.md.jpg)
 
-Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) lần thứ 2
+Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) lần thứ 2, nhập passcode khi iOS yêu cầu
 
 ![](https://uphinhnhanh.com/images/2018/12/28/IMG-1155.md.jpg)
 
@@ -87,3 +87,26 @@ Xuất hiện như hình là đã thành công
 
 ![](https://uphinhnhanh.com/images/2018/12/28/IMG-1161.md.jpg)
 
+## Bật VPN của Quantumult
+
+Bước 12: Bật VPN tại màn hình chính của ứng dụng
+
+![](https://uphinhnhanh.com/images/2018/12/28/IMG-1143.md.jpg)
+
+Bước 13: Chọn `Allow` (Ngôn ngữ tiếng Việt là `Cho phép`) 
+
+![](https://uphinhnhanh.com/images/2018/12/28/IMG-1144.md.jpg)
+
+Bước 14: Tiến hành làm theo hướng dẫn của iOS để cài đặt VPN
+
+![](https://uphinhnhanh.com/images/2018/12/28/IMG-1145.md.png)
+
+## Cập nhật cấu hình
+
+Thực hiện như `Bước 2` để cập nhật lại cấu hình, Quantumult hiện tại chưa hỗ trợ tự động cập nhật
+
+## Báo lỗi
+
+> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
+
+Bước 15: Chuyển sang tab `Statistics` > `Request History`. Chụp ảnh màn hình log và gửi báo lỗi đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
