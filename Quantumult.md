@@ -29,8 +29,6 @@ Bước 2: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bi
 
 ![](https://uphinhnhanh.com/images/2018/12/28/IMG-1140.md.jpg)
 
-> Ngoài ra, nếu muốn chặn sạch sẽ quảng cáo từ Facebook, bạn có thể sử dụng đường dẫn cấu hình này https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN-quantumult-fb.conf **Lưu ý: ** Sử dụng cấu hình này sẽ làm các ứng dụng liên quan đến Facebook **KHÔNG hoạt động** (như Messenger, Instagram)
-
 Bước 3: Đợi ứng dụng tải tập tin cấu hình về
 
 ![](https://uphinhnhanh.com/images/2018/12/28/IMG-1141.md.png)
@@ -48,6 +46,8 @@ Bước 4: Tại tab `Setting` chọn `HTTPS`
 Bước 5: Bật tại mục `HTTPS Decryption`
 
 ![](https://uphinhnhanh.com/images/2018/12/28/IMG-1150.md.jpg)
+
+Bước 5.1: Nếu bạn muốn chặn hoàn toàn quảng cáo của Facebook, bạn thêm tên miền `graph.facebook.com` vào mục `DOMAIN`. **Lưu ý** nếu bạn thêm tên miền này, sẽ làm ứng dụng Facebook sẽ không hoạt động!
 
 Bước 6: Chọn `Generate Key & Root Certificate` để tạo chứng chỉ
 
