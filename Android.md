@@ -104,8 +104,6 @@ Bước 4: Android sẽ bắt đầu cài đặt VPN lên thiết bị, nhấn `
 
 ## Adhell
 
-
-
 Adhell 3 - App chặn quảng cáo hiệu quả nhất cho riêng dòng máy Samsung
 
 Riêng đối với Samsung, hãng này có tích hợp module Knox trong các dòng máy của họ để thực hiện các tính năng bảo mật đặc biệt độc quyền, trong đó có tính năng tường lửa. Tận dụng module này, các nhà phát triển đã viết app Adhell 3 để hỗ trợ chặn quảng cáo trên máy Samsung với các ưu điểm sau:
@@ -122,48 +120,65 @@ Riêng đối với Samsung, hãng này có tích hợp module Knox trong các d
 - Để tránh bị Samsung kiện tụng, bản thân tác giả chính không build sẵn app để chúng ta tải về. Tuy nhiên, trong cộng đồng có một người khác (CitizenXVIL) hỗ trợ build và đưa lên Mediafire. Nên cơ bản mà nói, ở phía chúng ta sẽ không có gì khác biệt, mà đây chỉ là thông tin thêm cho các bạn rõ.
 
 ### Tải về
-
 [MediaFire](https://www.mediafire.com/folder/sb37c6gmhqgbn/AdHell+3)
+
 Các bạn sẽ tải 2 file:
+
 1. App để sửa id của apk: apkEditorPro
 2. App Adhell 3:
 - Bản thông thường phù hợp đa số (hỗ trợ Knox 2.6 trở lên): ah3_v3.**1.1**.xxx
-- Bản cho Android Pie sẽ có thêm chú thích "supports pie" trong tên.
 - Bản cho Knox 2.5 trở xuống: ah3_v3.0.0.xxx
-(Để biết phiên bản Knox máy mình là gì, bạn vào `Settings> About Phone> Software Information (Cài đặt> Về điện thoại> Thông tin phần mềm)` )
+- (Để biết phiên bản Knox máy mình là gì, bạn vào `Settings> About Phone> Software Information (Cài đặt> Về điện thoại> Thông tin phần mềm)` )
 
 ### Lấy key Knox
 
 1. Vào đây tạo tài khoản Samsung và đăng ký là nhà phát triển: https://seap.samsung.com/enrollment
-2. Sau đó, vào link sau để tạo key: https://seap.samsung.com/license-keys/create#section-knox-sdk
-Bạn chọn loại key KPE (Knox Platform for Enterprise)
-Hệ thống đăng nhập của Samsung hình như hơi lỗi nên có thể bạn sẽ phải đăng nhập 2-3 lần.
-3. Key này có hiệu lực trong 3 tháng. Hết 3 tháng, bạn vào lại trang Samsung để tạo key mới.
+2. Sau đó, vào link sau để tạo key KPE (Knox Platform for Enterprise): https://seap.samsung.com/license-keys/generate
+- Hệ thống đăng nhập của Samsung hình như hơi lỗi nên có thể bạn sẽ phải đăng nhập 2-3 lần.
+- Vẫn để loại key là "Development Key".
+- KHÔNG CHỌN "Recommended: Generate a backwards compatible key". (Nhưng nếu máy bạn là Knox 2.7.1 trở xuống và bạn muốn thì có thể thử)
+- "Add key alias": ý nghĩa là ghi bí danh cho key để nhớ là mình tạo key cho mục đích gì, ghi ngắn ngắn vài kí tự là hợp lý (không khoảng trắng hay kí tự đặc biệt).
+- Nhấn "Get License Key" và chọn Agree ở khung thông báo thỏa thuận.
 
-### Tiến hành cài đặt Adhell 3
+3. Bạn sẽ được cấp key bắt đầu bằng KLM, dài 35 kí tự bao gồm cả dấu gạch ngang. Key này có hiệu lực trong 3 tháng. Hết 3 tháng, bạn vào lại trang Samsung để tạo key mới.
+
+### Đổi tên và cài đặt Adhell 3
 
 1. Cài apkEditorPro và chạy app này.
 2. Chọn "Select an APK File" rồi tìm đến file apk của Adhell
-3. Chọn "Common Edit".
-(Riêng cho Galaxy Note 9 (Pie): chọn "XML File Edit", chọn file "AndroidManifest.xml", tìm khoảng dòng thứ 6 sẽ có đoạn `package id: package=`. Từ đây làm tiếp bước 4)
-4. Ở phần "Package name", đổi tên sao cho khác biệt nhưng dễ nhớ với bạn
+3. Chọn "Common Edit"> đổi tên ở phần "Package name".
+- **Lưu ý cho Note 9 và/hoặc Pie**: Có thể cách hiệu quả hơn là chọn "XML File Edit"> chọn file "AndroidManifest.xml", ngay dòng thứ 6 sẽ có đoạn `package=`
+4. Đổi tên sao cho khác biệt nhưng dễ nhớ với bạn 
 - Tên mặc định Adhell là "com.frontend.adblocker", tốt nhất đổi vẫn nên giữ nguyên độ dài là 3.8.9 kí tự
 - Sau này với các bản Adhell mới, nếu bạn vẫn đổi theo tên này thì bạn sẽ cập nhật được Adhell. (Nếu dùng tên khác thì sẽ thành cài bản mới, máy sẽ hiện 2 bản Adhell!)
-Vd: Bạn tên Hải người yêu tên Hồng Hương thì có thể đổi thành "**hai**.**hong**tend.**huong**cker".
-5. Để ý "Rename the package name in resources.arsc" vẫn phải được chọn.
-6. Nhấn "Save"
+Vd: Bạn tên Hải người yêu tên Hương thì có thể đổi thành "com.**hai**ntend.**huong**cker".
+5. Ngay khi bắt đầu sửa tên bằng Common Edit, giao diện APK Editor Pro sẽ hiện thêm thiết lập, hãy để ý và chắc chắn là "Rename the package name in resources.arsc" vẫn phải được chọn.
+- **Lưu ý cho Note 9 và/hoặc Pie**: Nếu vẫn đang dùng cách _Common Edit_, ở phần "Minimum SDK Version" bạn điền **14**.
+6. Tìm và nhấn các nút/biểu tượng có ý nghĩa là "Save" (Lưu)
 7. Nhấn "Install" để cài đặt Adhell 3.
-8. Mở Adhell 3. Lần đầu tiên chạy:
-- app sẽ đề nghị kích hoạt chức năng Admin, chọn "Enable Admin permission". 
+
+### Khởi chạy, cấu hình và sử dụng Adhell 3
+
+1. Mở Adhell 3. Lần đầu tiên chạy:
+- app sẽ đề nghị kích hoạt chức năng Admin, chọn "Enable Admin permission"> "Activate"
 - điền key Knox vào rồi Submit/Activate License. Kể từ bây giờ Adhell 3 sẽ chạy bình thường.
-9. Vào Domains> Providers, thêm hostsVN-dạng-domain theo link sau:
+2. Vào Domains> Providers, thêm hostsVN-dạng-domain theo link sau:
 https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt
-10. Vào Domains> Blacklist, tạo thêm rule sau:
-com.android.chrome|*|53
-11. Về Home, gạt để kích hoạt Domain rules và Firewall rules.
-12. Do Google tích hợp thêm khả năng cho phép Chrome tự bỏ qua DNS trên máy để dùng trực tiếp 8.8.8.8, khiến bộ lọc có thể không còn tác dụng. Khi đó, bạn có thể tắt tính năng này bằng cách sau:
+3. Vào Domains> Blacklist, tạo thêm các rule sau:
+`com.android.chrome|*|53`
+Lưu ý cho Note 9 và/hoặc Pie: thêm `com.sec.android.app.sbrowser|*|53`
+4. Về Home, gạt để kích hoạt Domain rules và Firewall rules.
+5. Do Google tích hợp thêm khả năng cho phép Chrome tự bỏ qua DNS trên máy để dùng trực tiếp 8.8.8.8, khiến bộ lọc có thể không còn tác dụng. Khi đó, bạn có thể tắt tính năng này bằng cách sau:
 - Trong Chrome, mở link "chrome://flags"
 - Ở ô tìm kiếm, gõ "async", bạn sẽ thấy "Async DNS Resolver". Chọn Disable tính năng này.
+
+### Khắc phục một số vấn đề
+
+1. Nếu bạn cần gỡ bỏ Adhell 3 thì nhớ hủy quyền hạn quản trị viên bằng cách vào `Cài đặt> Màn hình khóa và bảo mật> Cài đặt bảo mật khác> Ứng dụng quản trị thiết bị` (Settings> Lock screen and security> Other security settings> Device admin apps).
+2. Nếu không kích hoạt được Adhell 3 thì bạn hãy thử lần lượt hoặc kết hợp các bước sau:
+- Tạo và cài với tên khác
+- Revoke key cũ và tạo key mới
+- KHÔNG đổi tên, KHÔNG dùng APK Editor làm gì, cài luôn bản gốc tải từ Mediafire!
 
 Như vậy là đã hoàn thành. Chúc mừng bạn đã chịu khó làm theo hướng dẫn của chúng tôi. Hãy thử trải nghiệm nhé, đảm bảo bạn sẽ thấy cách chặn quảng cáo trên Samsung hiệu quả hơn rất nhiều trên các máy Android khác và bên iOS.
 
