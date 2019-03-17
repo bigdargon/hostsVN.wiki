@@ -24,41 +24,45 @@ Lưu ý:
 
 Bước 1: Sau khi tải ứng dụng, chọn `Privacy Setting`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/9737d7c5ed1762ef4e615b916ff097c1.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B01.jpeg)
 
 Bước 2: Chọn `Add Subscription`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/ec06472aa7b2aca818ce5ca4dbfeac47.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B02.jpeg)
 
 Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts vào trường `URL` và nhấn nút `Done`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/ec05b5814cce52646197ed2f3674a1c0.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B03.jpeg)
 
 Và đợi một lát để ứng dụng tải tập tin `hosts` vào
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/16d399d85d0dd42048d06fd6d3f64e5f.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B03-1.jpeg)
 
 Bước 4: Adguard hiện như hình là đã thêm thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/0a171f86d4c5c23586eef628dd84e77e.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B04.jpeg)
 
 ## Bật VPN của Adguard Pro
 
 Bước 5: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/99ef6e2b0b555c1690a1c36172395ea7.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B05.jpg)
 
 Bước 6: Chọn `Allow` hoặc `Cho phép` tại popup hiện lên để tiến hành cho phép ứng dụng thêm VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/4b8d41198e344dac65802dd0d19cadfb.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B06.jpg)
 
 Bước 7: iOS chuyển sang mục VPN để tiến hành thêm VPN, sau khi hoàn tất iOS sẽ chuyển trở về Adguard Pro
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/3b5fde4cae4ecfb0fb3301c8d015979c.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B07.png)
 
 Bước 8: Sau khi trở về ứng dụng, bật tại mục `Status` như hình là thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/926f0c1b46c1ce5d978599b764895e75.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B08.jpg)
+
+Bước 8.1: Sau khi trở lại màn hình chính của ứng dụng, chọn `Advanced Settings` > bật `Restart when Network Changes` như hình để `VPN` tự khởi động mỗi khi thiết bị đổi mạng truy cập
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B08-1.jpg)
 
 ## Thêm danh sách Adguard đã cài sẵn
 
@@ -66,19 +70,19 @@ Ngoài ra, bạn nên thêm danh sách của Adguard để chặn tốt hơn. Th
 
 Bước 9: Chọn `Here` được đánh dấu như hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/23a5447bfa4420d5dda689c652f872d3.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B09.jpeg)
 
 Bước 10: Chọn dòng `Adguard SDN filter`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/39b1f3e08766dd9351333bb70da031ce.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B10.jpeg)
 
 Ứng dụng sẽ tự động điền các mục, chọn `Done` để ứng dụng tải danh sách
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/d8db06ecca8a54640c6138d488b5d486.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B10-1.jpeg)
 
 Bước 11: Sau khi ứng dụng hoàn tất như hình là đã thêm thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5b61b169f08b18bcf09436f1883ad0.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B11.jpeg)
 
 > Bạn có thể thêm danh sách chặn khác tùy ý nhưng thêm quá nhiều sẽ gây tràn bộ nhớ dẫn đến VPN bị lỗi liên tục. Theo kinh nghiệm sử dụng của mình thêm 2 địa chỉ như trên là chặn ổn định.
 
@@ -96,10 +100,10 @@ Một số bạn vẫn còn sử dụng phiên bản cũ v1.2.1 (phiên bản ch
 
 Bước 12: Tại màn hình chính, nhấn vào vị trí được đánh dấu trên hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/11df2f545d1ecd39e3c0a5cf65a478b5.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B12.jpg)
 
 Bước 13: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adguard Pro và chụp phần log tô màu đỏ như hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/4b705bde11619a3bdf1fc7c70a97a5f1.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B13.jpg)
 
 Bước 14: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
