@@ -21,53 +21,53 @@ Lưu ý:
 
 Bước 1: Sau khi tải và mở ứng dụng, chọn `Default` như hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/a5078c14d5c9349dfaa82b0b214a06fe.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B01.jpeg)
 
 Bước 2: Tại mục `IMPORT` chọn dòng `Download Profile form URL`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/b6a0d382cec1e22bb05e3afe3248f807.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B02.jpeg)
 
 Bước 3: Xóa `http://` (hoặc bất kỳ ký tự trong popup bật lên) sau đó dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download Profile` hiện lên, sau đó nhấn `OK` để ứng dụng tải tập tin cấu hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/3551aa825a52ff4eb0a70edf5d216a50.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B03.jpeg)
 
 Bước 4: Sau khi ứng dụng tải về và hiện như hình là đã thành công, nhấn `Done` để hoàn tất
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/e3253b56cd9c73cceccf31300a627efe.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B04.jpeg)
 
 ## Bật VPN của Surge
 
 Bước 5: Tại màn hình chính của Surge, bạn kiểm tra mục đánh dấu đã hiện đúng `hostsVN` chưa. Nếu đã đúng, nhấn `SETUP` để bắt đầu
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/c35cf595a7d0fbb2b04504b8e8455fd7.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B05.jpeg)
 
 Bước 6: Chọn `Allow` hoặc `Cho phép` để chuyển sang màn hình cài đặt VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/b735c382cb874fa23d9fba8f1193dfc6.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B06.jpeg)
 
 Tiến hành thực hiện theo các hướng dẫn của iOS để thêm VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/1a9204cdb43ad27b36396ed0170fce6d.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B06-1.png)
 
 Bước 7: Sau khi thêm VPN thành công, tự động chuyển về ứng dụng Surge. Nếu bạn thấy có dòng chữ `START` là đã thêm VPN thành công.
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/b5bb5dc0d71ef4cf1e490d7bfc7e7351.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B07.jpeg)
 
 Bước 8: Nhấn `START` để bắt đầu chặn, ứng dụng hiện `STOP` nghĩa là quá trình chặn đã thực hiện thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/ffd313ec02c44911dc0b50d06f188fa0.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B08.jpeg)
 
 ## Cập nhật cấu hình
 
-> Mặc định, cứ sau 12 tiếng Surge sẽ tự động cập nhật. Tuy nhiên, nếu muốn buộc ứng dụng Surge cập nhật bạn thực hiện như `Bước 1` để vào mục `Profile` và tiếp tục các bước dưới đây
+> Mặc định, cứ sau 6 tiếng Surge sẽ tự động cập nhật. Tuy nhiên, nếu muốn buộc ứng dụng Surge cập nhật bạn thực hiện như `Bước 1` để vào mục `Profile` và tiếp tục các bước dưới đây
 
 Bước 9: Sau khi vào mục `Profile` tại dòng cấu hình `hostsVN` vuốt sang trái để hiện tùy chọn như hình, chọn `Update Now` để bắt đầu cập nhật
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/5faf85662e0a86b1474d1aaac1aaa9d3.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B09.jpeg)
 
 Bước 10: Đợi ứng dụng tải tập tin cấu hình về để cập nhật. Sau khi hoàn tất nhấn `Done` để kết thúc
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/206def05938ddf2dacb54d4de0bcc5d5.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B10.png)
 
 ## Báo lỗi
 
@@ -77,8 +77,8 @@ Bước 11: Surge mặc luôn ghi nhận log trong quá trình truy cập nên b
 
 Bước 12: Từ màn hình chính của ứng dụng, chọn tab `Analytis` tại mục `CURRENT SESSION` chọn dòng `Recent requests`
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/7ba47e540eb782f908f7e73192952aac.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B12.jpeg)
 
 Bước 13: Chụp ảnh màn hình log và gửi báo lỗi đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/eb065b0cd39334f2a131deb069b8f23e.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B13.jpeg)
