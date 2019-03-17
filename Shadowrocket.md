@@ -23,49 +23,49 @@ Lưu ý:
 
 Bước 1: Sau khi tải Shadowrocket, tại màn hình chính chọn tab `Config` sau đó chọn `Add Configuration`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/1b5f1a86dc8498b8f027e4eec42bd9f0.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B01.jpeg)
 
 Bước 2: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download config form given url...` hiện lên, sau đó nhấn `Download` để ứng dụng thêm tập tin cấu hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/99e6c1bb46215e4d9aa3762a06cff6ef.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B02.jpeg)
 
 Bước 3: Sau khi đã thêm thành công, chọn dòng cấu hình đã thêm
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/af90b94f41b3e8cf9b27adbdc670db48.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B03.jpeg)
 
 Bước 4: Chọn `Use config`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/7a320967442918fa60c0ad443e15ce21.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B04.jpeg)
 
 Và đợi ứng dụng tải tập tin cấu hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/bba6708fa3aa26072af435a705d1408d.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B04-1.jpeg)
 
 Bước 5: Sau khi tải tập tin cấu hình hoàn tất, popup `Save Proxy Servers` xuất hiện, bạn phải chọn `Save` để lưu lại. Nếu `Cancel` ở bước này khi bật cấu hình sẽ dẫn đến mất kết nối mạng.
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/5f7bd1473b8638aa7e1abcac6bbd87cb.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B05.jpeg)
 
 Bước 6: Sau khi hoàn tất, tại dòng `hostsVN` có hiện nút màu cam phía trước và dấu tick xanh phía sau là đã thực hiện thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/343dfa1149ea130a604469617d8f2b97.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B06.jpeg)
 
 ## Bật VPN của Shadowrocket
 
 Bước 7: Trở về tab `Home` tại dòng `Not Connected`, bật lên để tiến hành thêm VPN. Lưu ý, nếu ở `Bước 5` bạn đã chọn lưu proxy thì tại mục `SERVER` sẽ có dòng `hostsVN` như hình, nếu không có bạn thực hiện lại từ `Bước 4` vì nếu không có bật VPN sẽ bị mất kết nối mạng.
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/a2035bed7ac9e3b623d2fc3ef35d7f7d.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B07.jpeg)
 
 Bước 8: Chọn `Allow` hoặc `Cho phép` để chuyển sang màn hình cài đặt VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/132b221aabac6b11eddc860ef0c4a649.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B08.jpeg)
 
 Tiến hành thực hiện theo các hướng dẫn của iOS để thêm VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/264ace1f22a024bfafd03cbaba051c0d.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B08-1.png)
 
 Bước 9: Sau khi trở về màn hình chính ứng dụng, bật công tắc tại dòng `Not Connected`. Khi `Not Connected` chuyển thành `hostsVN` là đã thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/a13ed3e3b2fbdadb3d11b6277e135f66.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B09.jpeg)
 
 ## Cập nhật cấu hình
 
@@ -79,19 +79,19 @@ Bạn thực hiện theo các `Bước 4` và `Bước 5` như trên để cập
 
 Bước 10: Chuyển sang tab `Data` tại mục `LOGGING` chọn `Proxy` như hình
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/f245f1921d0e22dea78be2c1ade25d06.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B10.jpeg)
 
 Bước 11: Bật tại tùy chọn `Enable logging`
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/499cf8d1eeede183292c0e6ef8b45e87.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B11.jpeg)
 
 Như hình là đã thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/f38aa4cc966d854862799b82fb26ddd4.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B11-1.jpeg)
 
 Bước 12: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Shadowrocket, chọn log mà ứng dụng vừa tạo ra, chọn tab `REJECT` và chụp màn hình tại tab này để đính kèm báo lỗi
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/d3bebaeb8b3c207f9e3aa08832188902.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B12.jpeg)
 
 Bước 13: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
 
@@ -101,15 +101,15 @@ Bước 13: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues đ�
 
 Bước 14: Truy cập thẻ `Setings` chọn dòng `On Demand`
 
-![](https://uphinhnhanh.com/images/2018/12/08/IMG-0983.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B14.jpeg)
 
 Bước 15: Bật dòng `On Demand` như hình
 
-![](https://uphinhnhanh.com/images/2018/12/08/IMG-0984.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B15.jpeg)
 
 Ứng dụng thông báo `Success` là đã bật thành công
 
-![](https://uphinhnhanh.com/images/2018/12/08/IMG-0986.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B15-1.png)
 
 Bước 16: Lần lượt thêm 4 dòng sau vào ô `Add Domain` nhấn `Xong` sau khi nhập mỗi dòng để ứng dụng lưu lại
 * `*.icloud.com`
@@ -117,6 +117,6 @@ Bước 16: Lần lượt thêm 4 dòng sau vào ô `Add Domain` nhấn `Xong` s
 * `*.apple.com`
 * `apple.com`
 
-![](https://uphinhnhanh.com/images/2018/12/08/IMG-0985.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Shadowrocket_B16.jpeg)
 
 Sau khi nhập và ứng dụng lưu các tên miền đã nhập là đã hoàn thành bật tính năng tự động kích hoạt `VPN` mỗi khi khởi động thiết bị.
