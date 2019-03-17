@@ -23,91 +23,91 @@ Lưu ý:
 
 Bước 1: Mở ứng dụng, vào tab `Setting`, chọn `Download form...` tại phần `CONFIGURATION` 
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1139.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B01.jpeg)
 
 Bước 2: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN-quantumult.conf vào popup `Download Configuration` sau đó nhấn `OK`
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1140.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B02.jpeg)
 
 Bước 3: Đợi ứng dụng tải tập tin cấu hình về
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1141.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B03.png)
 
 Sau khi ứng dụng tải về nhấn `Save` để lưu lại
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1142.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B03-1.jpeg)
 
 ## Bật tính năng HTTPS
 
 Bước 4: Tại tab `Setting` chọn `HTTPS`
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1148.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B04.jpeg)
 
 Bước 5: Bật tại mục `HTTPS Decryption`
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1150.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B05.jpeg)
 
 Bước 5.1: Nếu bạn muốn chặn hoàn toàn quảng cáo của Facebook, bạn thêm tên miền `graph.facebook.com` vào mục `DOMAIN`. **Lưu ý** nếu bạn thêm tên miền này, sẽ làm ứng dụng Facebook sẽ không hoạt động!
 
 Bước 6: Chọn `Generate Key & Root Certificate` để tạo chứng chỉ
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1151.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B06.jpeg)
 
 Bước 7: Nhấn `Save` để ứng dụng chuyển sang Safari
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1152.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B07.jpeg)
 
 Bước 8: Nhấn `Allow` (Ngôn ngữ tiếng Việt là `Cho phép`) để bắt đầu cài đặt chứng chỉ mà ứng dụng vừa tạo
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1153.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08.jpeg)
 
 Bước 9: Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) 
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1154.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09.jpeg)
 
 Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) lần thứ 2, nhập passcode khi iOS yêu cầu
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1155.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09-1.jpeg)
 
 Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) lần thứ 3
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1156.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09-2.jpeg)
 
 Nhấn `Done` (Ngôn ngữ tiếng Việt là `Xong`) để hoàn tất
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1157.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09-3.jpeg)
 
 ## Tin cậy chứng chỉ
 
 Bước 10: Vào `Setting > General > About > Certificate Trust Settings` (Ngôn ngữ tiếng Việt là `Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`)
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1158.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B10.jpeg)
 
 Bước 11: Bật tin cậy chứng chỉ `Quantumult Custom Root Certificate`
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1159.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B11.jpeg)
 
 Chọn `Continue` (Ngôn ngữ tiếng Việt là `Tiếp tục`)
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1160.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B11-1.jpeg)
 
 Xuất hiện như hình là đã thành công
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1161.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B11-2.jpeg)
 
 ## Bật VPN của Quantumult
 
 Bước 12: Bật VPN tại màn hình chính của ứng dụng
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1143.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B12.jpeg)
 
 Bước 13: Chọn `Allow` (Ngôn ngữ tiếng Việt là `Cho phép`) 
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1144.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B13.jpeg)
 
 Bước 14: Tiến hành làm theo hướng dẫn của iOS để cài đặt VPN
 
-![](https://uphinhnhanh.com/images/2018/12/28/IMG-1145.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B14.png)
 
 ## Cập nhật cấu hình
 
