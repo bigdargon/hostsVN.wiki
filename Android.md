@@ -16,6 +16,10 @@ _Chân thành cám ơn bạn **@duonghungmanh89** đã đóng góp ảnh chụp 
 
 _Chân thành cám ơn bạn **@nmhung1985** đã đóng góp bài viết wiki Adhell [#88](https://github.com/bigdargon/hostsVN/issues/88)_
 
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
+
 # DNS66
 
 [Github](https://github.com/julian-klode/dns66) | [Tải từ F-Droid](https://f-droid.org/app/org.jak_linux.dns66) | [Phiên bản](https://github.com/julian-klode/dns66/releases) ![](https://img.shields.io/github/release/julian-klode/dns66.svg)
