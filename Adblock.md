@@ -17,43 +17,47 @@ Lưu ý:
 * Khi cập nhật tên miền mới, ứng dụng chỉ thêm mới chứ không xóa những tên miền bị chặn đã xóa (xóa những tên miền chặn nhầm hoặc gây lỗi ứng dụng khác).
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
+
 ## Thêm danh sách chặn
 
 Bước 1: Sau khi tải về và mở ứng dụng, chọn `Setting` để bắt đầu thêm danh sách chặn
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/7c3471140c12cf75e81c179832c503aa.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B01.jpg)
 
 Bước 2: Tại mục `ADBLOCK DNS PROXY` chọn dòng `Manage DNS Rule`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/3d98f2f265a5caca531c2c758bf0e962.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B02.jpg)
 
 Bước 3: Chọn `+ Add IP address` để thêm dãy IP
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/ffaeca6f46ee4e56f8a1c764f43304e0.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B03.jpg)
 
 Bước 4: Tại trường `IPV4 ADDRESS` nhập `0.0.0.0` và trường `IPV6 ADDRESS` nhập `::0` như hình sau đó nhấn `Done`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/b519336aa5fe9f9cc79976d0e01d538e.md.jpg) 
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B04.jpg) 
 
 Bước 5: Sau khi thêm IP hoàn tất, chọn `Save` và trở về màn hình `Setting`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/f3be300c31a603db14e4e55963d18c3b.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B05.jpg)
 
 Bước 6: Tại màn hình `Setting` chọn `Import DNS rules`
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/3f16796916d2ca1723e782bcc79c46bf.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B06.jpg)
 
 Bước 7: Dán địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/3794102f3c9dd876633798158a937651.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B07.jpg)
 
 Nếu lần đầu thêm danh sách chặn, ứng dụng sẽ load khá lâu để tạo DNS
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/5cca99cc6d53c1ea4f9f84de6916d173.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B07-1.jpg)
 
 Bước 8: Sau khi quá trình load DNS hoàn tất, ứng dụng sẽ hiển thị số lượng tên miền có trong danh sách đã load.
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/e0d032397c64479e054523b1824e8b03.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B08.jpg)
 
 Bước 9: Trở về màn hình chính để bắt đầu thêm VPN
 
@@ -61,23 +65,23 @@ Bước 9: Trở về màn hình chính để bắt đầu thêm VPN
 
 Bước 10: Từ màn hình chính ứng dụng, kéo dòng "Slide up to enable" theo hướng mũi tên
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/191532d6797d2e1aa78346e719151dd0.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B10.jpg)
 
 Bước 11: Popup `SETUP` xuất hiện, chọn `Continue` để tiếp tục
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/3c6b31bcc3ac783641a7ca6edc216746.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B11.jpg)
 
 Bước 12: Chọn `Allow` hoặc `Cho phép` ở popup hiện lên để cho phép ứng dụng thêm VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/2189988724629fdc6cb74b4d066d6701.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B12.jpg)
 
 Bước 13: Làm theo hướng dẫn của iOS để thêm cấu hình VPN
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/1fe52a19109612278da84ccad96f66e5.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B13.png)
 
 Bước 14: Sau khi cài đặt VPN hoàn tất, iOS tự động chuyển về ứng dụng Adblock, nếu bạn thấy dấu tick màu xanh và có dòng chữ `Adblock is enabled` như hình là đã thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/9b10c6c9772f5ef5279541f167741477.md.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B14.jpg)
 
 ## Cập nhật danh sách
 
@@ -85,7 +89,7 @@ Bước 14: Sau khi cài đặt VPN hoàn tất, iOS tự động chuyển về 
 
 Thực theo các `Bước 6` và `Bước 7` để thực hiện cập nhật tên miền. Nếu tên miền trên địa chỉ đã có và trùng với tên miền đã thêm trong ứng dụng, Adblock sẽ tự động bỏ qua và hiển thị popup thông báo như hình, bạn nhấn `OK` để cho qua.
 
-![](https://sv1.uphinhnhanh.com/images/2018/08/25/606641060cb000f73a8b6c2ceaeffafe.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B09.JPG)
 
 ## Báo lỗi
 
@@ -95,14 +99,14 @@ Bạn thực hiện vào `Setting` như `Bước 1` sau đó làm theo các bư�
 
 Bước 15: Tại mục `ADBLOCK DNS PROXY LOG` bật tùy chọn `Enable DNS logging`
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/4c48a9e29c04fee641b33707afdbac46.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B15.jpg)
 
 Bật như hình là đã thành công
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/ffcea3c40ce9b4030bc50b28ab85f483.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B16.jpg)
 
 Bước 16: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adblock và chụp phần log có dấu như hình dưới
 
-![](https://sv1.uphinhnhanh.com/images/2018/09/02/b835f9ef5e89230699a4d2b46e20327a.md.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B17.png)
 
 Bước 17: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
