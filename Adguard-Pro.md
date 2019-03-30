@@ -20,6 +20,10 @@ Lưu ý:
 * Tuy ứng dụng đã ngừng phát triển nhưng Adguard Pro vẫn chặn quảng cáo bằng VPN khá tốt.
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
+
 ## Thêm danh sách chặn
 
 Bước 1: Sau khi tải ứng dụng, chọn `Privacy Setting`
