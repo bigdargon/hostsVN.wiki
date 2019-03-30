@@ -7,10 +7,6 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 5. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
 6. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
 
-## Chuẩn bị
-
-Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
-
 # Giới thiệu
 
 Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
@@ -22,6 +18,10 @@ Lưu ý:
 * Shadowrocket có tính năng tương tự như Surge Pro như kết nối thông qua `Proxy` hay lọc từ khóa tên miền, nhưng giá rẻ hơn rất nhiều.
 * Tính năng lọc `HTTPS` phân giải tên miền sử dụng giao thức https tuy nhiên một số tên miền sẽ gây lỗi trong ứng dụng (vd như ứng dụng `Facebook`) do chứng chỉ không được xác thực. Mặc dù vậy bạn thích vọc phá có thể thử!
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
+
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
 
 ## Thêm cấu hình vào Shadowrocket
 
