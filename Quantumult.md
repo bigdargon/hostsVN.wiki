@@ -19,6 +19,10 @@ Lưu ý:
 * Với ứng dụng Quantumult bật tính năng lọc `HTTPS` giúp việc lọc **HOÀN TOÀN** quảng cáo ở các ứng dụng Youtube, Spotify
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn `START` để bật trở lại. Bạn có thể thêm widget từ màn hình thông báo để bật nhanh hơn.
 
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
+
 ## Thêm cấu hình vào Quantumult
 
 Bước 1: Mở ứng dụng, vào tab `Setting`, chọn `Download form...` tại phần `CONFIGURATION` 
