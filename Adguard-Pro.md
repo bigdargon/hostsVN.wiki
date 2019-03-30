@@ -5,7 +5,7 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 3. [Bật VPN của Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adguard-pro)
 4. [Thêm danh sách Adguard đã cài sẵn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-adguard-%C4%91%C3%A3-c%C3%A0i-s%E1%BA%B5n)
 5. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
-6. [Ứng dụng Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#%E1%BB%A8ng-d%E1%BB%A5ng-adguard-pro-v1)
+6. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
 7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
@@ -94,9 +94,9 @@ Bước 11: Sau khi ứng dụng hoàn tất như hình là đã thêm thành c�
 
 Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo `Bước 1` và chọn `Check for Updates`
 
-## Ứng dụng Adguard Pro v1
+## Adguard Pro v1
 
-Một số bạn vẫn còn sử dụng phiên bản cũ v1.2.1 (phiên bản chặn quá mạnh nên Apple đã tuýt còi), bạn copy tên miền từ địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt rồi dán vào mục `Blacklist` là được.
+Một số vẫn còn sử dụng phiên bản cũ v1.2.1, copy danh sách tên miền từ địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt rồi dán vào mục `Blacklist` là được. Nhưng khuyến cáo bạn nên sử dụng phiên bản v2 do v2 đã hỗ trợ tính năng tải **bộ lọc khác từ bên ngoài** (v1 chỉ sử dụng bộ lọc mặc định của Adguard) và hỗ trợ cập nhật từ danh sách có sẵn **không cần phải copy**.
 
 ## Báo lỗi
 
@@ -108,6 +108,8 @@ Bước 12: Tại màn hình chính, nhấn vào vị trí được đánh dấu
 
 Bước 13: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adguard Pro và chụp phần log tô màu đỏ như hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B13.jpg)
+Màu `xanh` có nghĩa là tên miền được đưa vào danh sách loại từ, màu `đỏ` là đã bị chặn và màu `vàng` là ứng dụng chỉ đánh dấu Tracker (không chặn). Log chỉ có ý nghĩa theo dõi chứ không gây ảnh hưởng gì.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B13.png)
 
 Bước 14: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
