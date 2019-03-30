@@ -41,6 +41,13 @@ Tải ứng dụng: https://itunes.apple.com/app/my-tune-device/id1100377074?mt=
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_OptOut_iOS_B05-1.jpg)
 
+Tiếp tục đến các bài hướng dẫn cài đặt
+* Surge - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Surge)
+* Adguard Pro - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)
+* Quantumult - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Quantumult)
+* Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
+* Adblock - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adblock)
+
 # PC
 
 Bước 1: Truy cập vào [myaccount.google.com](https://myaccount.google.com) >  Đăng nhập tài khoản Google của mình. Hoặc nhấn trái chuột vào góc vuông trên bên phải màn hình, chọn `My Account` (Tài khoản của tôi) và tiến hành đăng nhập tài khoản Google.
