@@ -7,6 +7,10 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 5. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
 6. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
 
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
+
 # Giới thiệu
 
 Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
