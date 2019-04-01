@@ -1,12 +1,13 @@
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Quantumult
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Quantumult#gi%E1%BB%9Bi-thi%E1%BB%87u)
-2. [Thêm cấu hình vào Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-quantumult)
-3. [Bật tính năng HTTPS](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%E1%BA%ADt-t%C3%ADnh-n%C4%83ng-https)
-4. [Tin cậy chứng chỉ](https://github.com/bigdargon/hostsVN/wiki/Quantumult#tin-c%E1%BA%ADy-ch%E1%BB%A9ng-ch%E1%BB%89)
-5. [Bật VPN của Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%E1%BA%ADt-vpn-c%E1%BB%A7a-quantumult)
-6. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Quantumult#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
-7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%C3%A1o-l%E1%BB%97i)
+2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Quantumult#chu%E1%BA%A9n-b%E1%BB%8B)
+3. [Thêm cấu hình vào Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-quantumult)
+4. [Bật tính năng HTTPS](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%E1%BA%ADt-t%C3%ADnh-n%C4%83ng-https)
+5. [Tin cậy chứng chỉ](https://github.com/bigdargon/hostsVN/wiki/Quantumult#tin-c%E1%BA%ADy-ch%E1%BB%A9ng-ch%E1%BB%89)
+6. [Bật VPN của Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%E1%BA%ADt-vpn-c%E1%BB%A7a-quantumult)
+7. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Quantumult#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
+8. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
 
