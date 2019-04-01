@@ -114,6 +114,8 @@ Bước 14: Tiến hành làm theo hướng dẫn của iOS để cài đặt VP
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B14.png)
 
+_**Lưu ý**_, ứng dụng không tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
+
 ## Cập nhật cấu hình
 
 Thực hiện như `Bước 2` để cập nhật lại cấu hình, Quantumult hiện tại chưa hỗ trợ tự động cập nhật
