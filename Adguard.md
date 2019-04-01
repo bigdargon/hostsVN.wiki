@@ -1,9 +1,10 @@
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong Safari trên hệ điều hành iOS bằng Adguard Free
 
-1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard)
-2. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
-3. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
-4. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard#chu%E1%BA%A9n-b%E1%BB%8B)
+3. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+4. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
+5. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
 
 # Giới thiệu
 
@@ -16,6 +17,10 @@ Lưu ý:
 * Sử dụng bộ lọc của ứng dụng để chặn hoàn toàn quảng cáo khi sử dụng `Safari` để lướt web, xem phim, nghe nhạc,...
 * Nếu đã mua ứng dụng `Adguard Pro` thì chỉ cần bật thêm bộ lọc mà không cần phải tải thêm ứng dụng.
 * **Ngoài ra,** bạn có thể dùng chung với dụng [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge). Đây là combo chặn quảng cáo trên Safari và trong ứng dụng khác hoàn toàn **miễn phí**.
+
+## Chuẩn bị
+
+Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
 
 ## Bật bộ lọc
 
