@@ -62,6 +62,8 @@ Bước 8: Nhấn `START` để bắt đầu chặn, ứng dụng hiện `STOP` 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B08.jpeg)
 
+_**Lưu ý**_, ứng dụng không tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
+
 ## Cập nhật cấu hình
 
 > Mặc định, cứ sau 6 tiếng Surge sẽ tự động cập nhật. Tuy nhiên, nếu muốn buộc ứng dụng Surge cập nhật bạn thực hiện như `Bước 1` để vào mục `Profile` và tiếp tục các bước dưới đây
