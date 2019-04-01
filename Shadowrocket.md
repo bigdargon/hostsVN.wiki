@@ -1,11 +1,12 @@
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Shadowrocket
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#gi%E1%BB%9Bi-thi%E1%BB%87u)
-2. [Thêm cấu hình vào Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-shadowrocket)
-3. [Bật VPN của Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%E1%BA%ADt-vpn-c%E1%BB%A7a-shadowrocket)
-4. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
-5. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
-6. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
+2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#chu%E1%BA%A9n-b%E1%BB%8B)
+3. [Thêm cấu hình vào Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-shadowrocket)
+4. [Bật VPN của Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%E1%BA%ADt-vpn-c%E1%BB%A7a-shadowrocket)
+5. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
+6. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
+7. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
 
 # Giới thiệu
 
