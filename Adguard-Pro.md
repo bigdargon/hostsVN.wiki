@@ -1,12 +1,13 @@
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Adguard Pro
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#gi%E1%BB%9Bi-thi%E1%BB%87u)
-2. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
-3. [Bật VPN của Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adguard-pro)
-4. [Thêm danh sách Adguard đã cài sẵn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-adguard-%C4%91%C3%A3-c%C3%A0i-s%E1%BA%B5n)
-5. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
-6. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
-7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
+2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#chu%E1%BA%A9n-b%E1%BB%8B)
+3. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
+4. [Bật VPN của Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adguard-pro)
+5. [Thêm danh sách Adguard đã cài sẵn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-adguard-%C4%91%C3%A3-c%C3%A0i-s%E1%BA%B5n)
+6. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
+7. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
+8. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
 
