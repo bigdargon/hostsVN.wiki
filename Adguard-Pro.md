@@ -91,6 +91,8 @@ Bước 11: Sau khi ứng dụng hoàn tất như hình là đã thêm thành c�
 
 > Bạn có thể thêm danh sách chặn khác tùy ý nhưng thêm quá nhiều sẽ gây tràn bộ nhớ dẫn đến VPN bị lỗi liên tục. Theo kinh nghiệm sử dụng của mình thêm 2 địa chỉ như trên là chặn ổn định.
 
+_**Lưu ý**_, ứng dụng Adguard Pro đã tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
+
 ## Cập nhật danh sách
 
 Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo `Bước 1` và chọn `Check for Updates`
