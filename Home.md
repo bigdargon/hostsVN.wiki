@@ -24,10 +24,6 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 |Tải về|[Tải về](https://itunes.apple.com/app/surge-3/id1442620678?mt=8)|[Tải về](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tải về](https://itunes.apple.com//app/quantumult/id1252015438?mt=8)|[Tải về](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tải về](https://itunes.apple.com/app/adblock/id691121579?mt=8)|
 |Hướng dẫn|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Surge)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Quantumult)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adblock)|
 
-Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân của mình
-- Xét về **miễn phí**, bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
-- Xét về khả năng **chặn tốt nhất**, bạn nên chọn [Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
-
 Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân thì:
 - Xét về **miễn phí**, bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
 - Xét về khả năng **chặn tốt nhất**, bạn nên chọn [Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
