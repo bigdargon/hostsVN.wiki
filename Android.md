@@ -22,9 +22,7 @@ Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-ou
 
 # DNS66
 
-[Github](https://github.com/julian-klode/dns66) | [Tải từ F-Droid](https://f-droid.org/app/org.jak_linux.dns66) | [Phiên bản](https://github.com/julian-klode/dns66/releases) ![](https://img.shields.io/github/release/julian-klode/dns66.svg)
-
-Tải về https://github.com/julian-klode/dns66/releases/download/v0.5.8/org.jak_linux.dns66_20.apk
+[Github](https://github.com/julian-klode/dns66) | [Tải về từ F-Droid](https://f-droid.org/app/org.jak_linux.dns66) ![F-Droid](https://img.shields.io/f-droid/v/org.jak_linux.dns66.svg?style=flat-square) | [Tải về từ Github](https://github.com/julian-klode/dns66/releases) ![](https://img.shields.io/github/release/julian-klode/dns66.svg?style=flat-square)
 
 ## Hướng dẫn sử dụng DNS66
 
@@ -54,11 +52,7 @@ Bước 5: Android sẽ bắt đầu cài đặt VPN lên thiết bị, nhấn `
 
 # Blokada
 
-[Trang chủ](https://blokada.org/) | [Github](https://github.com/blokadaorg/blokada) | [Phiên bản](https://github.com/blokadaorg/blokada/releases) ![](https://img.shields.io/github/release/blokadaorg/blokada.svg)
-
-Tải về https://github.com/blokadaorg/blokada/releases/download/3.6.101900/blokada-v3.6.apk
-
-Tải về cho Android 4+ https://bitbucket.org/blokada/blokada/downloads/blokada-origin-v2.2.3.apk
+[Trang chủ](https://blokada.org/) | [Github](https://github.com/blokadaorg/blokada) | [Tải về từ Github](https://github.com/blokadaorg/blokada/releases) ![](https://img.shields.io/github/release/blokadaorg/blokada.svg?style=flat-square) | [Tải về cho Android 4+](https://bitbucket.org/blokada/blokada/downloads/blokada-origin-v2.2.3.apk)
 
 ## Hướng dẫn sử dụng Blokada
 
@@ -84,9 +78,7 @@ Bước 5: Android sẽ bắt đầu cài đặt VPN lên thiết bị, nhấn `
 
 # Virtual Hosts
 
-[Tải từ Google Play](https://play.google.com/store/apps/details?id=com.github.xfalcon.vhosts) | [Github](https://github.com/x-falcon/Virtual-Hosts) | [Phiên bản](https://github.com/x-falcon/Virtual-Hosts/releases) ![](https://img.shields.io/github/release/x-falcon/Virtual-Hosts.svg)
-
-Tải về https://github.com/x-falcon/Virtual-Hosts/releases/download/2.0.2.1/app-Github-release.apk
+[Tải từ Google Play](https://play.google.com/store/apps/details?id=com.github.xfalcon.vhosts) | [Github](https://github.com/x-falcon/Virtual-Hosts) | [Tải về từ Github](https://github.com/x-falcon/Virtual-Hosts/releases) ![](https://img.shields.io/github/release/x-falcon/Virtual-Hosts.svg?style=flat-square)
 
 ## Hướng dẫn sử dụng Virtual Hosts
 
