@@ -1,11 +1,11 @@
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/logo.png)
 
-[![created](https://img.shields.io/badge/created-02%20jul%202018-brightgreen.svg)](https://bigdargon.github.io/hostsVN/) [![GitHub last commit](https://img.shields.io/github/last-commit/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/commits/master) [![GitHub repo size in bytes](https://img.shields.io/github/repo-size/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN) [![license](https://img.shields.io/github/license/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/blob/master/LICENSE) [![GitHub issues](https://img.shields.io/github/issues-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aopen+is%3Aissue) [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aissue+is%3Aclosed) [![GitHub pull requests](https://img.shields.io/github/issues-pr-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/pulls) [![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN/pulls?q=is%3Apr+is%3Aclosed) [![GitHub stars](https://img.shields.io/github/stars/bigdargon/hostsVN.svg?style=social&label=Stars)](https://github.com/bigdargon/hostsVN/stargazers) [![GitHub forks](https://img.shields.io/github/forks/bigdargon/hostsVN.svg?style=social&label=Fork)](https://github.com/bigdargon/hostsVN/network/members)
+[![created](https://img.shields.io/badge/created-02%20jul%202018-brightgreen.svg?style=flat-square)](https://bigdargon.github.io/hostsVN/) [![GitHub last commit](https://img.shields.io/github/last-commit/bigdargon/hostsVN/master.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/commits/master) [![GitHub file size in bytes](https://img.shields.io/github/size/bigdargon/hostsVN/hosts.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/raw/master/hosts) [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aissue+is%3Aclosed) [![HitCount](http://hits.dwyl.io/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN) [![license](https://img.shields.io/github/license/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/blob/master/LICENSE)
 
 # **[Trang chủ](https://bigdargon.github.io/hostsVN) | [Github](https://github.com/bigdargon/hostsVN) | [Báo lỗi](https://github.com/bigdargon/hostsVN/issues) | [Wiki](https://github.com/bigdargon/hostsVN/wiki) | [Tải về](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts)**
 
-* Mình tạo ra Github với nhu cầu để giảm tải băng thông khi sử dụng mạng internet nói chung và tiết kiệm dung lượng cho gói 3G/4G nói riêng.
-* Một số ứng dụng lạm dụng việc chèn quảng cáo vào ứng dụng làm rối mắt người dùng, hoặc đặt quảng cáo tại những vị trí dễ nhấn nhầm nhằm tăng lượt nhấn vào quảng cáo, làm cho người sử dụng khó chịu khi chuyển trở về ứng dụng.
+* Github này được tạo ra với nhu cầu để giảm tải băng thông khi sử dụng mạng internet nói chung và tiết kiệm dung lượng cho gói 3G/4G nói riêng.
+* Một số ứng dụng lạm dụng việc chèn quảng cáo vào ứng dụng làm rối mắt người dùng hay đặt quảng cáo tại những vị trí dễ nhấn nhầm nhằm tăng lượt nhấn vào quảng cáo, làm cho người sử dụng khó chịu khi chuyển trở về ứng dụng.
 * Ngoài ra, việc chặn theo dõi cũng chặn các nhà quảng cáo thu thập dữ liệu, theo dõi hành vi người dùng.
 
 # So sánh
@@ -21,20 +21,23 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 |VPN bật khi khởi động|Không|**Có**|Không|**Có**|**Có**|
 |Tự động cập nhật|**Có**|**Có**|Không|Không|Không|
 |Điều chỉnh cập nhật|**Có thêm & xóa**|**Có thêm & xóa**|**Có thêm & xóa**|**Có thêm & xóa**|Chỉ thêm mới|
-|Tải về|[Tại đây](https://itunes.apple.com/app/surge-3/id1442620678?mt=8)|[Tại đây](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tại đây](https://itunes.apple.com//app/quantumult/id1252015438?mt=8)|[Tại đây](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tại đây](https://itunes.apple.com/app/adblock/id691121579?mt=8)|
-|Hướng dẫn|[Tại đây](https://github.com/bigdargon/hostsVN/wiki/Surge)|[Tại đây](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[Tại đây](https://github.com/bigdargon/hostsVN/wiki/Quantumult)|[Tại đây](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[Tại đây](https://github.com/bigdargon/hostsVN/wiki/Adblock)|
+|Tải về|[Tải về](https://itunes.apple.com/app/surge-3/id1442620678?mt=8)|[Tải về](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tải về](https://itunes.apple.com//app/quantumult/id1252015438?mt=8)|[Tải về](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tải về](https://itunes.apple.com/app/adblock/id691121579?mt=8)|
+|Hướng dẫn|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Surge)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Quantumult)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adblock)|
 
 Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân của mình
 - Xét về **miễn phí**, bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
 - Xét về khả năng **chặn tốt nhất**, bạn nên chọn [Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
 
-**_Riêng hệ điều hành Android có khá nhiều ứng dụng chặn quảng cáo bằng VPN, bạn có thể tham khảo dùng thử các ứng dụng sau [DNS66](https://github.com/bigdargon/hostsVN/wiki/Android#dns66), [Blokada](https://github.com/bigdargon/hostsVN/wiki/Android#blokada), [Virtual Hosts](https://github.com/bigdargon/hostsVN/wiki/Android#virtual-hosts) và [Adhell](https://github.com/bigdargon/hostsVN/wiki/Android#adhell) dành riêng cho Knox máy Samsung. Xem hướng dẫn đầy đủ ở [Wiki](https://github.com/bigdargon/hostsVN/wiki/Android)_.**
+Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân thì:
+- Xét về **miễn phí**, bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
+- Xét về khả năng **chặn tốt nhất**, bạn nên chọn [Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
+- Xét về nhu cầu **dùng Apps Mod**, bạn chỉ cần sử dụng [Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) là đủ vừa chặn thu hồi, tự bật VPN khi khởi động vừa chặn được quảng cáo trên ứng dụng khác.
 
 # Câu hỏi thường gặp
 
 ## `VPN` ứng dụng tạo ra liệu có an toàn không?
 
-Ứng dụng tạo `Local VPN` nhằm lọc các truy vấn DNS ngay trên thiết bị. Những tên miền nằm trong danh sách sẽ bị chặn lại và các truy vấn của bạn `local VPN` sẽ **không bao giờ** chuyển truy cập hay lưu trữ truy vấn trên bất kỳ máy chủ nào khác nên bạn **hoàn toàn yên tâm**.
+Ứng dụng tạo `local VPN` nhằm lọc các truy vấn DNS ngay trên thiết bị. Những tên miền nằm trong danh sách sẽ bị chặn lại và các truy vấn của bạn `local VPN` sẽ **không bao giờ** chuyển truy cập hay lưu trữ truy vấn trên bất kỳ máy chủ nào khác nên bạn **hoàn toàn yên tâm**.
 
 ## Tôi phải sử dụng ứng dụng nào để chặn tên miền quảng cáo?
 
