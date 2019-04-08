@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/logo.png)
 
-[![created](https://img.shields.io/badge/created-02%20jul%202018-brightgreen.svg?style=flat-square)](https://bigdargon.github.io/hostsVN/) [![GitHub last commit](https://img.shields.io/github/last-commit/bigdargon/hostsVN/master.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/commits/master) [![GitHub file size in bytes](https://img.shields.io/github/size/bigdargon/hostsVN/hosts.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/raw/master/hosts) [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aissue+is%3Aclosed) [![HitCount](http://hits.dwyl.io/bigdargon/hostsVN.svg)](https://github.com/bigdargon/hostsVN) [![license](https://img.shields.io/github/license/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/blob/master/LICENSE)
+[![created](https://img.shields.io/badge/created-02%20jul%202018-brightgreen.svg?style=flat-square)](https://bigdargon.github.io/hostsVN/) [![GitHub last commit](https://img.shields.io/github/last-commit/bigdargon/hostsVN/master.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/commits/master) [![GitHub file size in bytes](https://img.shields.io/github/size/bigdargon/hostsVN/hosts.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/raw/master/hosts) [![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/issues?q=is%3Aissue+is%3Aclosed) [![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/pulls?q=is%3Apr+is%3Aclosed) [![license](https://img.shields.io/github/license/bigdargon/hostsVN.svg?style=flat-square)](https://github.com/bigdargon/hostsVN/blob/master/LICENSE)
 
 # **[Trang chủ](https://bigdargon.github.io/hostsVN) | [Github](https://github.com/bigdargon/hostsVN) | [Báo lỗi](https://github.com/bigdargon/hostsVN/issues) | [Wiki](https://github.com/bigdargon/hostsVN/wiki) | [Tải về](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts)**
 
@@ -24,10 +24,9 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 |Tải về|[Tải về](https://itunes.apple.com/app/surge-3/id1442620678?mt=8)|[Tải về](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tải về](https://itunes.apple.com//app/quantumult/id1252015438?mt=8)|[Tải về](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tải về](https://itunes.apple.com/app/adblock/id691121579?mt=8)|
 |Hướng dẫn|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Surge)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Quantumult)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adblock)|
 
-Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân thì:
-- Xét về **miễn phí**, bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
-- Xét về khả năng **chặn tốt nhất**, bạn nên chọn [Quantumult](https://github.com/bigdargon/hostsVN/wiki/Quantumult) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)
-- Xét về nhu cầu **dùng Apps Mod**, bạn chỉ cần sử dụng [Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) là đủ vừa chặn thu hồi, tự bật VPN khi khởi động vừa chặn được quảng cáo trên ứng dụng khác.
+Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân
+- Bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard) vì nó **miễn phí**.
+- Nếu bạn **đã mua** [Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) trước đây thì chỉ cần dùng [Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) là đủ, do apps tích hợp VPN và bộ lọc cho Safari.
 
 # Câu hỏi thường gặp
 
