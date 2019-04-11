@@ -17,7 +17,7 @@ Tải ứng dụng: https://itunes.apple.com//app/quantumult/id1252015438?mt=8
 
 Lưu ý:
 * Đây là ứng dụng tốn phí để tải về với mức giá `109.000 VNĐ`
-* Với ứng dụng Quantumult bật tính năng lọc `HTTPS` giúp việc lọc **HOÀN TOÀN** quảng cáo ở các ứng dụng Youtube, Spotify
+* Với tính năng `HTTPS` giúp việc lọc quảng cáo ở các ứng dụng tốt hơn nhưng bạn sẽ đánh đổi trải nghiệm tốc độ mạng (ở một số máy yếu có thể dẫn đến hao pin nhiều hơn do chip phải xử lý phân giải HTTPS)
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn `START` để bật trở lại. Bạn có thể thêm widget từ màn hình thông báo để bật nhanh hơn.
 
 ## Chuẩn bị
