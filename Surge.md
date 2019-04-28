@@ -7,6 +7,7 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 5. [Always On](https://github.com/bigdargon/hostsVN/wiki/Surge#always-on)
 6. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Surge#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
 7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
+8. [Bật tính năng HTTPS](https://github.com/bigdargon/hostsVN/wiki/Surge#b%E1%BA%ADt-t%C3%ADnh-n%C4%83ng-https)
 
 # Giới thiệu
 
