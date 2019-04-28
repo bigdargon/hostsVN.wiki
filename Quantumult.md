@@ -62,29 +62,35 @@ Bước 7: Nhấn `Save` để ứng dụng chuyển sang Safari
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B07.jpeg)
 
-Bước 8: Nhấn `Allow` (Ngôn ngữ tiếng Việt là `Cho phép`) để bắt đầu cài đặt chứng chỉ mà ứng dụng vừa tạo
+Bước 8: Nhấn `Allow` (`Cho phép`) để bắt đầu cài đặt chứng chỉ mà ứng dụng vừa tạo
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08.jpeg)
 
-Bước 9: Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) 
+* Lưu ý: Kể từ iOS 12.2, bạn phải vào `Setting` của iOS mới tiếp tục cài đặt chứng chỉ do iOS không tự động chuyển qua như iOS trước
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08-1.jpeg)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08-2.jpeg)
+
+Bước 9: Nhấn `Install` (`Cài đặt`) 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09.jpeg)
 
-Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) lần thứ 2, nhập passcode khi iOS yêu cầu
+Nhấn `Install` (`Cài đặt`) lần thứ 2, nhập passcode khi iOS yêu cầu
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09-1.jpeg)
 
-Nhấn `Install` (Ngôn ngữ tiếng Việt là `Cài đặt`) lần thứ 3
+Nhấn `Install` (`Cài đặt`) lần thứ 3
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09-2.jpeg)
 
-Nhấn `Done` (Ngôn ngữ tiếng Việt là `Xong`) để hoàn tất
+Nhấn `Done` (`Xong`) để hoàn tất
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B09-3.jpeg)
 
 ## Tin cậy chứng chỉ
 
-Bước 10: Vào `Setting > General > About > Certificate Trust Settings` (Ngôn ngữ tiếng Việt là `Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`)
+Bước 10: Vào `Setting > General > About > Certificate Trust Settings` (`Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B10.jpeg)
 
@@ -92,7 +98,7 @@ Bước 11: Bật tin cậy chứng chỉ `Quantumult Custom Root Certificate`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B11.jpeg)
 
-Chọn `Continue` (Ngôn ngữ tiếng Việt là `Tiếp tục`)
+Chọn `Continue` (`Tiếp tục`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B11-1.jpeg)
 
@@ -106,7 +112,7 @@ Bước 12: Bật VPN tại màn hình chính của ứng dụng
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B12.jpeg)
 
-Bước 13: Chọn `Allow` (Ngôn ngữ tiếng Việt là `Cho phép`) 
+Bước 13: Chọn `Allow` (`Cho phép`) 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B13.jpeg)
 
