@@ -68,9 +68,9 @@ Bước 8: Nhấn `Allow` (`Cho phép`) để bắt đầu cài đặt chứng c
 
 * Lưu ý: Kể từ iOS 12.2, bạn phải vào `Setting` của iOS mới tiếp tục cài đặt chứng chỉ do iOS không tự động chuyển qua như iOS trước
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08-1.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08-1.jpg)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08-2.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Quantumult_B08-2.jpg)
 
 Bước 9: Nhấn `Install` (`Cài đặt`) 
 
