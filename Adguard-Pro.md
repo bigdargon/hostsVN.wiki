@@ -1,4 +1,4 @@
-Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Adguard Pro
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng và Safari trên hệ điều hành iOS bằng Adguard Pro
 
 [Phần I: VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-i-vpn)
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#gi%E1%BB%9Bi-thi%E1%BB%87u)
