@@ -1,6 +1,6 @@
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Adguard Pro
 
-Phần I: VPN
+[Phần I: VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-i-vpn)
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#chu%E1%BA%A9n-b%E1%BB%8B)
 3. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
@@ -10,7 +10,7 @@ Phần I: VPN
 7. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
 8. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
 
-Phần II: Safari
+[Phần 2: Safari](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-ii-safari)
 1. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
 2. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
 3. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
@@ -163,11 +163,11 @@ Bước 5: Vào phần cài đặt của iOS, chọn `Safari`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B05.jpg)
 
-Bước 6: Tại tab `GENARAL` (Ngôn ngữ Tiếng Việt sẽ là `CÀI ĐẶT CHUNG`), chọn `Content Blockers` (Ngôn ngữ Tiếng Việt sẽ là `Trình chặn nội dung`)
+Bước 6: Tại tab `GENARAL` (`CÀI ĐẶT CHUNG`), chọn `Content Blockers` (`Trình chặn nội dung`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B06.jpg)
 
-Bước 7: Bật `Adguard` (nếu dùng bản Pro là `Adguard Pro`) tại tab `ALLOW THESE CONTENT BLOCKERS` (Ngôn ngữ Tiếng Việt sẽ là `CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
+Bước 7: Bật `Adguard Pro` tại tab `ALLOW THESE CONTENT BLOCKERS:` (`CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B07.jpg)
 
