@@ -14,8 +14,8 @@ Tải ứng dụng https://itunes.apple.com/app/adguard-adblock-privacy/id104722
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/16/30/c2/1630c22d-a3dc-6635-be2c-95df6bc83c4f/pr_source.jpg/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/52/d0/0e/52d00e60-414c-e16f-7d7c-b045af639ce3/pr_source.jpg/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/cc/fe/74/ccfe7497-8ab0-ccf7-4009-cb6e9129250e/pr_source.jpg/230x0w.jpg)
 
 Lưu ý:
-* Đây là ứng dụng miễn phí, chỉ có tác dụng với ứng dụng `Safari`. 
-* Sử dụng bộ lọc của ứng dụng để chặn hoàn toàn quảng cáo khi sử dụng `Safari` để lướt web, xem phim, nghe nhạc,...
+* **Chỉ có tác dụng với `Safari`.**
+* Đây là ứng dụng tải về miễn phí, để sử dụng thêm tính năng `Premium` cần phải trả thêm phí thuê bao mỗi tháng.
 * **Ngoài ra,** bạn có thể dùng chung với dụng [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge). Đây là combo chặn quảng cáo trên Safari và trong ứng dụng khác hoàn toàn **miễn phí**.
 
 ## Chuẩn bị
@@ -28,7 +28,7 @@ Bước 1: Chọn cài đặt ở góc phải phía trên như hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B1.md.jpg)
 
-Bước 2: Chọn `Filters` tại giao diện kết tiếp
+Bước 2: Chọn `Filters` tại giao diện kế tiếp
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B2.md.jpg)
 
