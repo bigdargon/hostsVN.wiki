@@ -10,12 +10,11 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong Safari 
 
 Tải ứng dụng https://itunes.apple.com/app/adguard-adblock-privacy/id1047223162?mt=8
 
-![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/85/7d/d8857d9a-3564-d926-121d-94c552880f93/mzl.svltsiwi.png/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/52/94/a2/5294a266-99c7-558f-3f22-16412432c011/mzl.ydqeltcs.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/d2/77/74/d277744d-1142-5d57-0b9f-35433bcc51b8/mzl.vnvhofii.png/230x0w.jpg)
+![](https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/16/30/c2/1630c22d-a3dc-6635-be2c-95df6bc83c4f/pr_source.jpg/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/52/d0/0e/52d00e60-414c-e16f-7d7c-b045af639ce3/pr_source.jpg/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/cc/fe/74/ccfe7497-8ab0-ccf7-4009-cb6e9129250e/pr_source.jpg/230x0w.jpg)
 
 Lưu ý:
 * Đây là ứng dụng miễn phí, chỉ có tác dụng với ứng dụng `Safari`. 
 * Sử dụng bộ lọc của ứng dụng để chặn hoàn toàn quảng cáo khi sử dụng `Safari` để lướt web, xem phim, nghe nhạc,...
-* Nếu đã mua ứng dụng `Adguard Pro` thì chỉ cần bật thêm bộ lọc mà không cần phải tải thêm ứng dụng.
 * **Ngoài ra,** bạn có thể dùng chung với dụng [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge). Đây là combo chặn quảng cáo trên Safari và trong ứng dụng khác hoàn toàn **miễn phí**.
 
 ## Chuẩn bị
@@ -24,50 +23,88 @@ Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-ou
 
 ## Bật bộ lọc
 
-Bước 1: Tại màn hình chính chọn `Filters`
+Bước 1: Chọn cài đặt ở góc phải phía trên như hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B01.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B1.md.jpg)
 
-Bước 2: Chọn `Edit` tại giao diện kết tiếp
+Bước 2: Chọn `Filters` tại giao diện kết tiếp
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B02.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B2.md.jpg)
 
-Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần bật thêm 3 bộ lọc `AdGuard Annoyances filter` (Chặn bớt popup thông báo không cần thiết), `Adblock Warning Removal list` (Chặn cảnh báo khi bạn dùng Adblock) và `ABPVN list` (Bộ lọc cho các trang của VN) nữa là đủ
+Bước 3: Bật hết tất cả loại bộ lọc ở bên phải, với phiên bản `Free` bạn chỉ bật được 6/8 loại bộ lọc như hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B03.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B3.md.jpg)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B03-1.jpg)
+Và nếu bạn đã mua tính năng `Premium` sẽ bật được đầy đủ 8/8 loại bộ lọc, trong đó có mục `Custom` bạn có thể thêm bất kỳ bộ lọc tùy chỉnh từ nguồn nào đó có sẵn trên internet.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B4-6.md.jpg)
+
+Bước 4: Tiến hành tùy chỉnh từng loại bộ lọc khác nhau nhằm chặn mạnh mẽ hơn
+
+- Mục `Ad Blocking` bật thêm bộ lọc `EasyList` giúp chặn hoàn hảo hơn nếu bộ lọc mặc định của Adguard bỏ sót
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B4-1.md.jpg)
+
+- Mục `Privacy` bật thêm bộ lọc `Fanboy Anti-Facebook List` giúp ta không bị Facebook theo dõi hành vi, thói quen (đối với những trang có chèn tiện ích từ Facebook)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B4-2.md.jpg)
+
+- Mục `Annoyances` bật thêm bộ lọc `Adblock Warning Removal List` giúp ngăn chặn thông báo khi sử dụng chặn quảng cáo
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B4-3.md.jpg)
+
+- Mục `Other` bật thêm bộ lọc `Adguard Safari filter` đây là bộ lọc Adguard thiết kế riêng cho trình duyệt Safari
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B4-4.md.jpg)
 
 > Nếu bạn muốn quảng cáo hữu ích được hiển thị nhằm giúp họ có khoản doanh thu từ quảng cáo để duy trì trang web, bạn có thể bật thêm bộ lọc `Filter unblocking search ads and self-promotion`. Bạn muốn chặn hoàn toàn thì không cần bật bộ lọc này!
 
-Bước 4: Đợi một lát để ứng dụng để tải về
+- Mục `Language-specific` bật thêm bộ lọc `ABPVN List` giúp chặn hoàn toàn các trang web từ Việt Nam
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B04.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B4-5.md.jpg)
 
-Ứng dụng hiển thị như hình là đã hoàn tất
+Bước 5: Kiểm tra lại số bộ lọc đã được kích hoạt như hình là đã thêm bộ lọc thành công
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B04-1.jpg)
-
-> Theo kinh nghiệm cá nhân của mình, sử dụng 8 bộ lọc này là sạch sẽ hoàn toàn quảng cáo khi dùng `Safari` để lướt web, xem phim, nghe nhạc,...
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B5.md.jpg)
 
 ## Kích hoạt bộ lọc
 
-Sau khi bật bộ lọc hoàn tất, bạn cần phải kích hoạt bộ lọc trên `Safari` mới có hiệu lực
+Vào phần cài đặt của iOS > chọn `Safari` > chọn tab `GENARAL` (`CÀI ĐẶT CHUNG`) > chọn `Content Blockers` (`Trình chặn nội dung`) > Bật hết bộ lọc của Adguard tại mục `ALLOW THESE CONTENT BLOCKERS` (`CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`) như hình là đã hoàn tất
 
-Bước 5: Vào phần cài đặt của iOS, chọn `Safari`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B05.jpg)
-
-Bước 6: Tại tab `GENARAL` (Ngôn ngữ Tiếng Việt sẽ là `CÀI ĐẶT CHUNG`), chọn `Content Blockers` (Ngôn ngữ Tiếng Việt sẽ là `Trình chặn nội dung`)
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B06.jpg)
-
-Bước 7: Bật `Adguard` (nếu dùng bản Pro là `Adguard Pro`) tại tab `ALLOW THESE CONTENT BLOCKERS` (Ngôn ngữ Tiếng Việt sẽ là `CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B07.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B5-1.md.jpg)
 
 ## Cập nhật bộ lọc
 
-Bước 8: Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật, hoặc chọn `Check for Updates` để cập nhật thủ công
+Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật nền cho bạn hoặc mở ứng dụng để cập nhật thủ công
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B08.jpg)
+## Tính năng thay đổi DNS
+
+**Lưu ý:** Đây là tính năng `Premium` trả phí mới sử dụng được!
+
+> Ở phiên bản này trở đi Adguard đã thêm tính năng thay đổi DNS, từ đó ta có thể tận dụng Adguard DNS để lọc quảng cáo
+
+Bước 6: Mở mục cài đặt ứng dụng chọn `DNS Privacy` > chọn `Server`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B6.md.jpg)
+
+Bước 7: Chọn `AdGuard DNS` để xem chi tiết server, sau đó chọn `SELECT` (hoặc nhấn trực tiếp nút chọn ở đầu mỗi server)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B7.md.jpg)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B7-1.md.jpg)
+
+Bước 8: Tiến hành cài đặt `VPN` để ứng dụng hoạt động
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B8.md.jpg)
+
+Thực hiện theo các bước iOS hướng dẫn để cài đặt
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B8-1.md.png)
+
+Bước 9: Kiểm tra lại ở mục `DNS Privacy` của ứng dụng đã bật như hình là đã thành công
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B9.md.jpg)
+
+Bước 10: Trở về màn hình cài đặt của ứng dụng chọn `Advanced Settings` > Bật `Restart when network changes` để `VPN` tự khởi động khi mạng có thay đổi
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_v3_B10.md.jpg)
