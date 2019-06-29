@@ -5,6 +5,7 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong Safari 
 3. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
 4. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
 5. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+6. [Tính năng thay đổi DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard#t%C3%ADnh-n%C4%83ng-thay-%C4%91%E1%BB%95i-dns)
 
 # Giới thiệu
 
