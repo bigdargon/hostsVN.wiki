@@ -12,17 +12,17 @@
 
 Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặn quảng cáo, mỗi ứng dụng có ưu và khuyết điểm khác nhau. Tùy vào nhu cầu mỗi người mà chọn ứng dụng cho phù hợp. 
 
-|   |**Surge**|**Adguard Pro**|**Quantumult**|**Shadowrocket**|**Adblock**|
-|:-|:-:|:-:|:-:|:-:|:-:|
-|iOS hỗ trợ|iOS 10|iOS 10|iOS 10|iOS 9|iOS 10|
-|Giá|**Miễn phí**|45.000 VND|109.000 VND|69.000 VND|45.000 VND|
-|Mua trong ứng dụng|1.099.000 VND|**Không**|**Không**|**Không**|**Không**|
-|Đặc điểm|Tool phân tích|Chặn quảng cáo|Tool phân tích|Tool phân tích|Chặn quảng cáo|
-|VPN bật khi khởi động|**Có**|**Có**|Không|**Có**|**Có**|
-|Tự động cập nhật|**Có**|**Có**|Không|Không|Không|
-|Điều chỉnh cập nhật|**Có**|**Có**|**Có**|**Có**|Không|
-|Tải về|[Tải về](https://itunes.apple.com/app/surge-3/id1442620678?mt=8)|[Tải về](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tải về](https://itunes.apple.com//app/quantumult/id1252015438?mt=8)|[Tải về](https://itunes.apple.com/app/shadowrocket/id932747118?mt=8)|[Tải về](https://itunes.apple.com/app/adblock/id691121579?mt=8)|
-|Hướng dẫn|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Surge)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Quantumult)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adblock)|
+|   |**Surge**|**Adguard Pro**|**Quantumult**|**Adblock**|
+|:-|:-:|:-:|:-:|:-:|
+|iOS hỗ trợ|iOS 10|iOS 10|iOS 10|iOS 10|
+|Giá|**Miễn phí**|45.000 VND|109.000 VND|45.000 VND|
+|Mua trong ứng dụng|Có|**Không**|**Không**|**Không**|
+|Đặc điểm|Tool phân tích|Chặn quảng cáo|Tool phân tích|Chặn quảng cáo|
+|VPN bật khi khởi động|**Có**|**Có**|Không|**Có**|
+|Tự động cập nhật|**Có**|**Có**|Không|Không|
+|Điều chỉnh cập nhật|**Có**|**Có**|**Có**|Không|
+|Tải về|[Tải về](https://itunes.apple.com/app/surge-3/id1442620678?mt=8)|[Tải về](https://itunes.apple.com/app/apple-store/id1126386264?mt=8)|[Tải về](https://itunes.apple.com//app/quantumult/id1252015438?mt=8)|[Tải về](https://itunes.apple.com/app/adblock/id691121579?mt=8)|
+|Hướng dẫn|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Surge)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Quantumult)|[Hướng dẫn](https://github.com/bigdargon/hostsVN/wiki/Adblock)|
 
 Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân
 - Bạn có thể chọn [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) kết hợp với [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard) vì nó **miễn phí**.
@@ -41,10 +41,9 @@ Bạn có thể sử dụng một số ứng dụng và tham khảo hướng d�
 * Surge - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Surge)
 * Adguard Pro - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)
 * Quantumult - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Quantumult)
-* Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
 * Adblock - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adblock)
 
-> Adblock và Adguard Pro là các ứng dụng chặn quảng cáo. Còn Quantumult, Shadowrocket và Surge là các ứng dụng lập trình, kiểm tra trang web và mình tận dụng để chặn quảng cáo.
+> Adblock và Adguard Pro là các ứng dụng chặn quảng cáo. Còn Quantumult và Surge là các ứng dụng lập trình, kiểm tra trang web và proxy.
 
 ## Trong quá trình sử dụng, danh sách chặn gây lỗi trong một số ứng dụng. Vậy tôi phải làm gì?
 
@@ -53,7 +52,6 @@ Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình l�
 * Surge - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
 * Adguard Pro - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
 * Quantumult - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%C3%A1o-l%E1%BB%97i)
-* Shadowrocket - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
 * Adblock - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adblock#b%C3%A1o-l%E1%BB%97i)
 
 ## Tôi thấy ở một số trang sử dụng địa chỉ `127.0.0.1` để chặn quảng cáo, nhưng ở đây lại sử dụng địa chỉ `0.0.0.0` để chặn?
