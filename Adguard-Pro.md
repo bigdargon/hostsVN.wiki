@@ -107,7 +107,7 @@ Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụn
 
 ## Adguard Pro v1
 
-Một số vẫn còn sử dụng phiên bản cũ v1.2.1, copy danh sách tên miền từ địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt rồi dán vào mục `Blacklist` là được. Nhưng khuyến cáo bạn nên sử dụng phiên bản v2 do v2 đã hỗ trợ tính năng tải **bộ lọc khác từ bên ngoài** (v1 chỉ sử dụng bộ lọc mặc định của Adguard) và hỗ trợ cập nhật từ danh sách có sẵn **không cần phải copy**.
+Một số vẫn còn sử dụng phiên bản cũ v1.2.1, copy danh sách tên miền từ địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt rồi dán vào mục `Blacklist` là được. Nhưng khuyến cáo bạn nên sử dụng phiên bản v2 do v2 đã hỗ trợ tính năng tải **bộ lọc khác từ bên ngoài** (v1 chỉ sử dụng bộ lọc mặc định của Adguard) và hỗ trợ cập nhật từ danh sách có sẵn **không cần phải copy**.
 
 ## Báo lỗi
 
