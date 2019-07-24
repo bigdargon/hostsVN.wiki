@@ -26,7 +26,6 @@ Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
 * ~Hiện tại ứng dụng đã không còn cập nhật do vi phạm quy định của Apple nhưng nhà phát triển sẽ không xóa ứng dụng khỏi AppStore. Thông tin chi tiết xem tại đây https://adguard.com/en/blog/adguard-pro-discontinued/~ Adguard Pro vừa vượt qua được bài kiểm tra của Apple và chính thức cập nhật phiên bản 2.1.2 sau 1 năm bị dừng cập nhật.
-* Tuy ứng dụng đã ngừng phát triển nhưng Adguard Pro vẫn chặn quảng cáo bằng VPN khá tốt.
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
 ## Chuẩn bị
