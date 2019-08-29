@@ -25,7 +25,6 @@ Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
 
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
-* ~Hiện tại ứng dụng đã không còn cập nhật do vi phạm quy định của Apple nhưng nhà phát triển sẽ không xóa ứng dụng khỏi AppStore. Thông tin chi tiết xem tại đây https://adguard.com/en/blog/adguard-pro-discontinued/~ Adguard Pro vừa vượt qua được bài kiểm tra của Apple và chính thức cập nhật phiên bản 2.1.2 sau 1 năm bị dừng cập nhật.
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
 
 ## Chuẩn bị
@@ -78,7 +77,10 @@ Bước 8.1: Sau khi trở lại màn hình chính của ứng dụng, chọn `A
 
 ## Thêm danh sách Adguard đã cài sẵn
 
-Ngoài ra, bạn nên thêm danh sách của Adguard để chặn tốt hơn. Thực hiện như bước 1 và 2 ở như hướng dẫn thêm danh sách chặn.
+Hiện tại `hostsVN` được hỗ trợ từ định dạng [hosts](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) sang định dạng [rule](https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt) để tối giản bộ lọc và tương thích hoàn toàn với `Adguard Pro` nhằm giảm tối đa bộ nhớ RAM cho tiến trình VPN khi hoạt động. **Vì vậy,** có thể bỏ qua bước này. **Hoặc nếu muốn,** bấm vào `Mở rộng` bên dưới để thực hiện tiếp.
+
+<details><summary>Mở rộng chi tiết</summary>
+<p>
 
 Bước 9: Chọn `Here` được đánh dấu như hình
 
@@ -96,9 +98,10 @@ Bước 11: Sau khi ứng dụng hoàn tất như hình là đã thêm thành c�
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B11.jpeg)
 
-> Bạn có thể thêm danh sách chặn khác tùy ý nhưng thêm quá nhiều sẽ gây tràn bộ nhớ dẫn đến VPN bị lỗi liên tục. Theo kinh nghiệm sử dụng của mình thêm 2 địa chỉ như trên là chặn ổn định.
+> Bạn có thể thêm danh sách chặn khác tùy ý nhưng thêm quá nhiều sẽ gây tràn bộ nhớ dẫn đến VPN bị lỗi liên tục!
 
-_**Lưu ý**_, ứng dụng Adguard Pro đã tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
+</p>
+</details>
 
 ## Cập nhật danh sách
 
