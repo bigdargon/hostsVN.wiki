@@ -5,10 +5,9 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#chu%E1%BA%A9n-b%E1%BB%8B)
 3. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
 4. [Bật VPN của Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adguard-pro)
-5. [Thêm danh sách Adguard đã cài sẵn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-adguard-%C4%91%C3%A3-c%C3%A0i-s%E1%BA%B5n)
-6. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
-7. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
-8. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
+5. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
+6. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
+7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
 
 [Phần 2: Safari](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-ii-safari)
 1. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
@@ -77,9 +76,9 @@ Bước 8.1: Sau khi trở lại màn hình chính của ứng dụng, chọn `A
 
 ## Thêm danh sách Adguard đã cài sẵn
 
-Hiện tại `hostsVN` được hỗ trợ từ định dạng [hosts](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) sang định dạng [rule](https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt) để tối giản bộ lọc và tương thích hoàn toàn với `Adguard Pro` nhằm giảm tối đa bộ nhớ RAM cho tiến trình VPN khi hoạt động. **Vì vậy,** có thể bỏ qua bước này. **Hoặc nếu muốn,** bấm vào `Mở rộng` bên dưới để thực hiện tiếp.
+Hiện tại `hostsVN` được hỗ trợ từ định dạng [hosts](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) sang định dạng [rule](https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt) để tối giản bộ lọc và tương thích hoàn toàn với `Adguard Pro` nhằm giảm tối đa bộ nhớ RAM cho tiến trình VPN khi hoạt động. **Vì vậy,** bỏ qua bước này và xoá bộ lọc Adguard cài sẵn (nếu đã làm theo trước đây).
 
-<details><summary>Mở rộng chi tiết</summary>
+<details><summary>Bỏ qua</summary>
 <p>
 
 Bước 9: Chọn `Here` được đánh dấu như hình
@@ -139,7 +138,7 @@ Bước 2: Chọn `Edit` tại giao diện kết tiếp
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B02.jpg)
 
-Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần bật thêm 3 bộ lọc `AdGuard Annoyances filter` (Chặn bớt popup thông báo không cần thiết), `Adblock Warning Removal list` (Chặn cảnh báo khi bạn dùng Adblock) và `ABPVN list` (Bộ lọc cho các trang của VN) nữa là đủ
+Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần bật thêm 4 bộ lọc `AdGuard Annoyances filter` (Chặn bớt popup thông báo không cần thiết), `Adblock Warning Removal list` (Chặn cảnh báo khi bạn dùng Adblock), `Anti-Facebook List` (chặn theo dõi Facebook) và `ABPVN list` (Bộ lọc cho các trang của VN) nữa là đủ
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B03.jpg)
 
