@@ -74,33 +74,19 @@ Bước 8.1: Sau khi trở lại màn hình chính của ứng dụng, chọn `A
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B08-1.jpg)
 
-## Thêm danh sách Adguard đã cài sẵn
+## Bộ lọc Adguard cài sẵn
 
-Hiện tại `hostsVN` được hỗ trợ từ định dạng [hosts](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) sang định dạng [rule](https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt) để tối giản bộ lọc và tương thích hoàn toàn với `Adguard Pro` nhằm giảm tối đa bộ nhớ RAM cho tiến trình VPN khi hoạt động. **Vì vậy,** bỏ qua bước này và xoá bộ lọc Adguard cài sẵn (nếu đã làm theo trước đây).
+Hiện tại `hostsVN` đã hỗ trợ từ định dạng [hosts](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) sang định dạng [rule](https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt) để tối giản bộ lọc và tương thích hoàn toàn với `Adguard Pro` nhằm giảm tối đa bộ nhớ RAM cho tiến trình VPN khi hoạt động. 
 
-<details><summary>Bỏ qua</summary>
-<p>
+Vì vậy, **không cần** sử dụng thêm bộ lọc cài sẵn của Adguard và hãy **xoá** bộ lọc Adguard cài sẵn (nếu đã thêm vào trước đây).
 
-Bước 9: Chọn `Here` được đánh dấu như hình
+_Lý do:_
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B09.jpeg)
+* Thứ nhất, bộ lọc Adguard loại bỏ chặn các tên miền như `www.googleadservices.com`, `pagead.l.doubleclick.net`, `googleadapis.l.google.com`,... do sử dụng danh sách ở cấp độ DNS nên khi sử dụng Adguard DNS ở một số máy hiển thị kết quả tìm kiếm có quảng cáo tài trợ sẽ không nhấn vào được.
 
-Bước 10: Chọn dòng `Adguard SDN filter`
+* Thứ hai, bộ lọc Adguard có dòng loại trừ `@@||www.googleadservices.com^|`, vì vậy khi thêm cùng lúc 2 bộ lọc sẽ loại trừ luôn cả hostsVN mà các tên miền kể trên đều có chứa quảng cáo và theo dõi người dùng.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B10.jpeg)
-
-Ứng dụng sẽ tự động điền các mục, chọn `Done` để ứng dụng tải danh sách
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B10-1.jpeg)
-
-Bước 11: Sau khi ứng dụng hoàn tất như hình là đã thêm thành công
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B11.jpeg)
-
-> Bạn có thể thêm danh sách chặn khác tùy ý nhưng thêm quá nhiều sẽ gây tràn bộ nhớ dẫn đến VPN bị lỗi liên tục!
-
-</p>
-</details>
+* Thứ ba, bộ lọc Adguard cài sẵn hiện tại đã hơn 30.000 rules, nhiều rules không cần thiết do danh sách Adguard dùng để chặn toàn cầu còn hostsVN chỉ chặn một số trang có truy cập từ Việt Nam.
 
 ## Cập nhật danh sách
 
