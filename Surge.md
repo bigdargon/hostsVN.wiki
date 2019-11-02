@@ -18,7 +18,7 @@ Tải ứng dụng: https://itunes.apple.com/app/surge-3/id1442620678?mt=8
 Lưu ý:
 * Đây là ứng dụng được tải về miễn phí, tuy nhiên trong ứng dụng có thể nâng cấp lên phiên bản `PRO` với giá `1.099.000 VNĐ`. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng mình tận dụng nó để trở thành công cụ chặn quảng cáo.
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn `START` để bật trở lại. Bạn có thể thêm widget từ màn hình thông báo để bật nhanh hơn.
-* Kể từ phiên bản `4.0`, `Always On` chỉ dùng khi bạn đã mua `PRO`.
+* Kể từ phiên bản `4.0`, `Always On` sử dụng được khi bạn đã mua `PRO`.
 
 ## Chuẩn bị
 
