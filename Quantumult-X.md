@@ -12,7 +12,7 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 
 # Giới thiệu
 
-Tải ứng dụng: https://apps.apple.com/app/quantumult/id1252015438?mt=8
+Tải ứng dụng: https://itunes.apple.com/app/quantumult-x/id1443988620?mt=8
 
 ![](https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/65/04/d1/6504d15f-eb22-526e-1055-352290c0feb9/pr_source.png/300x0w.jpg) ![](https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/30/68/e230680f-1bff-498a-8cee-52a231c637c7/pr_source.png/300x0w.jpg)
 
