@@ -12,7 +12,7 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 
 Tải ứng dụng: https://itunes.apple.com/app/shadowrocket/id932747118?mt=8
 
-![](https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/68/e6/32/68e632e0-6e3f-9299-9c38-6cbe9834fe83/pr_source.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e5/0b/2f/e50b2f00-78d9-8794-9617-51f4fea42971/pr_source.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/ca/68/6e/ca686ea7-5327-6e3c-93ea-88844b3a3ace/pr_source.png/230x0w.jpg)
+![](https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/84/3d/7f/843d7f23-fdd5-97c2-d7c4-5981ba9542fd/mzl.syhpxhsl.png/300x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/04/f0/cb/04f0cb89-e5f4-da3b-a818-90bbfed5e2f4/mzl.uairddum.png/300x0w.jpg)
 
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `69.000 VND` để tải ứng dụng. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng mình tận dụng nó để trở thành công cụ chặn quảng cáo.
