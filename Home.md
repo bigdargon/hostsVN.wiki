@@ -47,6 +47,7 @@ Bạn có thể sử dụng một số ứng dụng và tham khảo hướng d�
 * Quantumult - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Quantumult)
 * Quantumult X - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X)
 * Adblock - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adblock)
+* Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
 
 > Adblock và Adguard Pro là các ứng dụng chặn quảng cáo. Còn Quantumult, Quantumult X và Surge là các ứng dụng proxy.
 
@@ -59,6 +60,7 @@ Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình l�
 * Quantumult - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Quantumult#b%C3%A1o-l%E1%BB%97i)
 * Quantumult X - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X#b%C3%A1o-l%E1%BB%97i)
 * Adblock - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adblock#b%C3%A1o-l%E1%BB%97i)
+* Shadowrocket - [Hướng dẫn báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
 
 ## Tôi thấy ở một số trang sử dụng địa chỉ `127.0.0.1` để chặn quảng cáo, nhưng ở đây lại sử dụng địa chỉ `0.0.0.0` để chặn?
 
