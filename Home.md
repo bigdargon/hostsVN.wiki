@@ -49,8 +49,6 @@ Bạn có thể sử dụng một số ứng dụng và tham khảo hướng d�
 * Adblock - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adblock)
 * Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
 
-> Adblock và Adguard Pro là các ứng dụng chặn quảng cáo. Còn Quantumult, Quantumult X và Surge là các ứng dụng proxy.
-
 ## Trong quá trình sử dụng, danh sách chặn gây lỗi trong một số ứng dụng. Vậy tôi phải làm gì?
 
 Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình lỗi chi tiết và gửi báo lỗi [tại đây](https://github.com/bigdargon/hostsVN/issues)
@@ -65,10 +63,6 @@ Bạn chỉ cần làm theo hướng dẫn báo lỗi để chụp màn hình l�
 ## Tôi thấy ở một số trang sử dụng địa chỉ `127.0.0.1` để chặn quảng cáo, nhưng ở đây lại sử dụng địa chỉ `0.0.0.0` để chặn?
 
 Sau nhiều lần thử và tham khảo từ nhiều nguồn nước ngoài, mình nhận thấy một số thiết bị sử dụng địa chỉ `127.0.0.1` làm địa chỉ cục bộ, khi sử dụng địa chỉ này để chặn sẽ tạo vòng lặp dẫn đến việc chậm trong việc truy cập. Khi sử dụng địa chỉ `0.0.0.0` các truy vấn sẽ trả về ngay lập tức mà không bị lặp, nên thời gian truy cập sẽ nhanh hơn.
-
-## Ngoài tập tin hosts tôi đang sử dụng, tôi thấy có thư mục chứa tập tin hosts mở rộng. Vậy đó là gì?
-
-Thư mục mở rộng mình làm thêm để chặn những tên miền mà mình đã gỡ bở và đưa vào `whitelist` do những tên miền khi chặn sẽ làm một số trang web, ứng dụng không tải được hoặc gây lỗi (chi tiết từng lỗi mình có mở từng [issues](https://github.com/bigdargon/hostsVN/blob/master/whitelist.txt) để tiện theo dõi). Vì vậy, nếu bạn không sử dụng những ứng dụng trên hay muốn chặn hoàn toàn bạn có thể sử dụng tập tin ở thư mục mở rộng đó.
 
 ## Tại sao tôi đã sử dụng chặn quảng cáo nhưng vẫn thấy một số quảng cáo ở ứng dụng Youtube, Spotify...?
 
