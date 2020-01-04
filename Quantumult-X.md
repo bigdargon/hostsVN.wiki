@@ -101,6 +101,10 @@ Sau khi trở lại ứng dụng, kích hoạt tính năng `MitM` như hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_QuantumultX_B10-2.jpg)
 
+Tiến hành tin cậy chứng chỉ để sử dụng tính năng `HTTPS`. Vào `Setting > General > About > Certificate Trust Settings` (`Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_QuantumultX_B13-2.jpg)
+
 # Kiểm tra
 
 Bước 11: Kiểm tra lại tất cả các mục đánh dấu như hình để đảm bảo cấu hình đã cài đặt đầy đủ và chính xác
@@ -126,10 +130,6 @@ Bước 13: Chọn `Allow` (`Cho phép`)
 Tiến hành làm theo hướng dẫn của iOS để cài đặt VPN
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_QuantumultX_B13-1.png)
-
-Tiến hành tin cậy chứng chỉ nếu đã thực hiện `Bước 9` để sử dụng tính năng `HTTPS`. Vào `Setting > General > About > Certificate Trust Settings` (`Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`)
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_QuantumultX_B13-2.jpg)
 
 Bước 14: Nếu xuất hiện dòng chữ `Running` là đã thành công
 
