@@ -16,7 +16,7 @@ Tải ứng dụng: https://itunes.apple.com/app/surge-3/id1442620678?mt=8
 ![](https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/bf/b5/55/bfb55521-7e89-22b1-b418-613177502e09/pr_source.png/300x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/f4/f3/b9/f4f3b930-4a14-3c4d-e8e5-c0a866cb3e80/pr_source.png/300x0w.jpg)
 
 Lưu ý:
-* Đây là ứng dụng được tải về miễn phí, tuy nhiên trong ứng dụng có thể nâng cấp lên phiên bản `PRO` với giá `1.099.000 VNĐ`. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng mình tận dụng nó để trở thành công cụ chặn quảng cáo.
+* Đây là ứng dụng được tải về miễn phí, tuy nhiên trong ứng dụng có thể nâng cấp lên phiên bản `PRO` với giá `1.099.000 VNĐ`. Thực tế ứng dụng này là tool để phân tích khi truy cập web, nhưng được tận dụng để trở thành công cụ chặn quảng cáo.
 * Sau mỗi lần khởi động, VPN sẽ không tự động bật do đó bạn phải vào ứng dụng nhấn `START` để bật trở lại. Bạn có thể thêm widget từ màn hình thông báo để bật nhanh hơn.
 * Kể từ phiên bản `4.0`, `Always On` sử dụng được khi bạn đã mua `PRO`.
 
@@ -26,154 +26,144 @@ Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-ou
 
 ## Thêm cấu hình vào Surge
 
-Bước 1: Sau khi tải và mở ứng dụng, chọn `Default` như hình
+Lần đầu tiên bật ứng dụng, chọn `Continue` để tiếp tục
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B01.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B00.PNG)
+
+Nếu đã mua `Pro` khôi phục tại màn hình kế tiếp, nếu không có nhẫn X để bỏ qua
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B00-1.PNG)
+
+Bước 1: Sau khi tải và mở ứng dụng, chọn `Default.conf` như hình
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B01.jpg)
 
 Bước 2: Tại mục `IMPORT` chọn dòng `Download Profile form URL`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B02.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B02.jpg)
 
 Bước 3: Xóa `http://` (hoặc bất kỳ ký tự trong popup bật lên) sau đó dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN.conf vào popup `Download Profile` hiện lên, sau đó nhấn `OK` để ứng dụng tải tập tin cấu hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B03.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B03.jpg)
 
-Bước 4: Sau khi ứng dụng tải về và hiện như hình là đã thành công, nhấn `Done` để hoàn tất
+Bước 4: Chờ ứng dụng cập nhật các phần mở rộng khác. Nhấn `Done` (`Xong`) để hoàn tất
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B04.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B04.jpg)
+
+Sau khi ứng dụng tải về và hiện như hình là đã thành công, nhấn `Done` để hoàn tất
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B04-1.jpg)
 
 ## Bật VPN của Surge
 
 Bước 5: Tại màn hình chính của Surge, bạn kiểm tra mục đánh dấu đã hiện đúng `hostsVN` chưa. Nếu đã đúng, nhấn `SETUP` để bắt đầu
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B05.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B05.jpg)
 
 Nếu đây là lần đầu tiên cài đặt, sẽ xuất hiện popup thông báo, bấm `OK` để tiếp tục
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B05-1.jpg)
-
 Bước 6: Chọn `Allow` hoặc `Cho phép` để chuyển sang màn hình cài đặt VPN
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B06.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B06.jpg)
 
 Tiến hành thực hiện theo các hướng dẫn của iOS để thêm VPN
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B06-1.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B06-1.PNG)
 
-Bước 7: Sau khi thêm VPN thành công, tự động chuyển về ứng dụng Surge. Nếu bạn thấy có dòng chữ `START` là đã thêm VPN thành công.
+Bước 7: Ứng dụng hiện `STOP` nghĩa là quá trình cài đặt đã thực hiện thành công
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B07.jpeg)
-
-Bước 8: Nhấn `START` để bắt đầu chặn, ứng dụng hiện `STOP` nghĩa là quá trình chặn đã thực hiện thành công
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B08.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B07.jpg)
 
 _**Lưu ý**_, ứng dụng không tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
-
-## Always On
-
-Chuyển sang tab `More` > `Always On`, sau đó bật ở dòng `Turn on Surge Automatically` như hình là đã thành công. Kể từ giờ mỗi khi khởi động lại thiết bị, ứng dụng sẽ tự động bật `VPN` sau khi có kết nối mạng.
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B11.jpg)
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B11-1.jpg)
 
 ## Cập nhật cấu hình
 
 > Mặc định, cứ sau 6 tiếng Surge sẽ tự động cập nhật. Tuy nhiên, nếu muốn buộc ứng dụng Surge cập nhật bạn thực hiện như `Bước 1` để vào mục `Profile` và tiếp tục các bước dưới đây
 
-Bước 9: Sau khi vào mục `Profile` tại dòng cấu hình `hostsVN` vuốt sang trái để hiện tùy chọn như hình, chọn `Update Now` để bắt đầu cập nhật
+Bước 8: Sau khi vào mục `Profile` tại dòng cấu hình `hostsVN` vuốt sang trái để hiện tùy chọn như hình, chọn `Update Now` để bắt đầu cập nhật
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B09.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B08.jpg)
 
-Bước 10: Đợi ứng dụng tải tập tin cấu hình về để cập nhật. Sau khi hoàn tất nhấn `Done` để kết thúc
+Đợi ứng dụng tải tập tin cấu hình về để cập nhật. Sau khi hoàn tất nhấn `Done` để kết thúc
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B10.png)
-
-## Báo lỗi
-
-> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
-
-Bước 11: Surge mặc luôn ghi nhận log trong quá trình truy cập nên bạn không cần phải bật. Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi
-
-Bước 12: Từ màn hình chính của ứng dụng, chọn tab `Analytis` tại mục `CURRENT SESSION` chọn dòng `Recent requests`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B12.jpeg)
-
-Bước 13: Chụp ảnh màn hình log và gửi báo lỗi đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B13.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B08-1.jpg)
 
 ## Bật tính năng HTTPS
 
 _Chân thành cảm ơn **@Se7venl0v3_198** đã cho mình mượn tải khoản `Surge Pro` để thực hiện bài này!_
 
-* **Lưu ý:** Tính năng này chỉ hoạt động khi đã mua trong ứng dụng với giá `1.099.000 VND`. Nhược điểm của `Surge` để sử dụng được tính năng nâng cao, bạn cần phải chép cấu hình vào máy và chứng chỉ sẽ được thêm vào tập tin cấu hình. Mỗi khi có cập nhật mới bạn phải làm lại từ đầu.
+* **Lưu ý:** Tính năng này chỉ hoạt động khi đã mua trong ứng dụng với giá `1.099.000 VND`.
 
-Bước 14: Chọn như `Bước 1` để vào mục cấu hình, chọn `Duplicate Selected Profile`
+Bước 9: Chọn như `Bước 1` để vào mục cấu hình, chọn `Duplicate Selected Profile`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B14.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B09.jpg)
 
-Bước 15: Đặt tên cấu hình theo ý thích vào popup `Duplicate Profile` hiện lên, nhấn `OK` sau khi hoàn tất
+Bước 10: Đặt tên cấu hình theo ý thích vào popup `Duplicate Profile` hiện lên, nhấn `OK` sau khi hoàn tất
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B15.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B10.jpg)
 
-Bước 16: Kiểm tra ứng dụng đã chọn đúng cấu hình vừa sao chép, nhấn `Done` để kết thúc
+Bước 11: Kiểm tra ứng dụng đã chọn đúng cấu hình vừa sao chép, nhấn `Done` (`Xong`) để kết thúc
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B16.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B11.jpg)
 
-Bước 17: Trượt xuống thẻ `MitM`, chọn `Configure CA`
+Bước 12: Trượt xuống thẻ `MitM`, chọn `Configure CA`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B17.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B12.jpg)
 
-Bước 18: Chọn `Generate A New CA Certificate` để tạo chứng chỉ
+Bước 13: Chọn `Install CA Certificate to System`, ứng dụng sẽ chuyển sang `Safari` để tải chứng chỉ vào iOS
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B18.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B13.jpg)
 
-Kế tiếp chọn `Install CA Certificate to System`, ứng dụng sẽ chuyển sang `Safari` để tải chứng chỉ vào iOS
+Bước 14: Nhấn `Allow` (`Cho phép`) để bắt đầu cài đặt chứng chỉ mà ứng dụng vừa tạo
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B18-1.jpg)
-
-Bước 19: Nhấn `Allow` (`Cho phép`) để bắt đầu cài đặt chứng chỉ mà ứng dụng vừa tạo
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B14.jpg)
 
 * Lưu ý: Kể từ iOS 12.2, bạn phải vào `Setting` của iOS mới tiếp tục cài đặt chứng chỉ do iOS không tự động chuyển qua như iOS trước
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19-5.jpg)
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19-6.jpg)
-
-Nhấn `Install` (`Cài đặt`) 
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19-1.jpg)
-
-Nhấn `Install` (`Cài đặt`) lần thứ 2, nhập passcode khi iOS yêu cầu
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19-2.jpg)
-
-Nhấn `Install` (`Cài đặt`) lần thứ 3
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19-3.jpg)
-
-Nhấn `Done` (`Xong`) để hoàn tất
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B19-4.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B14-1.jpg)
 
 ## Tin cậy chứng chỉ
 
-Bước 20: Vào `Setting > General > About > Certificate Trust Settings` (`Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`), Bật tin cậy chứng chỉ `Surge Generated CA ***`
+Bước 15: Vào `Setting > General > About > Certificate Trust Settings` (`Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`). Bật tin cậy chứng chỉ `Surge Generated CA ***`. Chọn `Continue` (`Tiếp tục`)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B20.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B15.jpg)
 
-Chọn `Continue` (`Tiếp tục`)
+Bước 16: Chuyển về ứng dụng `Surge`, kiểm tra dòng `Trusted by System` là đã thành công, nhấn `Done` để hoàn tất
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B20-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B16.jpg)
 
-Bước 21: Chuyển về ứng dụng `Surge`, kiểm tra dòng `Trusted by System` là đã thành công, nhấn `Done` để hoàn tất
+Bước 17: Bật tại thẻ `Rewrite` và `MitM` như hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B21.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B17.jpg)
 
-Bước 22: Bật tại thẻ `MitM` như hình là bạn đã bật tính năng phân giải HTTPS của `Surge` hoàn tất
+Bước 18: Trở về cấu hình, vuốt sang trái chọn `Delete` để xóa bỏ cấu hình đã tạo thêm khi nãy
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Surge_B22.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B18.jpg)
+
+Chọn `Delete` để xác nhận xóa cấu hình
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B18-1.jpg)
+
+## Always On
+
+Bước 19: Chuyển sang tab `More` > `Always On`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B19.jpg)
+
+Bước 20: Bật ở dòng `Turn on Surge Automatically` như hình là đã thành công
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B20.jpg)
+
+## Báo lỗi
+
+> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
+
+Surge mặc luôn ghi nhận log trong quá trình truy cập nên bạn không cần phải bật. Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi
+
+Bước 21: Từ màn hình chính của ứng dụng, chọn `Request list`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B21.jpg)
+
+Chụp ảnh màn hình log và gửi báo lỗi đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B21-1.jpg)
