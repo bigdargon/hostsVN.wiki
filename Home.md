@@ -31,3 +31,28 @@ Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân
   * **Miễn phí**, sử dụng [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) **nhưng** `VPN` không tự bật khi khởi động.
   * Tối ưu **khả năng chặn**, sử dụng [Quantumult X](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X) **do** `VPN` tự bật khi khởi động, chặn được trong một số ứng dụng có giao thức `https` **nhưng** hao pin đáng kể.
   * Tối ưu **thời lượng pin**, sử dụng [Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) **do** `VPN` tự động bật, ít tốn pin **nhưng** không chặn được trong một số ứng dụng có giao thức `https`.
+
+# Câu hỏi thường gặp
+
+## `VPN` ứng dụng tạo ra liệu có an toàn không?
+
+Ứng dụng tạo `local VPN` nhằm lọc các truy vấn DNS ngay trên thiết bị. Những tên miền nằm trong danh sách sẽ bị chặn lại và các truy vấn của bạn `local VPN` sẽ **không bao giờ** chuyển truy cập hay lưu trữ truy vấn trên bất kỳ máy chủ nào khác nên bạn **hoàn toàn yên tâm**.
+
+## Tôi phải sử dụng ứng dụng nào để chặn tên miền quảng cáo?
+
+Bạn có thể sử dụng một số ứng dụng và tham khảo hướng dẫn sử dụng dưới đây
+
+* Surge - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Surge)
+* Adguard Pro - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro)
+* Quantumult - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Quantumult)
+* Quantumult X - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X)
+* Adblock - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Adblock)
+* Shadowrocket - [Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket)
+
+## Các ứng dụng ở trên sử dụng cho hệ điều hành iOS, vậy tôi có thể dùng cho các hệ điều hành khác hay không?
+
+Tất nhiên là được, bạn có thể dùng tập tin `hosts` (tải về [tại đây](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts)) để dùng cho các các hệ điều khác như Windows, Mac OS X, iOS (đã jailbreak), Android (đã root), Linux. Nếu bạn sử dụng hệ điều hành Android (chưa root) không cho phép truy cập hệ thống thì bạn có thể tham khảo 1 số ứng dụng lọc DNS như [Blokada](https://blokada.org/#download), [DNS66](https://f-droid.org/packages/org.jak_linux.dns66/), [Virtual Hosts](https://play.google.com/store/apps/details?id=com.github.xfalcon.vhosts), [Adhell](https://github.com/bigdargon/hostsVN/wiki/Android#adhell)...
+
+Bạn có thể xem thêm bài viết cho hệ điều hành Android [tại đây](https://github.com/bigdargon/hostsVN/wiki/Android).
+
+## Tìm hiểu thêm câu hỏi thường gặp [tại đây](https://github.com/bigdargon/hostsVN/wiki/FAQ)
