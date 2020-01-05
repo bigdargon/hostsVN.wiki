@@ -4,10 +4,11 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Surge#chu%E1%BA%A9n-b%E1%BB%8B)
 3. [Thêm cấu hình vào Surge](https://github.com/bigdargon/hostsVN/wiki/Surge#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-surge)
 4. [Bật VPN của Surge](https://github.com/bigdargon/hostsVN/wiki/Surge#b%E1%BA%ADt-vpn-c%E1%BB%A7a-surge)
-5. [Always On](https://github.com/bigdargon/hostsVN/wiki/Surge#always-on)
-6. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Surge#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
-7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
-8. [Bật tính năng HTTPS](https://github.com/bigdargon/hostsVN/wiki/Surge#b%E1%BA%ADt-t%C3%ADnh-n%C4%83ng-https)
+5. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Surge#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
+6. [Bật tính năng MiTM](https://github.com/bigdargon/hostsVN/wiki/Surge#b%E1%BA%ADt-t%C3%ADnh-n%C4%83ng-mitm)
+7. [Tin cậy chứng chỉ](https://github.com/bigdargon/hostsVN/wiki/Surge#tin-c%E1%BA%ADy-ch%E1%BB%A9ng-ch%E1%BB%89)
+8. [Always On](https://github.com/bigdargon/hostsVN/wiki/Surge#always-on)
+9. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Surge#b%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
 
@@ -88,7 +89,7 @@ Bước 8: Sau khi vào mục `Profile` tại dòng cấu hình `hostsVN` vuốt
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B08-1.jpg)
 
-## Bật tính năng HTTPS
+## Bật tính năng MiTM
 
 _Chân thành cảm ơn **@Se7venl0v3_198** đã cho mình mượn tải khoản `Surge Pro` để thực hiện bài này!_
 
