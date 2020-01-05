@@ -2,11 +2,11 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng d
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#chu%E1%BA%A9n-b%E1%BB%8B)
-3. [Thêm cấu hình vào Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh-v%C3%A0o-shadowrocket)
-4. [Bật VPN của Shadowrocket](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%E1%BA%ADt-vpn-c%E1%BB%A7a-shadowrocket)
-5. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
-6. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
-7. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
+3. [Thêm cấu hình](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#th%C3%AAm-c%E1%BA%A5u-h%C3%ACnh)
+4. [Cài đặt chứng chỉ](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#c%C3%A0i-%C4%91%E1%BA%B7t-ch%E1%BB%A9ng-ch%E1%BB%89)
+5. [Tính năng On Demand](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#t%C3%ADnh-n%C4%83ng-on-demand)
+6. [Cập nhật cấu hình](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#c%E1%BA%ADp-nh%E1%BA%ADt-c%E1%BA%A5u-h%C3%ACnh)
+7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Shadowrocket#b%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
 
@@ -29,7 +29,7 @@ Bước 1: Sau khi tải Shadowrocket, tại màn hình chính chọn tab `Confi
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/shadowrocket/img_Shadowrocket_B01.jpg)
 
-Bước 2: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN-shadowrocket.conf vào popup `Download config form given url...` hiện lên, sau đó nhấn `Download` để ứng dụng thêm tập tin cấu hình
+Bước 2: Dán đường dẫn cấu hình https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/hostsVN-shadowrocket.conf vào popup `Download config from url...` hiện lên, sau đó nhấn `Download` để ứng dụng thêm tập tin cấu hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/shadowrocket/img_Shadowrocket_B02.jpg)
 
