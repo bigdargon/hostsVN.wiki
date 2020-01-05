@@ -115,11 +115,11 @@ Bước 13: Chọn `Install CA Certificate to System`, ứng dụng sẽ chuyể
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B13.jpg)
 
-Bước 14: Nhấn `Allow` (`Cho phép`) để bắt đầu cài đặt chứng chỉ mà ứng dụng vừa tạo
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B14.jpg)
+Bước 14: Nhấn `Allow` (`Cho phép`) để bắt đầu cài đặt chứng chỉ
 
 * Lưu ý: Kể từ iOS 12.2, bạn phải vào `Setting` của iOS mới tiếp tục cài đặt chứng chỉ do iOS không tự động chuyển qua như iOS trước
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B14.jpg)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B14-1.jpg)
 
