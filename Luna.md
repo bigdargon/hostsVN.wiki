@@ -1,7 +1,9 @@
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Luna của Emban Networks
 
-1. [Kích hoạt VPN](https://github.com/bigdargon/hostsVN/wiki/Adblock#gi%E1%BB%9Bi-thi%E1%BB%87u)
-2. [Cài đặt chứng chỉ](https://github.com/bigdargon/hostsVN/wiki/Adblock#chu%E1%BA%A9n-b%E1%BB%8B)
+1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Luna#gi%E1%BB%9Bi-thi%E1%BB%87u)
+2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Luna#chu%E1%BA%A9n-b%E1%BB%8B)
+3. [Kích hoạt VPN](https://github.com/bigdargon/hostsVN/wiki/Luna#k%C3%ADch-ho%E1%BA%A1t-vpn)
+4. [Cài đặt chứng chỉ](https://github.com/bigdargon/hostsVN/wiki/Luna#c%C3%A0i-%C4%91%E1%BA%B7t-ch%E1%BB%A9ng-ch%E1%BB%89)
 
 # Giới thiệu
 
