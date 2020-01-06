@@ -45,7 +45,7 @@ Bước 3: Ứng dụng báo `You are connected!` là đã bật VPN thành côn
 
 ## Cài đặt chứng chỉ
 
-Bước 4: Truy cập địa chỉ https://nomobileads.com/extension đánh dấu vào mục được đánh dấu như hình
+Bước 4: Truy cập địa chỉ https://nomobileads.com/extension hoặc http://emban-networks.com/extension đánh dấu vào mục trên hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/luna/img_Luna_B04.jpg)
 
