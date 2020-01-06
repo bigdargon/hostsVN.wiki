@@ -31,7 +31,7 @@ Lần đầu tiên bật ứng dụng, chọn `Continue` để tiếp tục
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B00.PNG)
 
-Nếu đã mua `Pro` khôi phục tại màn hình kế tiếp, nếu không có nhẫn X để bỏ qua
+Nếu đã mua `Pro` khôi phục tại màn hình kế tiếp, nếu không có nhấn `X` để bỏ qua
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B00-1.PNG)
 
@@ -87,7 +87,7 @@ Bước 8: Sau khi vào mục `Profile` tại dòng cấu hình `hostsVN` vuốt
 
 Đợi ứng dụng tải tập tin cấu hình về để cập nhật. Sau khi hoàn tất nhấn `Done` để kết thúc
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B08-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B08-1.PNG)
 
 ## Bật tính năng MiTM
 
@@ -167,4 +167,4 @@ Bước 21: Từ màn hình chính của ứng dụng, chọn `Request list`
 
 Chụp ảnh màn hình log và gửi báo lỗi đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B21-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/surge/img_Surge_B21-1.PNG)
