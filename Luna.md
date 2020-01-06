@@ -14,8 +14,9 @@ Tải ứng dụng: https://apps.apple.com/app/emban-turbo/id1282110673
 Lưu ý:
 * Đây là ứng dụng miễn phí tải về, có mua trong ứng dụng nếu muốn thêm tính năng mở rộng.
 * Sau khi cài đặt chứng chỉ, ứng dụng sẽ lọc được giao thức `https`.
-* Khi tin cậy chứng chỉ, đồng nghĩa với việc máy chủ sẽ **NHÌN THẤY** toàn bộ dữ liệu và **LƯU** thông tin trên máy chủ của họ. **Hãy cân nhắc thật kỹ trước khi sử dụng!**
+* Khi tin cậy chứng chỉ, đồng nghĩa với việc máy chủ sẽ **NHÌN THẤY** toàn bộ dữ liệu và **LƯU TRỮ** nó trên máy chủ của họ. **Hãy cân nhắc thật kỹ trước khi sử dụng!**
 * VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
+* Đọc kỹ thêm về tuyên bố quyền riêng tư của dịch vụ http://emban-networks.com/privacy
 
 ## Chuẩn bị
 
@@ -47,6 +48,8 @@ Bước 3: Ứng dụng báo `You are connected!` là đã bật VPN thành côn
 
 Bước 4: Truy cập địa chỉ https://nomobileads.com/extension hoặc http://emban-networks.com/extension đánh dấu vào mục trên hình
 
+> Khi đánh dấu vào ô là bạn đã chấp nhận vào các điều khoản **CHO PHÉP** ứng dụng **THU THẬP** dữ liệu nặc đanh (là những dữ liệu sau khi đã xóa các thông tin cá nhân của máy bạn) và **LƯU TRỮ** các dữ liệu nặc danh này trên máy chủ của họ. **Hãy cân nhắc thật kỹ trước khi sử dụng!**
+
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/luna/img_Luna_B04.jpg)
 
 Bước 5: Chọn `Blocking Certificate` để tải chứng chỉ về máy
@@ -65,7 +68,7 @@ Nhấn `Install` (`Cài đặt`) và làm theo hướng dẫn của iOS
 
 Bước 7: Tiến hành tin cậy chứng chỉ để sử dụng tính năng `HTTPS`. Vào `Setting > General > About > Certificate Trust Settings` (`Cài đặt > Cài đặt chung > Thông tin > Certificate Trust Settings`)
 
-> Khi tin cậy chứng chỉ, đồng nghĩa với việc máy chủ sẽ **NHÌN THẤY** toàn bộ dữ liệu và **LƯU** thông tin trên máy chủ của họ. **Hãy cân nhắc thật kỹ trước khi sử dụng!**
+> Khi tin cậy chứng chỉ, đồng nghĩa với việc máy chủ sẽ **NHÌN THẤY** toàn bộ dữ liệu và **LƯU TRỮ** nó trên máy chủ của họ. **Hãy cân nhắc thật kỹ trước khi sử dụng!**
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/luna/img_Luna_B07.jpg)
 
