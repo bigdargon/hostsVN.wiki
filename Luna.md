@@ -44,6 +44,8 @@ Bước 3: Ứng dụng báo `You are connected!` là đã bật VPN thành côn
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/luna/img_Luna_B03.png)
 
+_**Lưu ý**_, ứng dụng không tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
+
 ## Cài đặt chứng chỉ
 
 Bước 4: Truy cập địa chỉ https://nomobileads.com/extension hoặc http://emban-networks.com/extension đánh dấu vào mục trên hình
@@ -75,5 +77,3 @@ Bước 7: Tiến hành tin cậy chứng chỉ để sử dụng tính năng `H
 Bước 8: Trở về Safari, nếu hiển thị `The certificate is installed correctly` là đã thành công
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/luna/img_Luna_B08.jpg)
-
-_**Lưu ý**_, ứng dụng không tích hợp sẵn bộ lọc để chặn quảng cáo trên Safari. Do đó hãy thực hiện theo bài viết [hướng dẫn này](https://github.com/bigdargon/hostsVN/wiki/Adguard) để lướt web không bị làm phiền bởi quảng cáo.
