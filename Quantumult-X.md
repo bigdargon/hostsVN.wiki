@@ -45,9 +45,13 @@ Nhấn `Save` để lưu cấu hình (nếu là lần đầu sẽ có popup mộ
 
 # Bật Always On
 
-Bước 4: Nhấn vào chỗ đánh dấu như trên hình để vào cài đặt nâng cao
+Bước 4: Nhấn vào chỗ đánh dấu như trên hình để vào cài đặt nâng cao (đối với phiên bản 1.0.5 trở về trước)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_QuantumultX_B04.jpg)
+
+Từ phiên bản 1.0.6, di chuyển xuống phía dưới chọn `Miscellaneous Settings`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_QuantumultX_B04-1.jpg)
 
 Bước 5: Chọn `Based on Filter` tại mục `Running Mode`
 
