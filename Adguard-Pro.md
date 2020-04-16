@@ -42,6 +42,8 @@ Bước 2: Chọn `Add Subscription`
 
 Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt vào trường `URL` và nhấn nút `Done`
 
+> Ngoài ra, thêm link https://raw.githubusercontent.com/bigdargon/hostsVN/master/source/OTA.txt nếu bạn muốn **chặn cập nhật**. Lưu ý, việc chặn cập nhật sẽ làm bạn **không** tải được các ứng dụng gốc của iOS (từ nhà phát triển tên Apple) như Facetime, Music, Watch,...
+
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B03.jpeg)
 
 Và đợi một lát để ứng dụng tải tập tin `hosts` vào
