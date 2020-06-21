@@ -108,7 +108,7 @@ Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụ
 
 ## Phần 2: VPN
 
-> Đối với `Adguard` phải mua `Premium` mới sử dụng được tính năng này!
+Tính năng này chỉ sử dụng được khi ứng dụng đã kích hoạt `Premium`
 
 ## Chế độ mở rộng
 
@@ -130,7 +130,7 @@ Bước 8: Bật tại nút được đánh dấu như hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B8.jpg)
 
-Bước 9: Ứng dụng thông báo xác nhận rằng `VPN` được ứng dụng tạo ra nằm ngay trên thiết bị và ứng dụng KHÔNG thu thập hay gửi bất kỳ dữ liệu nào của bạn đến máy chủ bên ngoài. Nhấn `OK` để bắt đầu
+Bước 9: Ứng dụng thông báo xác nhận rằng `VPN` được ứng dụng tạo ra nằm ngay trên thiết bị và ứng dụng **KHÔNG** thu thập hay gửi bất kỳ dữ liệu nào của bạn đến máy chủ bên ngoài. Nhấn `OK` để bắt đầu
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_9.jpg)
 
@@ -140,7 +140,7 @@ Bước 10: Nhấn `Cho phép` (`Allow`) để cài đặt `VPN`
 
 Thực hiện theo các bước yêu cầu của máy để cài đặt
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B10-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B10-1.PNG)
 
 Bước 11: Bật thành công sẽ có kết quả như hình
 
@@ -174,3 +174,58 @@ Bước 17: Kiểm tra ứng dụng hiển thị như hình là đã thêm bộ 
 
 ## Thay đổi DNS
 
+Mặc định ứng dụng sẽ sử dụng DNS của router mà bạn sử dụng Wifi. Vì lý do nào đó, bạn muốn sử dụng máy chủ DNS bên thứ 3 mỗi khi kết nối vào bất kỳ mạng Wifi nào khác.
+
+Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B18.jpg)
+
+Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) bạn muốn sử dụng. Hoặc chọn `Add a custom DNS server` để thêm máy chủ DNS khác (không có trong danh sách) mà bạn muốn.
+
+> Mẹo: Hiện tại, ở Việt Nam 2 máy chủ DNS là `Google DNS` và `Cloudflare DNS` cho tốc độ phân giải nhanh nhất!
+
+> Bảo mật: Ngoài cổng DNS (không mã hóa) ứng dụng còn hỗ trợ đầy đủ các giao thức mã hóa DNS như `DNS-over-HTTPS`, `DNS-over-TLS` và `DNSCrypt`. Việc chọn giao thức mã hóa giúp bạn ngăn chặn bất kỳ người thứ 3 sẽ đọc/nghe lén được dữ liệu DNS của bạn.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B19.jpg)
+
+## Chế độ Tunnel
+
+Adguard cung cấp các chế hộ đường hầm (Tunnel mode) khác nhau để người dùng tùy chọn theo mục đích sử dụng.
+
+Bước 20: Vào thẻ `Settings` > `General` > `Advanced settings`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B20.jpg)
+
+Bước 21: Chọn `Tunnel mode`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B21.jpg)
+
+Bước 22: Chọn chế độ "đường hầm" mà bạn muốn
+
+- Split-Tunnel: ở chế độ này ứng dụng sẽ sử dụng 2 "đường hầm" song song, **sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). Mặc định, ứng dụng sẽ chọn chế độ này cho bạn.
+
+- Full-Tunnel: ở chế độ này toàn bộ DNS chỉ đi 1 "đường hầm" duy nhất, **không sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). Nếu lọc DNS ở chế độ `Split-Tunnel` không làm bạn hài lòng do bị chặn sót, hãy thử chế độ này để lọc nghiêm ngặt hơn.
+
+- Full-Tunnel (without VPN icon): cũng giống như chế độ `Full-Tunnel` ở trên nhưng icon VPN trên thanh trạng thái sẽ không hiển thị. Tuy nhiên, **không khuyến cáo** sử dụng chế độ này do có lỗi trục trặc về mạng khi sử dụng.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B22.jpg)
+
+## Nhật ký/Báo lỗi
+
+Bước 23: Chuyển sang thẻ như hình
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B23.jpg)
+
+Bước 24: Trong giao diện nhật ký, những dòng được tô màu đỏ nghĩa là bị ứng dụng chặn lại. Nhấn vào từng dòng để xem chi tiết từng truy vấn
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24.jpg)
+
+Với các dòng màu đỏ (bị chặn), nếu bạn muốn mở chặn thì nhấn vào dòng `ADD TO ALLOWLIST` sau đó nhấn `ADD`. Cũng tại giao diện chi tiết bạn xem được tên miền bị chặn ở bộ lọc nào (dòng `Matched filter`) và bị chặn bởi quy tắc nào (dòng `Matched rule`).
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24-1.jpg)
+
+Với các dòng khác (không bị chặn), nếu muốn chặn thủ công thì nhấn vào dòng `ADD TO BLOCKLIST` sau đó nhấn `ADD`.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24-2.jpg)
+
+Chức năng này giúp bạn theo dõi lịch sử truy vấn DNS hoặc khi bộ lọc chặn nhầm/sót tên miền bạn có thể tự kiểm tra và báo lỗi/đề xuất với `hostsVN` ở đây https://github.com/bigdargon/hostsVN/issues.
