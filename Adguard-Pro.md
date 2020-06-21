@@ -1,167 +1,216 @@
-Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng và Safari trên hệ điều hành iOS bằng Adguard Pro
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trên hệ điều hành iOS bằng Adguard Pro
 
-[Phần I: VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-i-vpn)
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#chu%E1%BA%A9n-b%E1%BB%8B)
-3. [Thêm danh sách chặn](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#th%C3%AAm-danh-s%C3%A1ch-ch%E1%BA%B7n)
-4. [Bật VPN của Adguard Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn-c%E1%BB%A7a-adguard-pro)
-5. [Cập nhật danh sách](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-danh-s%C3%A1ch)
-6. [Adguard Pro v1](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#adguard-pro-v1)
-7. [Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%C3%A1o-l%E1%BB%97i)
 
-[Phần 2: Safari](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-ii-safari)
-1. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
-2. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
-3. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+[Phần I: Safari](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-i-safari)
 
-# Phần I: VPN
+3. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
+4. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+5. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+
+[Phần II: VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ph%E1%BA%A7n-2-vpn)
+
+6. [Chế độ mở rộng](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ch%E1%BA%BF-%C4%91%E1%BB%99-m%E1%BB%9F-r%E1%BB%99ng)
+7. [Bật VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BA%ADt-vpn)
+8. [Bộ lọc DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#b%E1%BB%99-l%E1%BB%8Dc-dns)
+9. [Thay đổi DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#thay-%C4%91%E1%BB%95i-dns)
+10. [Chế độ Tunnel](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#ch%E1%BA%BF-%C4%91%E1%BB%99-tunnel)
+11. [Nhật ký/Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro#nh%E1%BA%ADt-k%C3%BDb%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
 
 Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
 
-![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/85/7d/d8857d9a-3564-d926-121d-94c552880f93/mzl.svltsiwi.png/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/52/94/a2/5294a266-99c7-558f-3f22-16412432c011/mzl.ydqeltcs.png/230x0w.jpg) ![](https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/d2/77/74/d277744d-1142-5d57-0b9f-35433bcc51b8/mzl.vnvhofii.png/230x0w.jpg)
+![](https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/51/10/07/51100703-af77-2eac-7f26-e396f4834f4c/pr_source.jpg/230x0w.jpg) ![](https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/9d/f8/c4/9df8c413-19eb-c919-4ea6-efe75ef1fb71/pr_source.jpg/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/50/d7/37/50d73782-5eb7-30f0-d193-c567afbca212/pr_source.jpg/230x0w.jpg)
 
 Lưu ý:
 * Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
-* VPN sẽ tự động bật sau mỗi lần khởi động lại thiết bị, bạn không cần phải vào ứng dụng bật thủ công trở lại.
+* Kể từ phiên bản 4.0, cả `Adguard` và `Adguard Pro` đều sử dụng chung mã nguồn chỉ khác nhau về cách tính phí. 
+* `Adguard Pro` = `Adguard Premium` do vậy nếu đã mua `Adguard Premium` **không phải** tải thêm Adguard Pro.
 
-## Chuẩn bị
+# Chuẩn bị
 
 Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
 
-## Thêm danh sách chặn
-
-Bước 1: Sau khi tải ứng dụng, chọn `Privacy Setting`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B01.jpeg)
-
-Bước 2: Chọn `Add Subscription`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B02.jpeg)
-
-Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt vào trường `URL` và nhấn nút `Done`
-
-> Ngoài ra, thêm link https://raw.githubusercontent.com/bigdargon/hostsVN/master/source/OTA.txt nếu bạn muốn **chặn cập nhật**. Lưu ý, việc chặn cập nhật sẽ làm bạn **không** tải được các ứng dụng gốc của iOS (từ nhà phát triển tên Apple) như Facetime, Music, Watch,...
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B03.jpeg)
-
-Và đợi một lát để ứng dụng tải tập tin `hosts` vào
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B03-1.jpeg)
-
-Bước 4: Adguard hiện như hình là đã thêm thành công
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B04.jpeg)
-
-## Bật VPN của Adguard Pro
-
-Bước 5: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B05.jpg)
-
-Bước 6: Chọn `Allow` hoặc `Cho phép` tại popup hiện lên để tiến hành cho phép ứng dụng thêm VPN
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B06.jpg)
-
-Bước 7: iOS chuyển sang mục VPN để tiến hành thêm VPN, sau khi hoàn tất iOS sẽ chuyển trở về Adguard Pro
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B07.png)
-
-Bước 8: Sau khi trở về ứng dụng, bật tại mục `Status` như hình là thành công
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B08.jpg)
-
-Bước 8.1: Sau khi trở lại màn hình chính của ứng dụng, chọn `Advanced Settings` > bật `Restart when Network Changes` như hình để `VPN` tự khởi động mỗi khi thiết bị đổi mạng truy cập
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B08-1.jpg)
-
-## Bộ lọc Adguard cài sẵn
-
-Hiện tại `hostsVN` đã hỗ trợ từ định dạng [hosts](https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts) sang định dạng [rule](https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt) để tối giản bộ lọc và tương thích hoàn toàn với `Adguard Pro` nhằm giảm tối đa bộ nhớ RAM cho tiến trình VPN khi hoạt động. 
-
-Vì vậy, **không cần** sử dụng thêm bộ lọc cài sẵn của Adguard và hãy **xoá** bộ lọc Adguard cài sẵn (nếu đã thêm vào trước đây).
-
-_Lý do:_
-
-* Thứ nhất, bộ lọc Adguard loại bỏ chặn các tên miền như `www.googleadservices.com`, `pagead.l.doubleclick.net`, `googleadapis.l.google.com`,... do sử dụng danh sách ở cấp độ DNS nên khi sử dụng Adguard DNS ở một số máy hiển thị kết quả tìm kiếm có quảng cáo tài trợ sẽ không nhấn vào được.
-
-* Thứ hai, bộ lọc Adguard có dòng loại trừ `@@||www.googleadservices.com^|`, vì vậy khi thêm cùng lúc 2 bộ lọc sẽ loại trừ luôn cả hostsVN mà các tên miền kể trên đều có chứa quảng cáo và theo dõi người dùng.
-
-* Thứ ba, bộ lọc Adguard cài sẵn hiện tại đã hơn 30.000 rules, nhiều rules không cần thiết do danh sách Adguard dùng để chặn toàn cầu còn hostsVN chỉ chặn một số trang có truy cập từ Việt Nam.
-
-## Cập nhật danh sách
-
-Nếu iOS của bạn có bật tính năng `Background App Refresh` ứng dụng Adguard Pro sẽ tự động cập nhật định kỳ. Nếu tính năng này tắt, thực hiện theo `Bước 1` và chọn `Check for Updates`
-
-## Adguard Pro v1
-
-Một số vẫn còn sử dụng phiên bản cũ v1.2.1, copy danh sách tên miền từ địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt rồi dán vào mục `Blacklist` là được. Nhưng khuyến cáo bạn nên sử dụng phiên bản v2 do v2 đã hỗ trợ tính năng tải **bộ lọc khác từ bên ngoài** (v1 chỉ sử dụng bộ lọc mặc định của Adguard) và hỗ trợ cập nhật từ danh sách có sẵn **không cần phải copy**.
-
-## Báo lỗi
-
-> Trong quá trình sử dụng, trong danh sách tên miền chặn có thể dẫn đến lỗi khi sử dụng một số phần mềm khác. Theo các bước sau để bật nhật ký chặn của ứng dụng để báo lỗi tại đây https://github.com/bigdargon/hostsVN/issues
-
-Bước 12: Tại màn hình chính, nhấn vào vị trí được đánh dấu trên hình
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B12.jpg)
-
-Bước 13: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adguard Pro và chụp phần log tô màu đỏ như hình
-
-Màu `xanh` có nghĩa là tên miền được đưa vào danh sách loại từ, màu `đỏ` là đã bị chặn và màu `vàng` là ứng dụng chỉ đánh dấu Tracker (không chặn). Log chỉ có ý nghĩa theo dõi chứ không gây ảnh hưởng gì.
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_Pro_B13.png)
-
-Bước 14: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
-
-# Phần II: Safari
-
-## Bật bộ lọc
-
-Bước 1: Tại màn hình chính chọn `Filters`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B01.jpg)
-
-Bước 2: Chọn `Edit` tại giao diện kết tiếp
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B02.jpg)
-
-Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần bật thêm 4 bộ lọc `AdGuard Annoyances filter` (Chặn bớt popup thông báo không cần thiết), `Adblock Warning Removal list` (Chặn cảnh báo khi bạn dùng Adblock), `Anti-Facebook List` (chặn theo dõi Facebook) và `ABPVN list` (Bộ lọc cho các trang của VN) nữa là đủ
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B03.jpg)
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B03-1.jpg)
-
-> Nếu bạn muốn quảng cáo hữu ích được hiển thị nhằm giúp họ có khoản doanh thu từ quảng cáo để duy trì trang web, bạn có thể bật thêm bộ lọc `Filter unblocking search ads and self-promotion`. Bạn muốn chặn hoàn toàn thì không cần bật bộ lọc này!
-
-Bước 4: Đợi một lát để ứng dụng để tải về
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B04.jpg)
-
-Ứng dụng hiển thị như hình là đã hoàn tất
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B04-1.jpg)
-
-> Theo kinh nghiệm cá nhân của mình, sử dụng 8 bộ lọc này là sạch sẽ hoàn toàn quảng cáo khi dùng `Safari` để lướt web, xem phim, nghe nhạc,...
+# Phần I: Safari
 
 ## Kích hoạt bộ lọc
 
-Sau khi bật bộ lọc hoàn tất, bạn cần phải kích hoạt bộ lọc trên `Safari` mới có hiệu lực
+> Nếu nâng cấp từ phiên bản trước lên thì không cần phải kích hoạt lại, bước này chỉ áp dụng khi lần đầu tiên cài đặt ứng dụng!
 
-Bước 5: Vào phần cài đặt của iOS, chọn `Safari`
+Bước 1: Sau khi cài đặt ứng dụng hoàn tất. Vào cài đặt của iOS > chọn `Safari` > chọn tab `GENERAL` (`CÀI ĐẶT CHUNG`) > chọn `Content Blockers` (`Trình chặn nội dung`) > Bật hết bộ lọc của Adguard tại mục `ALLOW THESE CONTENT BLOCKERS` (`CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B05.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1.JPG)
 
-Bước 6: Tại tab `GENARAL` (`CÀI ĐẶT CHUNG`), chọn `Content Blockers` (`Trình chặn nội dung`)
+Mở ứng dụng, bỏ qua màn hình giới thiệu đối với lần đầu cài đặt ứng dụng.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B06.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1-1.PNG)
 
-Bước 7: Bật `Adguard Pro` tại tab `ALLOW THESE CONTENT BLOCKERS:` (`CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
+## Bật bộ lọc
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B07.jpg)
+Bước 2: Chọn thẻ `Setting` > `Safari protection`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B2.jpg)
+
+Bước 3: Chọn `Filters` tại giao diện kế tiếp
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B3.jpg)
+
+Bước 4: Bật hết tất cả loại bộ lọc ở bên phải.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B4.JPG)
+
+Bước 4.1: Tiến hành tùy chỉnh từng loại bộ lọc khác nhau nhằm chặn mạnh mẽ hơn
+
+- Mục `Ad Blocking` bật thêm bộ lọc `EasyList` giúp chặn hoàn hảo hơn nếu bộ lọc mặc định của Adguard bỏ sót
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-1.jpg)
+
+- Mục `Privacy` bật thêm bộ lọc `EasyPrivacy` (Chặn theo dõi trên trang web) và bộ lọc `Fanboy Anti-Facebook List` (Cắt đuôi Facebook theo dõi hành vi, thói quen, sở thích...)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-2.jpg)
+
+- Mục `Annoyances` bật thêm bộ lọc `Adblock Warning Removal List` ngăn chặn thông báo khi sử dụng chặn quảng cáo
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-3.jpg)
+
+- Mục `Other` bật thêm bộ lọc `Adguard Safari filter` đây là bộ lọc Adguard thiết kế riêng cho trình duyệt Safari
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-4.jpg)
+
+> Nếu bạn muốn quảng cáo hữu ích được hiển thị nhằm giúp họ có khoản doanh thu từ quảng cáo để duy trì trang web, bạn có thể bật thêm bộ lọc `Filter unblocking search ads and self-promotion`. Bạn muốn chặn hoàn toàn thì không cần bật bộ lọc này!
+
+- Mục `Language-specific` bật thêm bộ lọc `ABPVN List` giúp chặn hoàn toàn các trang web từ Việt Nam
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-5.jpg)
 
 ## Cập nhật bộ lọc
 
-Bước 8: Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật, hoặc chọn `Check for Updates` để cập nhật thủ công
+Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật nền. Nếu không, bạn phải mở ứng dụng để cập nhật bộ lọc (cứ sau 24 giờ khi mở ứng dụng sẽ tự động chạy cập nhật bộ lọc) hoặc nhấn nút cập nhật ở góc phải phía trên màn hình chính để buộc ứng dụng cập nhật bộ lọc.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adguard_B08.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B25.jpg)
+
+## Phần 2: VPN
+
+Tính năng này chỉ sử dụng được khi ứng dụng đã kích hoạt `Premium`
+
+## Chế độ mở rộng
+
+Bước 5: Trở về thẻ `Settings` > `General`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B5.jpg)
+
+Bước 6: Bật dòng `Advanced mode`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B6.jpg)
+
+# Bật VPN
+
+Bước 7: Trở về thẻ `Settings` > `DNS protection`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B7.jpg)
+
+Bước 8: Bật tại nút được đánh dấu như hình
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B8.jpg)
+
+Bước 9: Ứng dụng thông báo xác nhận rằng `VPN` được ứng dụng tạo ra nằm ngay trên thiết bị và ứng dụng **KHÔNG** thu thập hay gửi bất kỳ dữ liệu nào của bạn đến máy chủ bên ngoài. Nhấn `OK` để bắt đầu
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B9.jpg)
+
+Bước 10: Nhấn `Cho phép` (`Allow`) để cài đặt `VPN`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B10.jpg)
+
+Thực hiện theo các bước yêu cầu của máy để cài đặt
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B10-1.PNG)
+
+Bước 11: Bật thành công sẽ có kết quả như hình
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11.jpg)
+
+## Bộ lọc DNS
+
+Bước 12: Chọn `DNS filtering`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B12.jpg)
+
+Bước 13: Chọn `DNS Filers`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B13.jpg)
+
+Bước 14: Chọn `Add a filter`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B14.jpg)
+
+Bước 15: Tại ô `Filter URL` điền địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt sau đó nhấn `NEXT`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B15.jpg)
+
+Bước 16: Chờ ứng dụng load bộ lọc DNS từ địa chỉ. Nhấn `ADD` khi hoàn tất
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B16.jpg)
+
+Bước 17: Kiểm tra ứng dụng hiển thị như hình là đã thêm bộ lọc DNS thành công
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B17.jpg)
+
+## Thay đổi DNS
+
+Mặc định ứng dụng sẽ sử dụng DNS của router mà bạn sử dụng Wifi. Vì lý do nào đó, bạn chỉ muốn sử dụng máy chủ DNS bên thứ 3 mỗi khi kết nối vào bất kỳ mạng Wifi. Tính năng này là tùy chọn, **nhưng** khuyến cáo bạn nên thay đổi DNS để tránh bạn là sẽ là nạn nhân của các vụ tấn công DNS.
+
+Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B18.jpg)
+
+Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) bạn muốn sử dụng. Hoặc chọn `Add a custom DNS server` để thêm máy chủ DNS khác (không có trong danh sách) mà bạn muốn.
+
+> Mẹo: Hiện tại, ở Việt Nam 2 máy chủ DNS là `Google DNS` và `Cloudflare DNS` cho tốc độ phân giải nhanh nhất!
+
+> Bảo mật: Ngoài cổng DNS (không mã hóa) ứng dụng còn hỗ trợ đầy đủ các giao thức mã hóa DNS như `DNS-over-HTTPS`, `DNS-over-TLS` và `DNSCrypt`. Việc chọn giao thức mã hóa giúp bạn ngăn chặn bất kỳ người thứ 3 sẽ đọc/nghe lén được dữ liệu DNS của bạn.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B19.jpg)
+
+## Chế độ Tunnel
+
+Adguard cung cấp các chế hộ đường hầm (Tunnel mode) khác nhau để người dùng tùy chọn theo mục đích sử dụng.
+
+Bước 20: Vào thẻ `Settings` > `General` > `Advanced settings`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B20.jpg)
+
+Bước 21: Chọn `Tunnel mode`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B21.jpg)
+
+Bước 22: Chọn chế độ "đường hầm" mà bạn muốn
+
+- Split-Tunnel: ở chế độ này ứng dụng sẽ sử dụng 2 "đường hầm" song song, **sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). **Mặc định**, ứng dụng sẽ chọn chế độ này cho bạn.
+
+- Full-Tunnel: ở chế độ này toàn bộ DNS chỉ đi 1 "đường hầm" duy nhất, **không sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). Nếu lọc DNS ở chế độ `Split-Tunnel` **không** làm bạn hài lòng do bị chặn sót, hãy thử chế độ này để lọc nghiêm ngặt hơn.
+
+- Full-Tunnel (without VPN icon): cũng giống như chế độ `Full-Tunnel` ở trên nhưng icon VPN trên thanh trạng thái sẽ không hiển thị. Tuy nhiên, **không khuyến cáo** sử dụng chế độ này do có lỗi trục trặc về mạng khi sử dụng.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B22.jpg)
+
+## Nhật ký/Báo lỗi
+
+Bước 23: Chuyển sang thẻ như hình
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B23.jpg)
+
+Bước 24: Trong giao diện nhật ký, những dòng được tô màu đỏ nghĩa là bị ứng dụng chặn lại. Nhấn vào từng dòng để xem chi tiết từng truy vấn
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24.jpg)
+
+Với các dòng màu đỏ (bị chặn), nếu bạn muốn mở chặn thì nhấn vào dòng `ADD TO ALLOWLIST` sau đó nhấn `ADD`. Cũng tại giao diện chi tiết bạn xem được tên miền bị chặn ở bộ lọc nào (dòng `Matched filter`) và bị chặn bởi quy tắc nào (dòng `Matched rule`).
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24-1.jpg)
+
+Với các dòng khác (không bị chặn), nếu muốn chặn thủ công thì nhấn vào dòng `ADD TO BLOCKLIST` sau đó nhấn `ADD`.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24-2.jpg)
+
+Chức năng này giúp bạn theo dõi lịch sử truy vấn DNS hoặc khi bộ lọc chặn nhầm/sót tên miền bạn có thể tự kiểm tra và báo lỗi/đề xuất với `hostsVN` ở đây https://github.com/bigdargon/hostsVN/issues.
