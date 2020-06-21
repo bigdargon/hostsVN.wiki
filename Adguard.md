@@ -1,16 +1,22 @@
-Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong Safari trên hệ điều hành iOS bằng Adguard Free
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trên hệ điều hành iOS bằng Adguard Free
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard#chu%E1%BA%A9n-b%E1%BB%8B)
 
-Phần I: Safari
+[Phần I: Safari](https://github.com/bigdargon/hostsVN/wiki/Adguard#ph%E1%BA%A7n-i-safari)
 
-3. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
+3. [Kích hoạt bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#k%C3%ADch-ho%E1%BA%A1t-b%E1%BB%99-l%E1%BB%8Dc)
+4. [Bật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
 5. [Cập nhật bộ lọc](https://github.com/bigdargon/hostsVN/wiki/Adguard#c%E1%BA%ADp-nh%E1%BA%ADt-b%E1%BB%99-l%E1%BB%8Dc)
 
-Phần II: VPN
+[Phần II: VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard#ph%E1%BA%A7n-2-vpn)
 
-6. 
+6. [Chế độ mở rộng](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-m%E1%BB%9F-r%E1%BB%99ng)
+7. [Bật VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-vpn)
+8. [Bộ lọc DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BB%99-l%E1%BB%8Dc-dns)
+9. [Thay đổi DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard#thay-%C4%91%E1%BB%95i-dns)
+10. [Chế độ Tunnel](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-tunnel)
+11. [Nhật ký/Báo lỗi](https://github.com/bigdargon/hostsVN/wiki/Adguard#nh%E1%BA%ADt-k%C3%BDb%C3%A1o-l%E1%BB%97i)
 
 # Giới thiệu
 
@@ -24,11 +30,11 @@ Lưu ý:
 * Kể từ phiên bản 4.0, cả `Adguard` và `Adguard Pro` đều sử dụng chung mã nguồn chỉ khác nhau về cách tính phí. 
 * `Adguard Pro` = `Adguard Premium` do vậy nếu đã mua `Adguard Pro` **không phải** tải thêm Adguard như trước đây.
 
-## Chuẩn bị
+# Chuẩn bị
 
 Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-out** để giới hạn quảng cáo trên thiết bị của bạn. Thực hiện theo bài viết [hướng dẫn Opt-out này.](https://github.com/bigdargon/hostsVN/wiki/Opt-out)
 
-## Phần I: Safari
+# Phần I: Safari
 
 ## Kích hoạt bộ lọc
 
@@ -120,7 +126,7 @@ Bước 6: Bật dòng `Advanced mode`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B6.jpg)
 
-## Bật VPN
+# Bật VPN
 
 Bước 7: Trở về thẻ `Settings` > `DNS protection`
 
@@ -132,7 +138,7 @@ Bước 8: Bật tại nút được đánh dấu như hình
 
 Bước 9: Ứng dụng thông báo xác nhận rằng `VPN` được ứng dụng tạo ra nằm ngay trên thiết bị và ứng dụng **KHÔNG** thu thập hay gửi bất kỳ dữ liệu nào của bạn đến máy chủ bên ngoài. Nhấn `OK` để bắt đầu
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_9.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B9.jpg)
 
 Bước 10: Nhấn `Cho phép` (`Allow`) để cài đặt `VPN`
 
@@ -174,7 +180,7 @@ Bước 17: Kiểm tra ứng dụng hiển thị như hình là đã thêm bộ 
 
 ## Thay đổi DNS
 
-Mặc định ứng dụng sẽ sử dụng DNS của router mà bạn sử dụng Wifi. Vì lý do nào đó, bạn muốn sử dụng máy chủ DNS bên thứ 3 mỗi khi kết nối vào bất kỳ mạng Wifi nào khác.
+Mặc định ứng dụng sẽ sử dụng DNS của router mà bạn sử dụng Wifi. Vì lý do nào đó, bạn chỉ muốn sử dụng máy chủ DNS bên thứ 3 mỗi khi kết nối vào bất kỳ mạng Wifi. Tính năng này là tùy chọn, **nhưng** khuyến cáo bạn nên thay đổi DNS để tránh bạn là sẽ là nạn nhân của các vụ tấn công DNS.
 
 Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
 
@@ -202,9 +208,9 @@ Bước 21: Chọn `Tunnel mode`
 
 Bước 22: Chọn chế độ "đường hầm" mà bạn muốn
 
-- Split-Tunnel: ở chế độ này ứng dụng sẽ sử dụng 2 "đường hầm" song song, **sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). Mặc định, ứng dụng sẽ chọn chế độ này cho bạn.
+- Split-Tunnel: ở chế độ này ứng dụng sẽ sử dụng 2 "đường hầm" song song, **sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). **Mặc định**, ứng dụng sẽ chọn chế độ này cho bạn.
 
-- Full-Tunnel: ở chế độ này toàn bộ DNS chỉ đi 1 "đường hầm" duy nhất, **không sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). Nếu lọc DNS ở chế độ `Split-Tunnel` không làm bạn hài lòng do bị chặn sót, hãy thử chế độ này để lọc nghiêm ngặt hơn.
+- Full-Tunnel: ở chế độ này toàn bộ DNS chỉ đi 1 "đường hầm" duy nhất, **không sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). Nếu lọc DNS ở chế độ `Split-Tunnel` **không** làm bạn hài lòng do bị chặn sót, hãy thử chế độ này để lọc nghiêm ngặt hơn.
 
 - Full-Tunnel (without VPN icon): cũng giống như chế độ `Full-Tunnel` ở trên nhưng icon VPN trên thanh trạng thái sẽ không hiển thị. Tuy nhiên, **không khuyến cáo** sử dụng chế độ này do có lỗi trục trặc về mạng khi sử dụng.
 
