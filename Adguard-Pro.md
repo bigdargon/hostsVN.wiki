@@ -67,19 +67,13 @@ Bước 4.1: Tiến hành tùy chỉnh từng loại bộ lọc khác nhau nhằ
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-1.jpg)
 
-- Mục `Privacy` bật thêm bộ lọc `EasyPrivacy` (Chặn theo dõi trên trang web) và bộ lọc `Fanboy Anti-Facebook List` (Cắt đuôi Facebook theo dõi hành vi, thói quen, sở thích...)
+- Mục `Privacy` bật thêm bộ lọc `Fanboy Anti-Facebook List` (Cắt đuôi Facebook theo dõi hành vi, thói quen, sở thích...)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-2.jpg)
 
 - Mục `Annoyances` bật thêm bộ lọc `Adblock Warning Removal List` ngăn chặn thông báo khi sử dụng chặn quảng cáo
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-3.jpg)
-
-- Mục `Other` bật thêm bộ lọc `Adguard Safari filter` đây là bộ lọc Adguard thiết kế riêng cho trình duyệt Safari
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B4-4.jpg)
-
-> Nếu bạn muốn quảng cáo hữu ích được hiển thị nhằm giúp họ có khoản doanh thu từ quảng cáo để duy trì trang web, bạn có thể bật thêm bộ lọc `Filter unblocking search ads and self-promotion`. Bạn muốn chặn hoàn toàn thì không cần bật bộ lọc này!
 
 - Mục `Language-specific` bật thêm bộ lọc `ABPVN List` giúp chặn hoàn toàn các trang web từ Việt Nam
 
