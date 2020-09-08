@@ -17,7 +17,7 @@ Tải ứng dụng: https://itunes.apple.com/app/quantumult-x/id1443988620?mt=8
 ![](https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/65/04/d1/6504d15f-eb22-526e-1055-352290c0feb9/pr_source.png/300x0w.jpg) ![](https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/30/68/e230680f-1bff-498a-8cee-52a231c637c7/pr_source.png/300x0w.jpg)
 
 Lưu ý:
-* Đây là ứng dụng tốn phí để tải về với mức giá `109.000 VNĐ`
+* Đây là ứng dụng tốn phí để tải về với mức giá ~109.000 VND~ `179.000 VND`
 * Với tính năng `HTTPS` giúp việc lọc quảng cáo ở các ứng dụng tốt hơn nhưng bạn sẽ đánh đổi thời lượng pin sẽ ngắn lại (do CPU liên tục phân giải HTTPS). Nhưng nếu bạn tắt tính năng `HTTPS` sẽ không ảnh hưởng
 * Sau mỗi lần khởi động, VPN tự động bật nhờ tính năng `Always On`.
 
