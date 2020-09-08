@@ -25,7 +25,7 @@ Tải ứng dụng https://itunes.apple.com/app/apple-store/id1126386264?mt=8
 ![](https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/51/10/07/51100703-af77-2eac-7f26-e396f4834f4c/pr_source.jpg/230x0w.jpg) ![](https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/9d/f8/c4/9df8c413-19eb-c919-4ea6-efe75ef1fb71/pr_source.jpg/230x0w.jpg) ![](https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/50/d7/37/50d73782-5eb7-30f0-d193-c567afbca212/pr_source.jpg/230x0w.jpg)
 
 Lưu ý:
-* Đây là ứng dụng trả phí, bạn sẽ phải tốn `45.000 VND` để tải ứng dụng. 
+* Đây là ứng dụng trả phí, bạn sẽ phải tốn ~45.000 VND~ `219.000 VND` để tải ứng dụng. 
 * Kể từ phiên bản 4.0, cả `Adguard` và `Adguard Pro` đều sử dụng chung mã nguồn chỉ khác nhau về cách tính phí. 
 * `Adguard Pro` = `Adguard Premium` do vậy nếu đã mua `Adguard Premium` **không phải** tải thêm Adguard Pro.
 
