@@ -1,1 +1,1 @@
-![HitCount](http://hits.dwyl.com/bigdargon/hostsVN.svg) **Copyright © [BigDargon](https://github.com/bigdargon).**
+![HitCount](http://hits.dwyl.com/bigdargon/hostsVN.svg)  ![Hits](https://hitcounter.pythonanywhere.com/count/tag.svg?url=https%3A%2F%2Fgithub.com%2Fbigdargon%2FhostsVN) **Copyright © [BigDargon](https://github.com/bigdargon).**
