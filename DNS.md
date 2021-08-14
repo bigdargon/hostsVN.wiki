@@ -1,4 +1,4 @@
-Bài viết dưới đây giải thích DNS là gì, hoạt động của DNS ra sao và những khái niệm cơ bản khác. _Bài viết có tham khảo, sử dụng nguồn từ các bài viết trên internet_
+Bài viết dưới đây giải thích DNS là gì, hoạt động của DNS ra sao và những khái niệm cơ bản khác. Bài viết có tham khảo, sử dụng nguồn từ các bài viết trên internet.
 
 > Với trình độ tiếng Anh ít ỏi và kiến thức hạn hẹp nên bài viết sẽ không thể tránh khỏi nhiều thiếu sót. Nếu có vấn đề gì sai sót trong quá trình viết bài, vui lòng cho mình biết để chỉnh sửa. Cám ơn!
 
@@ -10,13 +10,9 @@ DNS được ví như cuốn danh bạ của Internet. Chúng ta truy cập thô
 
 ![Nguồn: Cloudflare](https://www.cloudflare.com/img/learning/dns/what-is-dns/theinternet-dns.svg)
 
-# Thuật ngữ
-
-
-
 # Các loại bản ghi DNS
 
-Bản ghi DNS (DNS records) là các hướng dẫn nằm trong máy chủ DNS có thẩm quyền (authoritative DNS servers) và cung cấp thông tin về tên miền bao gồm địa chỉ IP nào được liên kết với tên miền đó và cách xử lý các yêu cầu cho tên miền đó. Các bản ghi này bao gồm một loạt các tệp văn bản được viết bằng cú pháp DNS. Cú pháp DNS chỉ là một chuỗi ký tự được sử dụng làm lệnh cho máy chủ DNS phải làm gì.
+Bản ghi DNS (DNS records) là các hướng dẫn nằm trong máy chủ DNS có thẩm quyền (Authoritative DNS servers) và cung cấp thông tin về tên miền bao gồm địa chỉ IP nào được liên kết với tên miền đó và cách xử lý các yêu cầu cho tên miền đó. Các bản ghi này bao gồm một loạt các tệp văn bản được viết bằng cú pháp DNS. Cú pháp DNS chỉ là một chuỗi ký tự được sử dụng làm lệnh cho máy chủ DNS phải làm gì.
 
 - A Record: Bản ghi lưu giữ địa chỉ IPv4 của một tên miền.
 - AAAA Record: Bản ghi lưu giữ địa chỉ IPv6 của một tên miền.
@@ -30,5 +26,5 @@ Bản ghi DNS (DNS records) là các hướng dẫn nằm trong máy chủ DNS c
 
 Ngoài ra, còn rất nhiều bản ghi khác ít thông dụng mà không được liệt kê ở trên. Tham khảo thêm tại [Wikipedia](https://en.wikipedia.org/wiki/List_of_DNS_record_types)
 
-# Các loại máy chủ DNS
+# Tra cứu DNS
 
