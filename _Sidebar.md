@@ -12,10 +12,14 @@
   - [Opt out](Opt-out)
 - DNS
   - DNS Encryption
+    - DNSCrypt
+    - DoT
+    - DoH
+    - DoQ
   - DNS Software
     - Bind
     - Cloudflared
-    - DNSCrypt
+    - DNSCrypt-proxy
     - Knot Resolver
     - Stubby
     - Unbound
