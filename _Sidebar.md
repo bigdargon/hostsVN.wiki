@@ -11,11 +11,13 @@
 - Privacy
   - [Opt out](Opt-out)
 - DNS
-  - Bind9
-  - Cloudflared
-  - DNSCrypt
-  - Knot
-  - Stubby
-  - Unbound
-- Public DNS
-  - NextDNS
+  - DNS Encryption
+  - DNS Software
+    - Bind9
+    - Cloudflared
+    - DNSCrypt
+    - Knot
+    - Stubby
+    - Unbound
+  - Public DNS
+    - NextDNS
