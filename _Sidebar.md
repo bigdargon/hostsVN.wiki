@@ -7,6 +7,10 @@
   - [Shadowrocket (iOS)](Shadowrocket)
   - [Surge (iOS)](Surge)
   - [Android](Android)
+  - Adguard (Android)
+  - Blokada (Android)
+  - DNS66 (Android)
+  - Virtual Hosts(Android)
   - [FAQ](FAQ)
 - Privacy
   - Extensions
