@@ -10,7 +10,7 @@
   - Adguard (Android)
   - Blokada (Android)
   - DNS66 (Android)
-  - Virtual Hosts(Android)
+  - Virtual Hosts (Android)
   - [FAQ](FAQ)
 - Privacy
   - Extensions
