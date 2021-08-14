@@ -12,6 +12,7 @@
   - Extensions
   - [Opt out](Opt-out)
 - DNS
+  - DNS Server Types
   - DNS Encryption
     - DNSCrypt
     - DoT
