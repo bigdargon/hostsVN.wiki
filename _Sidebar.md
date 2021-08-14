@@ -22,7 +22,6 @@
     - Bind
     - Cloudflared
     - DNSCrypt-proxy
-    - Knot Resolver
     - Stubby
     - Unbound
   - Public DNS
