@@ -13,10 +13,10 @@
 - DNS
   - DNS Encryption
   - DNS Software
-    - Bind9
+    - Bind
     - Cloudflared
     - DNSCrypt
-    - Knot
+    - Knot Resolver
     - Stubby
     - Unbound
   - Public DNS
