@@ -52,3 +52,23 @@ Sau khi 8 bước tra cứu DNS đã trả lại địa chỉ IP cho example.com
 
 ![Nguồn: Cloudflare](https://www.cloudflare.com/img/learning/dns/what-is-dns/dns-lookup-diagram.png)
 
+# Trình phân giải DNS
+
+Trình phân giải DNS là điểm dừng đầu tiên trong quá trình tra cứu DNS và nó chịu trách nhiệm xử lý ứng dụng khách đã đưa ra yêu cầu ban đầu. Trình phân giải bắt đầu chuỗi truy vấn cuối cùng dẫn đến một URL được dịch thành địa chỉ IP cần thiết. Có thể kể đến trình phân giải đệ quy như Bind, Unbound,...
+
+Điều quan trọng là phải phân biệt giữa truy vấn DNS đệ quy (a recursive DNS query) và trình phân giải DNS đệ quy (a recursive DNS resolver). Truy vấn đề cập đến yêu cầu được thực hiện tới trình phân giải DNS yêu cầu giải quyết truy vấn được gọi là truy vấn DNS đệ quy. Máy phân giải đệ quy DNS là máy tính chấp nhận truy vấn đệ quy và xử lý phản hồi bằng cách đưa ra các yêu cầu cần thiết.
+
+![Nguồn: Cloudflare](https://www.cloudflare.com/img/learning/dns/what-is-dns/dns-recursive-query.png)
+
+# Các loại truy vấn DNS
+
+Trong một tra cứu DNS cơ bản có 3 loại truy vấn xảy ra. Bằng cách sử dụng kết hợp các truy vấn này, một quy trình được tối ưu hóa để phân giải DNS có thể giúp giảm thời gian phản hồi các truy vấn. Trong tình huống lý tưởng, dữ liệu bản ghi đã lưu trong bộ nhớ cache sẽ có sẵn, cho phép máy chủ định danh DNS trả về một truy vấn không đệ quy (a non-recursive query).
+
+1. Truy vấn đệ quy (Recursive query) - Trong truy vấn đệ quy, máy khách DNS yêu cầu máy chủ DNS sẽ trả lời máy khách bằng bản ghi tài nguyên được yêu cầu hoặc thông báo lỗi nếu trình phân giải không thể tìm thấy bản ghi.
+2. Truy vấn lặp lại (Iterative query) - Trong trường hợp này, máy khách DNS sẽ cho phép máy chủ DNS trả lại câu trả lời tốt nhất có thể. Nếu máy chủ DNS được truy vấn không khớp với tên truy vấn, nó sẽ trả về giới thiệu đến máy chủ DNS có thẩm quyền cho cấp thấp hơn của không gian tên miền. Máy khách DNS sau đó sẽ thực hiện một truy vấn đến địa chỉ giới thiệu. Quá trình này tiếp tục với các máy chủ DNS bổ sung trong chuỗi truy vấn cho đến khi xảy ra lỗi hoặc hết thời gian.
+3. Truy vấn không đệ quy (Non-recursive query) - thường điều này sẽ xảy ra khi máy khách trình phân giải DNS truy vấn máy chủ DNS về bản ghi mà nó có quyền truy cập vì nó có thẩm quyền đối với bản ghi hoặc bản ghi tồn tại bên trong bộ nhớ cache của nó. Thông thường, một máy chủ DNS sẽ lưu trữ các bản ghi DNS để ngăn chặn việc tốn thêm băng thông và tải từ các máy chủ ngược dòng.
+
+# Bộ nhớ đệm DNS
+
+Mục đích của bộ nhớ đệm là để dữ liệu được lưu trữ tạm thời ở một vị trí giúp cải thiện hiệu suất và độ tin cậy cho các yêu cầu dữ liệu. Bộ nhớ đệm DNS liên quan đến việc lưu trữ dữ liệu gần hơn với máy khách yêu cầu để truy vấn DNS có thể được giải quyết sớm hơn và có thể tránh được các truy vấn bổ sung trong chuỗi tra cứu DNS, do đó cải thiện thời gian tải và giảm tiêu thụ băng thông hay CPU. Dữ liệu DNS có thể được lưu vào bộ nhớ đệm ở nhiều vị trí khác nhau, mỗi vị trí sẽ lưu trữ các bản ghi DNS trong một khoảng thời gian nhất định được xác định theo thời gian tồn tại (TTL hay time-to-live).
+
