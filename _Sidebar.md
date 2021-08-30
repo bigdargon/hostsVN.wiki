@@ -17,12 +17,13 @@
   - [Opt out](Opt-out)
 - DNS
   - DNS Server Types
+  - DNS Security
   - DNS Encryption
     - DNSCrypt
     - DoT
     - DoH
     - DoQ
-  - DNS Software
+  - Software
     - Bind
     - Cloudflared
     - DNSCrypt-proxy
