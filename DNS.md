@@ -26,5 +26,25 @@ Bản ghi DNS (DNS records) là các hướng dẫn nằm trong máy chủ DNS c
 
 Ngoài ra, còn rất nhiều bản ghi khác ít thông dụng mà không được liệt kê ở trên. Tham khảo thêm tại [Wikipedia](https://en.wikipedia.org/wiki/List_of_DNS_record_types)
 
-# Tra cứu DNS
+# Các bước trong tra cứu DNS
+
+> Bạn cần biết một số thuật ngữ về các loại máy chủ DNS. Xem tại [DNS Server Types](DNS-Server-Types)
+
+Thông thường, quá trình tra cứu DNS được thực hiện qua 8 bước dưới đây:
+
+1. Người dùng nhập tên miền `example.com` vào trình duyệt web, truy vấn sẽ truyền vào Internet và được nhận bởi trình phân giải đệ quy DNS
+2. Trình phân giải sẽ truy vấn một máy chủ định danh gốc DNS (.)
+3. Máy chủ gốc sẽ phản hồi trình phân giải bằng địa chỉ của máy chủ DNS của tên miền cấp cao nhất (TLD) (chẳng hạn như .com hoặc .net), nơi lưu trữ thông tin cho các miền của nó. Khi tìm kiếm example.com, yêu cầu được hướng tới tên miền cấp cao nhất (TLD) chứa `.com`
+4. Trình phân giải thực hiện một yêu cầu tới máy chủ TLD chứa .com
+5. Máy chủ TLD sẽ phản hồi bằng địa chỉ IP của máy chủ định danh của tên miền example.com, nơi chỉ lưu trữ thông tin tổ chức quản lý
+6. Cuối cùng, trình phân giải đệ quy gửi một truy vấn đến máy chủ định danh của tên miền example.com
+7. Địa chỉ IP cho tên miền example.com sau đó được trả về trình phân giải từ máy chủ định danh
+8. Sau đó, trình phân giải DNS phản hồi trình duyệt web bằng địa chỉ IP của tên miền được yêu cầu ban đầu
+
+Sau khi 8 bước tra cứu DNS đã trả lại địa chỉ IP cho example.com, trình duyệt có thể thực hiện yêu cầu cho trang web:
+
+9. Trình duyệt thực hiện một yêu cầu HTTP đến địa chỉ IP
+10. Máy chủ tại IP đó trả về trang web sẽ được hiển thị trong trình duyệt
+
+![Nguồn: Cloudflare](https://www.cloudflare.com/img/learning/dns/what-is-dns/dns-lookup-diagram.png)
 
