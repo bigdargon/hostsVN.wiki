@@ -2,7 +2,6 @@
   - [Adblock (iOS)](Adblock)
   - [Adguard (iOS)](Adguard)
   - [Adguard Pro (iOS)](Adguard-Pro)
-  - [Quantumult (iOS)](Quantumult)
   - [Quantumult X (iOS)](Quantumult-X)
   - [Shadowrocket (iOS)](Shadowrocket)
   - [Surge (iOS)](Surge)
