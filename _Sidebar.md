@@ -14,10 +14,10 @@
 - Privacy
   - Extensions
   - [Opt out](Opt-out)
-- DNS
-  - DNS Server Types
+- [DNS](DNS)
+  - [DNS Server Types](DNS-Server-Types)
   - DNS Security
-  - DNS Encryption
+  - [DNS Encryption](DNS-Encryption)
     - DNSCrypt
     - DoT
     - DoH
