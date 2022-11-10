@@ -29,4 +29,4 @@
     - Stubby
     - Unbound
   - Public DNS
-    - NextDNS
+    - [NextDNS](NextDNS)
