@@ -16,7 +16,7 @@
   - [Opt out](Opt-out)
 - [DNS](DNS)
   - [DNS Server Types](DNS-Server-Types)
-  - DNS Security
+  - [DNS Security](DNS-Security)
   - [DNS Encryption](DNS-Encryption)
     - DNSCrypt
     - DoT
