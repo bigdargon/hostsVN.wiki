@@ -1,3 +1,5 @@
+LƯU Ý: Quantumult đã dừng hỗ trợ, vui lòng chuyển sang [Quantumult X](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X)
+
 Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Quantumult
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Quantumult#gi%E1%BB%9Bi-thi%E1%BB%87u)
