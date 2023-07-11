@@ -24,11 +24,29 @@ DNS qua TLS và DNS qua HTTPS là hai tiêu chuẩn được phát triển để
 
 # So sánh
 
-_(Đang cập nhật)_
 
-# Ưu và nhược điểm
+|  | Do53 | DoH | DoH3 | DoT | DoQ |
+|--|--|--|--|--|--|
+| Cổng | 53 | **443** | **443** | 853 | 853 |
+| Giao thức | UDP | TCP | **UDP** | TCP | **UDP** |
+| Tầng | Ứng dụng | Ứng dụng | Ứng dụng | **Giao vận** | **Giao vận** |
+| Mã hóa | Không | **Có** | **Có** | **Có** | **Có** |
+| Nghe lén | Có | **Không** | **Không** | **Không** | **Không** |
 
-_(Đang cập nhật)_
+Hầu hết, các thiết bị/trình duyệt hiện nay đều đã hỗ trợ DNS mã hóa (native DNS) như:
+- iOS 14 trở về sau đã hỗ trợ DoH và DoT.
+- Android 9 trở lên đã hỗ trợ DoT.
+- Windows 11 đã hỗ trợ DoH.
+- Các trình duyệt Firefox/Edge/Chrome/Chromium đã hỗ trợ DoH.
+
+Xét về tốc độ và hiệu năng, DoT và DoQ cho kết quả tốt nhất. Do DoT và DoQ trao đổi dữ liệu ở tầng giao vận (Transport layer) là tầng thứ 4 trong 7 tầng mạng, trong khi đó DoH và DoH3 trao đổi dữ liệu ở tầng ứng dụng (Application layer) nằm ở tầng thứ 7 (tầng cuối cùng).
+
+Ở vài quốc gia hay mạng nội bộ chặn cổng 853, DoH và DoH3 cho kết quả tốt hơn. Do DoT và DoQ truyền dữ liệu trên cổng 853, nhà mạng hay IT trong mạng dễ dàng chặn chúng, trong khi DoH và DoH3 truyền dữ liệu trên cổng 443 (trùng với cổng HTTPS) nên hầu như khó chặn hơn.
+
+**Vì vậy,** ưu tiên sử dụng DNS mã hóa theo thứ tự sau:
+- Luôn sử dụng DNS mã hóa DoH có sẵn trong trình duyệt trên máy tính.
+- Nếu đang sử dụng mạng không bị chặn cổng 853 và thiết bị đang sử dụng có hỗ trợ DNS mã hóa, hãy sử dụng DoT (tích hợp trên iOS, Android và Linux).
+- Nếu mạng đang sử dụng có thể chặn cổng 853, hãy sử dụng DoH (tích hợp trên iOS, Android, Windows và Linux).
 
 # FAQ
 
@@ -36,6 +54,16 @@ _(Đang cập nhật)_
 
 A: Có. Quá trình truy vấn và phản hồi DNS sẽ không có bên thứ 3 đọc/chỉnh sửa.
 
-**Q: Nhà mạng biết được đỉa chỉ IP mà chúng ta kết nối, vậy nhà mạng biết được tên miền ta truy vấn không?**
+**Q: Vậy nhà mạng biết được tên miền ta truy vấn không?**
 
-A: Tùy trường hợp. Khi phân giải được địa chỉ IP để kết nối, nhà mạng dùng bản ghi `PTR` để suy ngược tên máy chủ đó nhưng hầu hết `tên máy chủ` và `tên miền` truy vấn không giống nhau. VD: Khi phân giải tên miền `www.facebook.com` thiết bị kết nối đến địa chỉ `31.13.88.35`, nhà mạng sẽ truy vấn ngược từ địa chỉ IP `35.88.13.31.in-addr.arpa` với kết quả `edge-star-mini-shv-02-atl3.facebook.com`. Như vậy, `tên miền` truy vấn ban đầu và `tên máy chủ` mà nhà mạng truy vấn được không giống nhau.
+A: Có. Khi phân giải được địa chỉ IP để kết nối, nhà mạng dùng bản ghi `PTR` để suy ngược tên máy chủ đó nhưng hầu hết `tên máy chủ` và `tên miền` truy vấn không giống nhau.
+VD: Khi phân giải tên miền `www.facebook.com` thiết bị kết nối đến địa chỉ `31.13.88.35`, nhà mạng sẽ truy vấn ngược từ địa chỉ IP `35.88.13.31.in-addr.arpa` với kết quả `edge-star-mini-shv-02-atl3.facebook.com`. Như vậy, `tên miền` truy vấn ban đầu và `tên máy chủ` mà nhà mạng truy vấn được không giống nhau.
+
+**Q: Nhà mạng biết được đỉa chỉ IP mà chúng ta kết nối. Vậy nhà mạng có theo dõi được không?**
+
+A: Nhà mạng hiện nay sử dụng kỹ thuật Deep packet inspection (DPI) để chặn và theo dõi người dùng. Khi thiết bị bắt đầu quá trình bắt tay SSL sẽ gửi tên miền truy cập trong header, từ đó nhà mạng vẫn thấy tên miền và theo dõi được.
+Tuy nhiên, hiện tại kỹ thuật mới đang phát triển là ECH (Encrypted Client Hello) - một phiên bản mới của ESNI (Encrypted SNI) trước đây - sẽ giúp mã hóa phần header khi bắt tay, khiến nhà mạng sẽ không thấy được quá trình bắt tay, từ đó không thấy được tên miền mà ta truy cập. Xem thêm https://blog.cloudflare.com/encrypted-client-hello/
+
+**Q: Vậy tại sao chúng ta phải mã hóa DNS?**
+
+A: Ít nhất trong mạng nội bộ và rộng hơn là trong mạng internet, mã hóa DNS sẽ ngăn bên thứ 3 (không phải nhà mạng) đọc được tất cả truy vấn DNS. Đối với hacker có thể chỉnh sửa bản ghi DNS, từ đó dẫn thiết bị truy cập đến máy chủ lạ mà chúng ta không hề hay biết.
