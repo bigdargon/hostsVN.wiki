@@ -71,3 +71,8 @@ Trong một tra cứu DNS cơ bản có 3 loại truy vấn xảy ra. Bằng cá
 # Bộ nhớ đệm DNS
 
 Mục đích của bộ nhớ đệm là để dữ liệu được lưu trữ tạm thời ở một vị trí giúp cải thiện hiệu suất và độ tin cậy cho các yêu cầu dữ liệu. Bộ nhớ đệm DNS liên quan đến việc lưu trữ dữ liệu gần hơn với máy khách yêu cầu để truy vấn DNS có thể được giải quyết sớm hơn và có thể tránh được các truy vấn bổ sung trong chuỗi tra cứu DNS, do đó cải thiện thời gian tải và giảm tiêu thụ băng thông hay CPU. Dữ liệu DNS có thể được lưu vào bộ nhớ đệm ở nhiều vị trí khác nhau, mỗi vị trí sẽ lưu trữ các bản ghi DNS trong một khoảng thời gian nhất định được xác định theo thời gian tồn tại (TTL hay time-to-live).
+
+# Tham khảo
+
+- https://en.wikipedia.org/wiki/Domain_Name_System
+- https://www.cloudflare.com/learning/dns/what-is-dns/
