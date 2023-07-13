@@ -68,6 +68,15 @@ Trong một tra cứu DNS cơ bản có 3 loại truy vấn xảy ra. Bằng cá
 2. Truy vấn lặp lại (Iterative query) - Trong trường hợp này, máy khách DNS sẽ cho phép máy chủ DNS trả lại câu trả lời tốt nhất có thể. Nếu máy chủ DNS được truy vấn không khớp với tên truy vấn, nó sẽ trả về giới thiệu đến máy chủ DNS có thẩm quyền cho cấp thấp hơn của không gian tên miền. Máy khách DNS sau đó sẽ thực hiện một truy vấn đến địa chỉ giới thiệu. Quá trình này tiếp tục với các máy chủ DNS bổ sung trong chuỗi truy vấn cho đến khi xảy ra lỗi hoặc hết thời gian.
 3. Truy vấn không đệ quy (Non-recursive query) - thường điều này sẽ xảy ra khi máy khách trình phân giải DNS truy vấn máy chủ DNS về bản ghi mà nó có quyền truy cập vì nó có thẩm quyền đối với bản ghi hoặc bản ghi tồn tại bên trong bộ nhớ cache của nó. Thông thường, một máy chủ DNS sẽ lưu trữ các bản ghi DNS để ngăn chặn việc tốn thêm băng thông và tải từ các máy chủ ngược dòng.
 
+# Các loại máy chủ DNS
+
+Tất cả các máy chủ DNS thuộc một trong bốn loại sau: Trình phân giải đệ quy (Recursive resolvers), máy chủ định danh gốc (Root nameservers), máy chủ miền cấp cao nhất (TLD nameserver hay The top level domain server) và máy chủ định danh có thẩm quyền (Authoritative nameservers). Trong tra cứu DNS điển hình (khi không có bộ nhớ đệm đang chạy), bốn máy chủ DNS này làm việc cùng nhau một cách hài hòa để hoàn thành nhiệm vụ cung cấp địa chỉ IP cho một tên miền cụ thể cho máy khách (máy khách thường là một trình phân giải sơ khai (a stub resolver) - một cách đơn giản trình giải quyết được xây dựng trong một hệ điều hành).
+
+- Trình phân giải đệ quy (Recursive resolvers)
+- Máy chủ định danh gốc (Root nameservers)
+- Máy chủ miền cấp cao nhất (TLD nameserver hay The top level domain server)
+- Máy chủ định danh có thẩm quyền (Authoritative nameservers)
+
 # Bộ nhớ đệm DNS
 
 Mục đích của bộ nhớ đệm là để dữ liệu được lưu trữ tạm thời ở một vị trí giúp cải thiện hiệu suất và độ tin cậy cho các yêu cầu dữ liệu. Bộ nhớ đệm DNS liên quan đến việc lưu trữ dữ liệu gần hơn với máy khách yêu cầu để truy vấn DNS có thể được giải quyết sớm hơn và có thể tránh được các truy vấn bổ sung trong chuỗi tra cứu DNS, do đó cải thiện thời gian tải và giảm tiêu thụ băng thông hay CPU. Dữ liệu DNS có thể được lưu vào bộ nhớ đệm ở nhiều vị trí khác nhau, mỗi vị trí sẽ lưu trữ các bản ghi DNS trong một khoảng thời gian nhất định được xác định theo thời gian tồn tại (TTL hay time-to-live).
