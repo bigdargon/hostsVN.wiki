@@ -67,3 +67,9 @@ Tuy nhiên, hiện tại kỹ thuật mới đang phát triển là ECH (Encrypt
 **Q: Vậy tại sao chúng ta phải mã hóa DNS?**
 
 A: Ít nhất trong mạng nội bộ và rộng hơn là trong mạng internet, mã hóa DNS sẽ ngăn bên thứ 3 (không phải nhà mạng) đọc được tất cả truy vấn DNS. Đối với hacker có thể chỉnh sửa bản ghi DNS, từ đó dẫn thiết bị truy cập đến máy chủ lạ mà chúng ta không hề hay biết.
+
+# Tham khảo
+
+- https://en.wikipedia.org/wiki/DNS_over_HTTPS
+- https://en.wikipedia.org/wiki/DNS_over_TLS
+- https://www.cloudflare.com/learning/dns/dns-over-tls/
