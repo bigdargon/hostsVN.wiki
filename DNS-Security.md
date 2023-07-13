@@ -23,3 +23,8 @@ Theo đó, DNSSEC cung cấp 4 loại bản ghi mới là:
 - Bản ghi bảo mật kế tiếp (NSEC – Next Secure): Bản ghi bảo mật kế tiếp được dùng để chứng thực các bản ghi cùng sở hữu chung tài nguyên hoặc bản ghi CNAME. NSEC có thể kết hợp với RRSIG để chứng thực cho vùng dữ liệu.
 
 Như vậy, bằng cách tạo ra thêm nhiều bản ghi và giao thức mới đã được điều chỉnh. DNSSEC giúp DNS mở rộng thêm các tính năng bảo mật và tăng cường mức độ tin cậy, khắc phục được những lỗ hổng của hệ thống ban đầu.
+
+# Tham khảo
+
+- https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions
+- https://www.cloudflare.com/learning/dns/dns-security/
