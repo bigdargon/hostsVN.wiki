@@ -56,17 +56,15 @@ A: Có. Quá trình truy vấn và phản hồi DNS sẽ không có bên thứ 3
 
 **Q: Vậy nhà mạng biết được tên miền ta truy vấn không?**
 
-A: Có. Khi phân giải được địa chỉ IP để kết nối, nhà mạng dùng bản ghi `PTR` để suy ngược tên máy chủ đó nhưng hầu hết `tên máy chủ` và `tên miền` truy vấn không giống nhau.
-VD: Khi phân giải tên miền `www.facebook.com` thiết bị kết nối đến địa chỉ `31.13.88.35`, nhà mạng sẽ truy vấn ngược từ địa chỉ IP `35.88.13.31.in-addr.arpa` với kết quả `edge-star-mini-shv-02-atl3.facebook.com`. Như vậy, `tên miền` truy vấn ban đầu và `tên máy chủ` mà nhà mạng truy vấn được không giống nhau.
+A: Có thể hoặc không. Khi phân giải được địa chỉ IP để kết nối, nhà mạng dùng bản ghi `PTR` để suy ngược tên máy chủ đó nhưng hầu hết `tên máy chủ` và `tên miền` truy vấn không giống nhau. VD: Khi phân giải tên miền `www.facebook.com` thiết bị kết nối đến địa chỉ `31.13.88.35`, nhà mạng sẽ truy vấn ngược từ địa chỉ IP `35.88.13.31.in-addr.arpa` với kết quả `edge-star-mini-shv-02-atl3.facebook.com`. Như vậy, `tên miền` truy vấn ban đầu và `tên máy chủ` mà nhà mạng truy vấn được không giống nhau.
 
 **Q: Nhà mạng biết được đỉa chỉ IP mà chúng ta kết nối. Vậy nhà mạng có theo dõi được không?**
 
-A: Nhà mạng hiện nay sử dụng kỹ thuật Deep packet inspection (DPI) để chặn và theo dõi người dùng. Khi thiết bị bắt đầu quá trình bắt tay SSL sẽ gửi tên miền truy cập trong header, từ đó nhà mạng vẫn thấy tên miền và theo dõi được.
-Tuy nhiên, hiện tại kỹ thuật mới đang phát triển là ECH (Encrypted Client Hello) - một phiên bản mới của ESNI (Encrypted SNI) trước đây - sẽ giúp mã hóa phần header khi bắt tay, khiến nhà mạng sẽ không thấy được quá trình bắt tay, từ đó không thấy được tên miền mà ta truy cập. Xem thêm https://blog.cloudflare.com/encrypted-client-hello/
+A: Có. Nhà mạng hiện nay sử dụng kỹ thuật Deep packet inspection (DPI) để chặn và theo dõi người dùng. Khi thiết bị bắt đầu quá trình bắt tay SSL sẽ gửi tên miền truy cập trong header, từ đó nhà mạng vẫn thấy tên miền và theo dõi được. Tuy nhiên, hiện tại giao thức mới đang phát triển là ECH (Encrypted Client Hello) - một phiên bản mới của ESNI (Encrypted SNI) trước đây - sẽ giúp mã hóa phần header khi bắt tay, khiến nhà mạng sẽ không thấy được quá trình bắt tay, từ đó không thấy được tên miền mà ta truy cập. Xem thêm https://blog.cloudflare.com/encrypted-client-hello/
 
 **Q: Vậy tại sao chúng ta phải mã hóa DNS?**
 
-A: Ít nhất trong mạng nội bộ và rộng hơn là trong mạng internet, mã hóa DNS sẽ ngăn bên thứ 3 (không phải nhà mạng) đọc được tất cả truy vấn DNS. Đối với hacker có thể chỉnh sửa bản ghi DNS, từ đó dẫn thiết bị truy cập đến máy chủ lạ mà chúng ta không hề hay biết.
+A: Ít nhất trong mạng nội bộ và rộng hơn là trong mạng internet, mã hóa DNS sẽ ngăn bên thứ 3 đọc được tất cả truy vấn DNS. Đối với hacker có thể chỉnh sửa bản ghi DNS, từ đó dẫn thiết bị truy cập đến máy chủ lạ mà chúng ta không hề hay biết.
 
 # Tham khảo
 
