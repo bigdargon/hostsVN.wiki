@@ -44,6 +44,14 @@ Bước 1: Sau khi cài đặt ứng dụng hoàn tất. Vào cài đặt của 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B1.jpg)
 
+Đối với iOS 15 trở về sau, Apple bổ sung thêm tiện ích mở rộng giúp chặn mạnh mẽ hơn. Thực hiện bật hết bộ lọc như `Bước 1`, sau đó chọn `Adguard/Adguard Pro` tại mục `ALLOW THESE EXTENTIONS` (`CHO PHÉP NHỮNG PHẦN MỞ RỘNG NÀY`)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B1-00.jpg)
+
+Kích hoạt cho Adguard/Adguard Pro hoạt động. Tại phần `PERMISSIONS FOR ADGUARD/ADGUARD PRO` (`CÁC QUYỀN CHO ADGUARD/ADGUARD PRO`), chọn All Websites (`Tất cả trang web`), chuyển từ `Ask` (`Hỏi`) thành `Allow` (`Cho phép`)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B1-01.jpg)
+
 Khi mở ứng dựng với lần đầu cài đặt, chưa nâng cấp `Premium` bạn sẽ nhận được bảng đề xuất sử dụng `Premium`. 
 
 - Nếu không muốn sử dụng `Premium` nhấn X để bỏ qua và sang `Bước 2`
@@ -52,7 +60,7 @@ Khi mở ứng dựng với lần đầu cài đặt, chưa nâng cấp `Premium
 
 Bạn cũng có thể quay trở lại màn hình mua `Premium` bằng cách vào thẻ `Settings` > `About` > `Manage License`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B0-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B0-1.PNG)
 
 - Nếu sử dụng `Premium` có 3 lựa chọn: Đăng nhập tài khoản Adguard đã mua key bản quyền (Chọn số 1), Mua `Premium` bằng Apple ID và Khôi phục `Premium` nếu đã mua bằng tài khoản Apple ID trước đây (Chọn số 2). Sau đó thực hiện theo yêu cầu của ứng dụng để sử dụng `Premium`
 
@@ -68,9 +76,13 @@ Bạn cũng có thể quay trở lại màn hình mua `Premium` bằng cách và
 
 ## Bật bộ lọc
 
-Bước 2: Chọn thẻ `Setting` > `Safari protection`
+Bước 2: Chọn thẻ `Protection` > `Safari protection`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B2.jpg)
+
+Với giao diện Free (chưa nâng cấp Premium)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B2-1.jpg)
 
 Bước 3: Chọn `Filters` tại giao diện kế tiếp
 
@@ -122,7 +134,7 @@ Bước 6: Bật dòng `Advanced mode`
 
 # Bật VPN
 
-Bước 7: Trở về thẻ `Settings` > `DNS protection`
+Bước 7: Trở về thẻ `Protection` > `DNS protection`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B7.jpg)
 
