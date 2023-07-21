@@ -42,6 +42,8 @@ Bước 2: Trở về mục `Privacy` (Riêng tư) > Chọn `Apple Advertising` 
 
 Bước 3: Trở về mục `Privacy` (Riêng tư) > Chọn `Location Services` (Dịch vụ định vị) > Chọn tiếp `System Services` (Dịch vụ hệ thống) > Tắt dòng `Location-Based Apple Ads` (Apple Ads dựa trên vị trí)
 
+Kể từ iOS 15 trở về sau, Apple đã bỏ tùy chọn này
+
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/OptOut/img_OptOut_iOS_B03.jpg)
 
 Bước 4: Bước này nhằm kiểm tra lại bạn đã reset thành công, tải apps đính kèm bên dưới để thực hiện kiểm tra
