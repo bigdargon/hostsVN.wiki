@@ -43,13 +43,21 @@ Bước 1: Sau khi cài đặt ứng dụng hoàn tất. Vào cài đặt của 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1.JPG)
 
+Đối với iOS 15 trở về sau, Apple bổ sung thêm tiện ích mở rộng giúp chặn mạnh mẽ hơn. Thực hiện bật hết bộ lọc như `Bước 1`, sau đó chọn `Adguard/Adguard Pro` tại mục `ALLOW THESE EXTENTIONS` (`CHO PHÉP NHỮNG PHẦN MỞ RỘNG NÀY`)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1-00.jpg)
+
+Kích hoạt cho Adguard/Adguard Pro hoạt động. Tại phần `PERMISSIONS FOR ADGUARD/ADGUARD PRO` (`CÁC QUYỀN CHO ADGUARD/ADGUARD PRO`), chọn All Websites (`Tất cả trang web`), chuyển từ `Ask` (`Hỏi`) thành `Allow` (`Cho phép`)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1-01.jpg)
+
 Mở ứng dụng, bỏ qua màn hình giới thiệu đối với lần đầu cài đặt ứng dụng.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1-1.PNG)
 
 ## Bật bộ lọc
 
-Bước 2: Chọn thẻ `Setting` > `Safari protection`
+Bước 2: Chọn thẻ `Protection` > `Safari protection`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B2.jpg)
 
@@ -101,7 +109,7 @@ Bước 6: Bật dòng `Advanced mode`
 
 # Bật VPN
 
-Bước 7: Trở về thẻ `Settings` > `DNS protection`
+Bước 7: Trở về thẻ `Protection` > `DNS protection`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B7.jpg)
 
