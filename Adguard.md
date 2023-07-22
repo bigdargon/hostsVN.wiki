@@ -213,7 +213,7 @@ Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
 
 Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) bạn muốn sử dụng. Hoặc chọn `Add a custom DNS server` để thêm máy chủ DNS khác (không có trong danh sách) mà bạn muốn.
 
-> Mẹo: Hiện tại, NextDNS có máy chủ ở Việt Nam cho tốc độ nhanh và ổn định nhất. Điền `Server name` là NextDNS, `DNS server address` là `https://dns.nextdns.io/fd88ba` > bấm `Save And Select`
+> Mẹo: Hiện tại, NextDNS có máy chủ ở Việt Nam cho tốc độ nhanh và ổn định nhất. Điền `Server name` là `NextDNS`, `DNS server address` là `https://dns.nextdns.io/fd88ba` > bấm `Save And Select`
 
 > Tại sao phải sử dụng DNS mã hóa? Xem [tại đây](https://github.com/bigdargon/hostsVN/wiki/DNS-Encryption).
 
