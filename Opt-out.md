@@ -1,7 +1,8 @@
 # Opt-out là gì?
 
-* Bạn vô tình click vào một quảng cáo trên một trang web nào đó có thể khiến bạn mệt mỏi khi liên tục bị “bám đuôi” theo bất kì trang web nào? Thậm chí nhiều lúc quảng cáo đó chẳng liên quan gì đến thói quen hay nhu cầu lướt web của bạn? Cảm thấy phiền phức và muốn cắt đuôi với quảng cáo?
-
+* Bạn vô tình click vào một quảng cáo trên một trang web nào đó có thể khiến bạn mệt mỏi khi liên tục bị “bám đuôi” theo bất kì trang web nào?
+* Thậm chí nhiều lúc quảng cáo đó chẳng liên quan gì đến thói quen hay nhu cầu lướt web của bạn?
+* Cảm thấy phiền phức và muốn cắt đuôi với quảng cáo?
 * Opt-Out là khái niệm cho các nhà quảng cáo biết rằng **"tôi không muốn cá nhân hóa quảng cáo đối với tôi"**.
 
 Hãy thực hiện theo các bước dưới đây tùy vào hệ điều hành bạn đang sử dụng.
@@ -74,6 +75,6 @@ Bước 2: Nhấn chọn `Ad Settings` (Cài đặt quảng cáo) ở vùng `Per
 
 # Android
 
-Chỉ cần vào `Google Settings` (Cài đặt Google) > `Ads` (Quảng cáo) > Trượt thanh kích hoạt của tùy chọn `Opt out of Ads Personalization` (Tắt cá nhân hóa quảng cáo) là hoàn tất. Từ bây giờ, một số khu vực trên trang web sẽ được để trống hoặc chuyển sang hiển thị những nội dung quảng cáo khác với tần suất ít hơn thay vì hiển thị hàng loạt như trước kia.
+Vào `Google Settings` (Cài đặt Google) > `Ads` (Quảng cáo) > Trượt thanh kích hoạt của tùy chọn `Opt out of Ads Personalization` (Tắt cá nhân hóa quảng cáo) là hoàn tất. Từ bây giờ, một số khu vực trên trang web sẽ được để trống hoặc chuyển sang hiển thị những nội dung quảng cáo khác với tần suất ít hơn thay vì hiển thị hàng loạt như trước kia.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/OptOut/img_OptOut_Andoird_B01.jpg)
