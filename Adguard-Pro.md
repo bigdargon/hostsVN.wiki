@@ -43,11 +43,11 @@ Bước 1: Sau khi cài đặt ứng dụng hoàn tất. Vào cài đặt của 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1.JPG)
 
-Đối với iOS 15 trở về sau, Apple bổ sung thêm tiện ích mở rộng giúp chặn mạnh mẽ hơn. Thực hiện bật hết bộ lọc như `Bước 1`, sau đó chọn `Adguard/Adguard Pro` tại mục `ALLOW THESE EXTENTIONS` (`CHO PHÉP NHỮNG PHẦN MỞ RỘNG NÀY`)
+Đối với iOS 15 trở về sau, Apple bổ sung thêm tiện ích mở rộng giúp chặn mạnh mẽ hơn. Thực hiện bật hết bộ lọc như `Bước 1`, sau đó chọn `Adguard Pro` tại mục `ALLOW THESE EXTENTIONS` (`CHO PHÉP NHỮNG PHẦN MỞ RỘNG NÀY`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1-00.jpg)
 
-Kích hoạt cho Adguard/Adguard Pro hoạt động. Tại phần `PERMISSIONS FOR ADGUARD/ADGUARD PRO` (`CÁC QUYỀN CHO ADGUARD/ADGUARD PRO`), chọn All Websites (`Tất cả trang web`), chuyển từ `Ask` (`Hỏi`) thành `Allow` (`Cho phép`)
+Kích hoạt cho Adguard/Adguard Pro hoạt động. Tại phần `PERMISSIONS FOR ADGUARD PRO` (`CÁC QUYỀN CHO ADGUARD PRO`), chọn All Websites (`Tất cả trang web`), chuyển từ `Ask` (`Hỏi`) thành `Allow` (`Cho phép`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV4/img_Adguard_Pro_v4_B1-01.jpg)
 
@@ -188,7 +188,7 @@ Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
 
 Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) bạn muốn sử dụng. Hoặc chọn `Add a custom DNS server` để thêm máy chủ DNS khác (không có trong danh sách) mà bạn muốn.
 
-> Mẹo: Hiện tại, NextDNS có máy chủ ở Việt Nam cho tốc độ nhanh và ổn định nhất. Điền `Server name` là NextDNS, `DNS server address` là `https://dns.nextdns.io/fd88ba` > bấm `Save And Select`
+> Mẹo: Hiện tại, NextDNS có máy chủ ở Việt Nam cho tốc độ nhanh và ổn định nhất. Điền `Server name` là `NextDNS`, `DNS server address` là `https://dns.nextdns.io/fd88ba` > bấm `Save And Select`
 
 > Tại sao phải sử dụng DNS mã hóa? Xem [tại đây](https://github.com/bigdargon/hostsVN/wiki/DNS-Encryption).
 
