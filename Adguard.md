@@ -119,7 +119,7 @@ Bước 4.1: Tiến hành tùy chỉnh từng loại bộ lọc khác nhau nhằ
 
 > Trước khi phàn nàn Adguard không chặn trên trang web bất kỳ. Vui lòng vào `Setting` (`Cài đặt`) > Safari > chọn `Clear History and Website Data` (`Xóa Lịch sử và dữ liệu web`) > sau đó mở Adguard và bấm cập nhật. Chờ cập nhật xong và thử lại trang web đó!
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B25.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B23.jpg)
 
 ## Phần 2: VPN
 
@@ -223,15 +223,7 @@ Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) b�
 
 Adguard cung cấp các chế hộ đường hầm (Tunnel mode) khác nhau để người dùng tùy chọn theo mục đích sử dụng.
 
-Bước 20: Vào thẻ `Settings` > `General` > `Advanced settings`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B20.jpg)
-
-Bước 21: Chọn `Tunnel mode`
-
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B21.jpg)
-
-Bước 22: Chọn chế độ "đường hầm" mà bạn muốn
+Bước 20: Vào thẻ `Settings` > `General` > `Advanced settings` > `Low-level settings` > `Tunnel mode` > Chọn chế độ "đường hầm" mà bạn muốn
 
 - Split-Tunnel: ở chế độ này ứng dụng sẽ sử dụng 2 "đường hầm" song song, **sử dụng** chung với các ứng dụng dạng `Personal VPN` (để đổi IP hay quốc gia). **Mặc định**, ứng dụng sẽ chọn chế độ này cho bạn.
 
@@ -239,24 +231,24 @@ Bước 22: Chọn chế độ "đường hầm" mà bạn muốn
 
 - Full-Tunnel (without VPN icon): cũng giống như chế độ `Full-Tunnel` ở trên nhưng icon VPN trên thanh trạng thái sẽ không hiển thị. Tuy nhiên, **không khuyến cáo** sử dụng chế độ này do có lỗi trục trặc về mạng khi sử dụng.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B22.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B20.jpg)
 
 ## Nhật ký/Báo lỗi
 
-Bước 23: Chuyển sang thẻ như hình
+Bước 21: Chuyển sang thẻ như hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B23.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B21.jpg)
 
-Bước 24: Trong giao diện nhật ký, những dòng được tô màu đỏ nghĩa là bị ứng dụng chặn lại. Nhấn vào từng dòng để xem chi tiết từng truy vấn
+Bước 22: Trong giao diện nhật ký, những dòng được tô màu đỏ nghĩa là bị ứng dụng chặn lại. Nhấn vào từng dòng để xem chi tiết từng truy vấn
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B22.jpg)
 
 Với các dòng màu đỏ (bị chặn), nếu bạn muốn mở chặn thì nhấn vào dòng `ADD TO ALLOWLIST` sau đó nhấn `ADD`. Cũng tại giao diện chi tiết bạn xem được tên miền bị chặn ở bộ lọc nào (dòng `Matched filter`) và bị chặn bởi quy tắc nào (dòng `Matched rule`).
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B22-1.jpg)
 
 Với các dòng khác (không bị chặn), nếu muốn chặn thủ công thì nhấn vào dòng `ADD TO BLOCKLIST` sau đó nhấn `ADD`.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B24-2.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B22-2.jpg)
 
 Chức năng này giúp bạn theo dõi lịch sử truy vấn DNS hoặc khi bộ lọc chặn nhầm/sót tên miền bạn có thể tự kiểm tra và báo lỗi/đề xuất với `hostsVN` ở đây https://github.com/bigdargon/hostsVN/issues.
