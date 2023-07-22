@@ -44,11 +44,11 @@ Bước 1: Sau khi cài đặt ứng dụng hoàn tất. Vào cài đặt của 
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B1.jpg)
 
-Đối với iOS 15 trở về sau, Apple bổ sung thêm tiện ích mở rộng giúp chặn mạnh mẽ hơn. Thực hiện bật hết bộ lọc như `Bước 1`, sau đó chọn `Adguard/Adguard Pro` tại mục `ALLOW THESE EXTENTIONS` (`CHO PHÉP NHỮNG PHẦN MỞ RỘNG NÀY`)
+Đối với iOS 15 trở về sau, Apple bổ sung thêm tiện ích mở rộng giúp chặn mạnh mẽ hơn. Thực hiện bật hết bộ lọc như `Bước 1`, sau đó chọn `Adguard` tại mục `ALLOW THESE EXTENTIONS` (`CHO PHÉP NHỮNG PHẦN MỞ RỘNG NÀY`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B1-00.jpg)
 
-Kích hoạt cho Adguard/Adguard Pro hoạt động. Tại phần `PERMISSIONS FOR ADGUARD/ADGUARD PRO` (`CÁC QUYỀN CHO ADGUARD/ADGUARD PRO`), chọn All Websites (`Tất cả trang web`), chuyển từ `Ask` (`Hỏi`) thành `Allow` (`Cho phép`)
+Kích hoạt cho Adguard/Adguard Pro hoạt động. Tại phần `PERMISSIONS FOR ADGUARD` (`CÁC QUYỀN CHO ADGUARD`), chọn All Websites (`Tất cả trang web`), chuyển từ `Ask` (`Hỏi`) thành `Allow` (`Cho phép`)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B1-01.jpg)
 
@@ -58,9 +58,9 @@ Khi mở ứng dựng với lần đầu cài đặt, chưa nâng cấp `Premium
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B0.jpg)
 
-Bạn cũng có thể quay trở lại màn hình mua `Premium` bằng cách vào thẻ `Settings` > `About` > `Manage License`
+Bạn cũng có thể quay trở lại màn hình mua `Premium` bằng cách vào thẻ `Settings` > `License`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B0-1.PNG)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B0-1.jpg)
 
 - Nếu sử dụng `Premium` có 3 lựa chọn: Đăng nhập tài khoản Adguard đã mua key bản quyền (Chọn số 1), Mua `Premium` bằng Apple ID và Khôi phục `Premium` nếu đã mua bằng tài khoản Apple ID trước đây (Chọn số 2). Sau đó thực hiện theo yêu cầu của ứng dụng để sử dụng `Premium`
 
@@ -114,7 +114,10 @@ Bước 4.1: Tiến hành tùy chỉnh từng loại bộ lọc khác nhau nhằ
 
 ## Cập nhật bộ lọc
 
-Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật nền. Nếu không, bạn phải mở ứng dụng để cập nhật bộ lọc (cứ sau 24 giờ khi mở ứng dụng sẽ tự động chạy cập nhật bộ lọc) hoặc nhấn nút cập nhật ở góc phải phía trên màn hình chính để buộc ứng dụng cập nhật bộ lọc.
+- Nếu bạn bật tính năng `Background App Refresh` (`Làm mới trong nền`) của iOS, thì Adguard sẽ tự động cập nhật nền (cứ sau 24 giờ khi mở Adguard sẽ tự động chạy cập nhật bộ lọc).
+- Nếu bị tắt `Background App Refresh` (`Làm mới trong nền`), bạn phải mở Adguard bấm nút cập nhật ở góc phải phía trên màn hình chính để buộc Adguard cập nhật bộ lọc.
+
+> Trước khi phàn nàn Adguard không chặn trên trang web bất kỳ. Vui lòng vào `Setting` (`Cài đặt`) > Safari > chọn `Clear History and Website Data` (`Xóa Lịch sử và dữ liệu web`) > sau đó mở Adguard và bấm cập nhật. Chờ cập nhật xong và thử lại trang web đó!
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B25.jpg)
 
@@ -158,6 +161,22 @@ Bước 11: Bật thành công sẽ có kết quả như hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11.jpg)
 
+* Chế độ `Native`
+
+Kể từ iOS 14, Apple đã tích hợp DNS vào hệ thống (native DNS), không còn sử dụng VPN để kết nối đến máy chủ DNS bên thứ 3. Mà iOS trực tiếp kết nối đến máy chủ DNS (có hoặc không lọc quảng cáo). Điều này sẽ cắt bớt tiến trình VPN, không gây lãng phí tài nguyên và hiệu năng pin của thiết bị.
+
+Chọn `DNS Implementation` > chọn `Native`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11-1.jpg)
+
+Kết quả Adguard sẽ chuyển sang chế độ `Native` và chọn mặc định máy chủ DNS của Adguard (có lọc quảng cáo). Hoặc đổi máy chủ khác tùy chọn theo `Bước 18`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11-2.jpg)
+
+Tiến hành mở theo đường dẫn ứng dụng chỉ dẫn để kích hoạt chế độ native DNS của iOS
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11-3.jpg)
+
 ## Bộ lọc DNS
 
 Bước 12: Chọn `DNS filtering`
@@ -194,9 +213,9 @@ Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
 
 Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) bạn muốn sử dụng. Hoặc chọn `Add a custom DNS server` để thêm máy chủ DNS khác (không có trong danh sách) mà bạn muốn.
 
-> Mẹo: Hiện tại, ở Việt Nam 2 máy chủ DNS là `Google DNS` và `Cloudflare DNS` cho tốc độ phân giải nhanh nhất!
+> Mẹo: Hiện tại, NextDNS có máy chủ ở Việt Nam cho tốc độ nhanh và ổn định nhất. Điền `Server name` là NextDNS, `DNS server address` là `https://dns.nextdns.io/fd88ba` > bấm `Save And Select`
 
-> Bảo mật: Ngoài cổng DNS (không mã hóa) ứng dụng còn hỗ trợ đầy đủ các giao thức mã hóa DNS như `DNS-over-HTTPS`, `DNS-over-TLS` và `DNSCrypt`. Việc chọn giao thức mã hóa giúp bạn ngăn chặn bất kỳ người thứ 3 sẽ đọc/nghe lén được dữ liệu DNS của bạn.
+> Tại sao phải sử dụng DNS mã hóa? Xem [tại đây](https://github.com/bigdargon/hostsVN/wiki/DNS-Encryption).
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B19.jpg)
 
