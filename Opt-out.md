@@ -5,7 +5,7 @@
 * Cảm thấy phiền phức và muốn cắt đuôi với quảng cáo?
 * Opt-Out là khái niệm cho các nhà quảng cáo biết rằng **"tôi không muốn cá nhân hóa quảng cáo đối với tôi"**.
 
-Hãy thực hiện theo các bước dưới đây tùy vào hệ điều hành bạn đang sử dụng.
+Hãy thực hiện theo các bước dưới đây tùy vào hệ điều hành bạn đang sử dụng. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách vào Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
 
 1. [iOS](https://github.com/bigdargon/hostsVN/wiki/Opt-out#ios)
 2. [PC](https://github.com/bigdargon/hostsVN/wiki/Opt-out#pc)
