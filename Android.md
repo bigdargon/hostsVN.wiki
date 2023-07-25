@@ -1,4 +1,4 @@
-Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành Android
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành Android. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách vào Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Android#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [DNS66](https://github.com/bigdargon/hostsVN/wiki/Android#dns66)
