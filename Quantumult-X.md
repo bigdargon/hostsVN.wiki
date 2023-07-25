@@ -1,4 +1,4 @@
-Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Quantumult X. Nếu thấy bài viết hữu ích, hãy ủng hộ bằng cách nhấn vào đường dẫn Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trong ứng dụng trên hệ điều hành iOS bằng Quantumult X. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách vào Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X#chu%E1%BA%A9n-b%E1%BB%8B)
