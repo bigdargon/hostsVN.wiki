@@ -14,9 +14,10 @@ Trang chủ: https://www.grc.com/dns/benchmark.htm
 Tải về: https://www.grc.com/files/DNSBench.exe
 
 - Ưu điểm:
-  - Giao diện trực quan dễ sử dụng.
+  - Giao diện trực quan.
   - Kiểm tra cùng lúc nhiều máy chủ.
   - Cho phép bật/tắt kiểm tra DNSSEC (mặc định tắt kiểm tra DNSSEC).
+  - Có sao lưu danh sách máy chủ DNS.
 - Nhược điểm:
   - Chỉ hoạt động trên Windows.
   - Chỉ truy vấn DNS ở cổng 53 (Do53).
@@ -25,6 +26,8 @@ Tải về: https://www.grc.com/files/DNSBench.exe
   - Chọn tab Nameservers > Chọn Add/Remove để thêm/xóa/sao lưu các máy chủ DNS kiểm tra > Chọn Run Benchmark để bắt đầu kiểm tra.
   - Để kiểm tra DNSSEC > nhấn chuột phải ở bảng danh sách máy chủ DNS > Chọn Test DNSSEC Authentication.
 > Xem thêm về DNSSEC tại [DNS Security](https://github.com/bigdargon/hostsVN/wiki/DNS-Security)
+
+![](https://www.grc.com/dns/dnsb-123.png)
 
 - Kết quả:
 
@@ -121,10 +124,15 @@ VNNIC-AS-VN Vietnam Internet Network Information Center,
   UTC: 2023-09-12, from 08:23:07 to 08:23:54, for 00:46,565
 ```
 
+- `Cached Name` là truy vấn các tên miền lặp lại giống nhau. VD: truy vấn tên miền `google.com` thì công cụ sẽ truy vấn lại tên miền `google.com` để kiểm tra thời gian trả lời từ bộ nhớ cache của máy chủ (bao gồm thời gian thiết bị kết nối đến máy chủ).
+- `Uncached Name` là truy vấn các tên miền ngẫu nhiên với các tên miền đã phân giải trước đó. VD: truy vấn tên miền là `google.com` thì công cụ sẽ truy vấn tiếp tên miền `abc.google.com` để xem tổng thời gian đệ quy là bao lâu.
+- `DotCom Lookup` là truy vấn các tên miền `.com` ngẫu nhiên k lặp lại. VD: truy vấn ngẫu nhiên các tên miền `acb.com, def.com, xyz.com` để kiểm tra tổng thời gian đệ quy các tên miền thông dụng nhất với TLD `.com` là bao lâu.
+- `Reliability` là tỷ lệ gửi truy vấn và nhận trả lời bị mất (do kết nối mạng hoặc máy chủ không phản hồi).
+
 Như kết quả ở trên, lấy DNS VNNIC làm ví dụ thì:
-- Màu đỏ tương ứng với `Cached Name`: là truy vấn các tên miền lặp lại giống nhau. VD: truy vấn tên miền `google.com` thì công cụ sẽ truy vấn lại tên miền `google.com` để kiểm tra thời gian trả lời từ bộ nhớ cache của máy chủ (bao gồm thời gian thiết bị kết nối đến máy chủ). VNNIC mất trung bình 12ms để trả lời, tỷ lệ phản hồi trả lời đầy đủ 100%.
-- Màu xanh lá tương ứng `Uncached Name`: là truy vấn các tên miền ngẫu nhiên với các tên miền đã phân giải trước đó. VD: truy vấn tên miền là `google.com` thì công cụ sẽ truy vấn tiếp tên miền `abc.google.com` để xem tổng thời gian đệ quy là bao lâu. VNNIC mất 97ms để trả lời, tỷ lệ phản hồi trả lời chỉ có 97,8%.
-- Màu xanh dương tương ứng `DotCom Lookup`: là truy vấn các tên miền `.com` ngẫu nhiên k lặp lại. VD: truy vấn ngẫu nhiên các tên miền `acb.com, def.com, xyz.com` để kiểm tra tổng thời gian đệ quy các tên miền thông dụng nhất với TLD `.com` là bao lâu. VNNIC mất 216ms để trả lời, tỷ lệ phản hồi trả lời chỉ có 93,2%.
+- Cột màu đỏ tương ứng với `Cached Name`: VNNIC mất trung bình 12ms để trả lời, tỷ lệ gửi truy vấn và nhận trả lời đầy đủ 100%.
+- Cột màu xanh lá tương ứng `Uncached Name`: VNNIC mất 97ms để trả lời, tỷ lệ gửi truy vấn và nhận trả lời chỉ có 97,8%.
+- Cột màu xanh dương tương ứng `DotCom Lookup`: VNNIC mất 216ms để trả lời, tỷ lệ gửi truy vấn và nhận trả lời chỉ có 93,2%.
 
 # dnscheck.tools
 
@@ -132,15 +140,26 @@ Trang chủ: https://dnscheck.tools
 
 - Ưu điểm:
   - Sử dụng giao diện web.
-  - Phù hợp với mọi hệ điều hành.
-  - Kiểm tra được DNS mã hóa (DoH).
+  - Tương thích với mọi hệ điều hành.
+  - Kiểm tra được DNS mã hóa (DoH) và không mã hóa (Do53).
 - Nhược điểm:
   - Thay đổi máy chủ DNS phức tạp (đối với Do53).
   - Chỉ truy vấn 1 máy chủ DNS (đối với DoH).
+  - Thỉnh thoảng lỗi hiển thị leak DNS sang bên thứ 3.
 
 - Hướng dẫn sử dụng: Chỉ cần truy cập địa chỉ, công cụ sẽ tự động làm việc.
+> Thỉnh thoảng, công cụ sẽ gặp lỗi hiện nhiều máy chủ DNS khác nhau trong quá trình kiểm tra. Chỉ cần tải lại trang để thực hiện lại.
 
 - Kết quả:
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/DNSBenchmark/dnscheck.tools.png)
 
+- `Your public IP addresses are` hiển thị địa chỉ IP, hostname, vị trí (tương đối, có thể không chính xác) của bạn.
+- `Your DNS resolvers are` hiện thị địa chỉ IP, hostname, vị trí (tương đối, có thể không chính xác) của máy chủ DNS bạn đang sử dụng. Tại đây nếu xuất hiện máy chủ bên thứ 3 khác, có nghĩa là truy vấn DNS của bạn đang bị leak qua máy chủ DNS khác.
+- `Great! Your DNS responses are authenticated with DNSSEC` cho biết máy chủ DNS bạn đang chọn được bảo vệ bởi DNSSEC. Tất cả phải hiện đánh dấu ✓, tuyệt đối không sử dụng máy chủ DNS nào có đánh dấu ❌ trong bài kiểm tra bất kỳ hàng và cột nào ở bên dưới.
+- `37ms` là thời gian phân giải đệ quy trung bình (hiệu năng) của máy chủ DNS bạn chọn. Công cụ thực hiện truy vấn tên miền ngẫu nhiên, tên miền lặp lại để đánh giá thời gian đệ quy của máy chủ. Mức này <=150ms có màu xanh (tốt), >150ms có màu cam (trung bình) và >300 có màu đỏ (tệ).
+- `EDNS` có màu xanh nếu kiểm tra được kích thước gói tin được truyền/nhận.
+- `DNSSEC` có màu xanh nếu kiểm tra DNSSEC ở trên có tất cả dấu ✓.
+- `ECS` có màu xanh nếu kiểm tra được trong bản ghi DNS có gửi địa chỉ IP của bạn đến máy chủ DNS quản lý tên miền.
+- `IPv6` có màu xanh nếu máy chủ DNS có sử dụng IPv6.
+> Xem thêm về EDNS, DNSSEC, ECS tại [DNS Security](https://github.com/bigdargon/hostsVN/wiki/DNS-Security)
