@@ -1,1 +1,146 @@
-Đang cập nhật...
+Bài viết hướng dẫn cách kiểm tra hiệu năng phân giải của máy chủ DNS.
+- Việc ping đến máy chủ không đánh giá hoàn toàn hiệu năng phân giải của máy chủ DNS.
+- Máy chủ DNS phân giải tên miền nhanh hay chậm phụ thuộc vào:
+  - Số lượng thiết bị kết nối đến máy chủ DNS.
+  - Sức mạnh của hạ tầng máy chủ DNS.
+  - Độ ổn định của hạ tầng mạng máy chủ DNS đó sử dụng.
+  - Và quan trọng nhất là số lượng cache tạo ra khi máy chủ DNS đệ quy hoạt động.
+> Hiểu rõ máy chủ DNS đệ quy hoạt động [Các bước trong tra cứu DNS](https://github.com/bigdargon/hostsVN/wiki/DNS#c%C3%A1c-b%C6%B0%E1%BB%9Bc-trong-tra-c%E1%BB%A9u-dns)
+
+# DNS Benchmark
+
+Trang chủ: https://www.grc.com/dns/benchmark.htm
+
+Tải về: https://www.grc.com/files/DNSBench.exe
+
+- Ưu điểm:
+  - Giao diện trực quan dễ sử dụng.
+  - Kiểm tra cùng lúc nhiều máy chủ.
+  - Cho phép bật/tắt kiểm tra DNSSEC (mặc định tắt kiểm tra DNSSEC).
+- Nhược điểm:
+  - Chỉ hoạt động trên Windows.
+  - Chỉ truy vấn DNS ở cổng 53 (Do53).
+
+- Hướng dẫn sử dụng:
+  - Chọn tab Nameservers > Chọn Add/Remove để thêm/xóa/sao lưu các máy chủ DNS kiểm tra > Chọn Run Benchmark để bắt đầu kiểm tra.
+  - Để kiểm tra DNSSEC > nhấn chuột phải ở bảng danh sách máy chủ DNS > Chọn Test DNSSEC Authentication.
+> Xem thêm về DNSSEC tại [DNS Security](https://github.com/bigdargon/hostsVN/wiki/DNS-Security)
+
+- Kết quả:
+
+Tab Nameservers:
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/DNSBenchmark/DNSBench.png)
+
+Tab Tabular Data:
+
+```
+ Final benchmark results, sorted by nameserver performance:
+ (average cached name retrieval speed, fastest to slowest)
+
+  117.122.125.106 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  - Cached Name   | 0,007 | 0,012 | 0,051 | 0,007 | 100,0 |
+  - Uncached Name | 0,034 | 0,097 | 0,453 | 0,095 |  97,8 |
+  - DotCom Lookup | 0,085 | 0,216 | 0,575 | 0,093 |  93,2 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+          ··· no official Internet DNS name ···
+VNNIC-AS-VN Vietnam Internet Network Information Center,
+
+
+    1.  1.  1.  1 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  - Cached Name   | 0,031 | 0,033 | 0,037 | 0,001 | 100,0 |
+  - Uncached Name | 0,034 | 0,095 | 0,297 | 0,078 | 100,0 |
+  - DotCom Lookup | 0,034 | 0,073 | 0,231 | 0,069 | 100,0 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+                     one.one.one.one
+                    CLOUDFLARENET, US
+
+
+    9.  9.  9. 11 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  + Cached Name   | 0,032 | 0,035 | 0,053 | 0,004 | 100,0 |
+  + Uncached Name | 0,034 | 0,123 | 0,682 | 0,163 | 100,0 |
+  + DotCom Lookup | 0,035 | 0,153 | 0,704 | 0,248 | 100,0 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+                     dns11.quad9.net
+                     QUAD9-AS-1, CH
+
+
+    8.  8.  8.  8 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  + Cached Name   | 0,033 | 0,046 | 0,136 | 0,017 | 100,0 |
+  + Uncached Name | 0,035 | 0,083 | 0,225 | 0,052 | 100,0 |
+  + DotCom Lookup | 0,071 | 0,112 | 0,197 | 0,047 | 100,0 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+                       dns.google
+                       GOOGLE, US
+
+
+   45. 90. 28.  0 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  - Cached Name   | 0,039 | 0,049 | 0,103 | 0,014 | 100,0 |
+  - Uncached Name | 0,042 | 0,128 | 0,417 | 0,109 |  97,8 |
+  - DotCom Lookup | 0,043 | 0,053 | 0,079 | 0,008 |  97,7 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+                     dns1.nextdns.io
+                       NEXTDNS, US
+
+
+  208. 67.222.222 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  - Cached Name   | 0,049 | 0,052 | 0,074 | 0,005 | 100,0 |
+  - Uncached Name | 0,050 | 0,091 | 0,253 | 0,045 | 100,0 |
+  - DotCom Lookup | 0,092 | 0,147 | 0,200 | 0,049 | 100,0 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+                  resolver1.opendns.com
+                       OPENDNS, US
+
+
+   94.140. 14.140 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  - Cached Name   | 0,056 | 0,058 | 0,064 | 0,001 | 100,0 |
+  - Uncached Name | 0,057 | 0,122 | 0,325 | 0,083 | 100,0 |
+  - DotCom Lookup | 0,057 | 0,059 | 0,067 | 0,002 | 100,0 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+               dns-unfiltered.adguard.com
+                       ADGUARD, CY
+
+
+   76. 76.  2.  0 |  Min  |  Avg  |  Max  |Std.Dev|Reliab%|
+  ----------------+-------+-------+-------+-------+-------+
+  - Cached Name   | 0,079 | 0,081 | 0,089 | 0,001 | 100,0 |
+  - Uncached Name | 0,080 | 0,137 | 0,311 | 0,061 | 100,0 |
+  - DotCom Lookup | 0,081 | 0,085 | 0,104 | 0,004 | 100,0 |
+  ---<-------->---+-------+-------+-------+-------+-------+
+                 p0.freedns.controld.com
+                      CONTROLD, CA
+
+
+  UTC: 2023-09-12, from 08:23:07 to 08:23:54, for 00:46,565
+```
+
+Như kết quả ở trên, lấy DNS VNNIC làm ví dụ thì:
+- Màu đỏ tương ứng với `Cached Name`: là truy vấn các tên miền lặp lại giống nhau. VD: truy vấn tên miền `google.com` thì công cụ sẽ truy vấn lại tên miền `google.com` để kiểm tra thời gian trả lời từ bộ nhớ cache của máy chủ (bao gồm thời gian thiết bị kết nối đến máy chủ). VNNIC mất trung bình 12ms để trả lời, tỷ lệ phản hồi trả lời đầy đủ 100%.
+- Màu xanh lá tương ứng `Uncached Name`: là truy vấn các tên miền ngẫu nhiên với các tên miền đã phân giải trước đó. VD: truy vấn tên miền là `google.com` thì công cụ sẽ truy vấn tiếp tên miền `abc.google.com` để xem tổng thời gian đệ quy là bao lâu. VNNIC mất 97ms để trả lời, tỷ lệ phản hồi trả lời chỉ có 97,8%.
+- Màu xanh dương tương ứng `DotCom Lookup`: là truy vấn các tên miền `.com` ngẫu nhiên k lặp lại. VD: truy vấn ngẫu nhiên các tên miền `acb.com, def.com, xyz.com` để kiểm tra tổng thời gian đệ quy các tên miền thông dụng nhất với TLD `.com` là bao lâu. VNNIC mất 216ms để trả lời, tỷ lệ phản hồi trả lời chỉ có 93,2%.
+
+# dnscheck.tools
+
+Trang chủ: https://dnscheck.tools
+
+- Ưu điểm:
+  - Sử dụng giao diện web.
+  - Phù hợp với mọi hệ điều hành.
+  - Kiểm tra được DNS mã hóa (DoH).
+- Nhược điểm:
+  - Thay đổi máy chủ DNS phức tạp (đối với Do53).
+  - Chỉ truy vấn 1 máy chủ DNS (đối với DoH).
+
+- Hướng dẫn sử dụng: Chỉ cần truy cập địa chỉ, công cụ sẽ tự động làm việc.
+
+- Kết quả:
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/DNSBenchmark/dnscheck.tools.png)
+
