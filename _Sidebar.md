@@ -17,6 +17,7 @@
 - [DNS](DNS)
   - [DNS Security](DNS-Security)
   - [DNS Encryption](DNS-Encryption)
+  - [DNS Benchmark](DNS-Benchmark)
   - Software
     - Bind
     - Cloudflared
