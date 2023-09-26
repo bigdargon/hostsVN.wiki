@@ -29,6 +29,19 @@ Tải về: https://www.grc.com/files/DNSBench.exe
 
 ![](https://www.grc.com/dns/dnsb-123.png)
 
+- Danh sách máy chủ DNS sử dụng:
+
+```
+8.8.8.8             dns.google
+9.9.9.11            dns11.quad9.net
+1.1.1.1             one.one.one.one
+45.90.28.0          dns1.nextdns.io
+76.76.2.0           p0.freedns.controld.com
+94.140.14.140       dns-unfiltered.adguard.com
+208.67.222.222      resolver1.opendns.com
+117.122.125.106
+```
+
 - Kết quả:
 
 Tab Nameservers:
@@ -163,3 +176,70 @@ Trang chủ: https://dnscheck.tools
 - `ECS` có màu xanh nếu kiểm tra được trong bản ghi DNS có gửi địa chỉ IP của bạn đến máy chủ DNS quản lý tên miền.
 - `IPv6` có màu xanh nếu máy chủ DNS có sử dụng IPv6.
 > Xem thêm về EDNS, DNSSEC, ECS tại [DNS Security](https://github.com/bigdargon/hostsVN/wiki/DNS-Security)
+
+# Khả năng chặn mã độc giữa các máy chủ DNS công cộng
+
+## nexxwave.eu (2023)
+
+Trang nexxwave.eu đã có bài kiểm tra thử nghiệm khả năng chặn các tên miền của các máy chủ DNS công cộng. Nội dung bài kiểm tra cũng như công cụ để kiểm trang được ghi chi tiết trong bài viết. Bất kỳ ai cũng có thể thực hiện lại bài kiểm tra nếu chưa tin tưởng kết quả, hoặc muốn thay đổi máy chủ DNS khác để kiểm tra.
+
+Bài viết: https://techblog.nexxwave.eu/public-dns-malware-filters-tested/
+
+Lưu trữ: http://web.archive.org/web/20230909184508/https://techblog.nexxwave.eu/public-dns-malware-filters-tested/
+
+Các máy chủ DNS công cộng được thử nghiệm: Google Public DNS, Telenet, Proximus, OpenDNS, Quad9, Cloudflare for Families, dns0.eu, dns0.eu ZERO, CleanBrowsing Security Filter, Comodo Secure DNS.
+
+> DNS0.eu là dịch vụ DNS chặn mã độc/quảng cáo/nội dung độc hại dành cho các quốc gia ở châu Âu. Được hỗ trợ bởi lập trình viên sáng lập NextDNS https://dns0.eu
+
+Script: https://gist.github.com/KrisLowet/675ba34e682c6d2afbc53fc317b41e85
+
+- Bảng kết quả
+
+![](https://techblog.nexxwave.be/content/images/2023/05/image-1.png)
+
+Biểu đồ kết quả
+
+![](https://techblog.nexxwave.be/content/images/2023/06/data-src-image-a62a5991-d28b-4293-baa8-f27c6674863d.png)
+
+## lawrencesystems.com (2020)
+
+Bài viết: https://forums.lawrencesystems.com/t/dns-malware-filtering-compared-quad9-vs-cloudflare-vs-dns-filter-vs-opendns-cisco-umbrella/5072
+
+Lưu trữ: http://web.archive.org/web/20200610080023/https://forums.lawrencesystems.com/t/dns-malware-filtering-compared-quad9-vs-cloudflare-vs-dns-filter-vs-opendns-cisco-umbrella/5072
+
+Các máy chủ DNS công cộng được thử nghiệm: Cloudflare DNS, Quad9, Cloudflare Malware, DNS Filter, OpenDNS.
+
+Script:
+
+```
+#!/bin/bash
+# Bulk DNS Lookup
+# Generates a CSV of DNS lookups from a list of domains.
+#
+# File name/path of domain list:
+domain_list='domains.txt' # One FQDN per line in file.
+#
+# IP address of the nameserver used for lookups:
+ns1_ip='1.1.1.1' # Cloudflare
+ns2_ip='9.9.9.9' # Quad9
+ns3_ip='1.1.1.2' # Cloudflare Malware
+ns4_ip='103.247.36.36' # DNS Filter
+ns5_ip='208.67.222.222' # OpenDNS / Cisco Umbrella
+#
+# Seconds to wait between lookups:
+loop_wait='1' # Is set to 1 second.
+
+echo "Domain name, $ns1_ip,$ns2_ip,$ns3_ip,$ns4_ip,$ns5_ip "; # Start CSV
+for domain in `cat $domain_list` # Start looping through domains
+do
+    ip1=`dig @$ns1_ip +short $domain |tail -n1`; # IP address lookup DNS Server1
+    ip2=`dig @$ns2_ip +short $domain |tail -n1`; # IP address lookup DNS server2
+    ip3=`dig @$ns3_ip +short $domain |tail -n1`; # IP address lookup DNS server3
+    ip4=`dig @$ns4_ip +short $domain |tail -n1`; # IP address lookup DNS server4
+    ip5=`dig @$ns5_ip +short $domain |tail -n1`; # IP address lookup DNS server5
+            echo -en "$domain,$ip1,$ip2,$ip3,$ip4,$ip5\n";
+#    sleep $loop_wait # Pause before the next lookup to avoid flooding NS
+done;
+```
+
+Kết quả: https://www.youtube.com/watch?v=imlFubYv8YY
