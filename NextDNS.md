@@ -260,12 +260,12 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.1.%20Logs.png)
 
-- Block Page (bắt buộc luôn Tắt theo mặc định): Hiển thị trang thông báo đã bị chặn bởi NextDNS. Đối với các kết nối HTTPS bắt buộc phải cài chứng chỉ gốc. Hướng dẫn https://help.nextdns.io/t/g9hmv0a/how-to-install-and-trust-nextdns-root-ca
+- Block Page (bắt buộc luôn **Tắt** theo mặc định): Hiển thị trang thông báo đã bị chặn bởi NextDNS. Đối với các kết nối HTTPS bắt buộc phải cài chứng chỉ gốc. Hướng dẫn https://help.nextdns.io/t/g9hmv0a/how-to-install-and-trust-nextdns-root-ca
 
 - Performance:
   - Anonymized EDNS Client Subnet: Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến và làm mạng chậm (có thể gặp ở nhà mạng Viettel), tắt sẽ khắc phục được.
   - Cache Boost: Tùy chọn này nextdns sẽ trả lời các bản ghi có TTL nhỏ hơn 300s sẽ được ghi đè lên thành 300s, giúp giảm số bản ghi truy vấn đến server, giảm số lượng truy vấn giúp tiết kiệm giới hạn 300k truy vấn/tháng. Chỉ nên bật khi dùng ID miễn phí và tắt khi dùng ID trả phí.
-  - CNAME Flattening: Tùy chọn này sẽ lượt bỏ các bản ghi CNAME trong trả lời truy vấn DNS. Một số DNS ở thiết bị có xác thực DNSSEC, việc bật tùy chọn này sẽ gây lỗi không truy cập được vào một số trang. Bắt buộc luôn Tắt theo mặc định.
+  - CNAME Flattening: Tùy chọn này sẽ lượt bỏ các bản ghi CNAME trong trả lời truy vấn DNS. Một số DNS ở thiết bị có xác thực DNSSEC, việc bật tùy chọn này sẽ gây lỗi không truy cập được vào một số trang. Bắt buộc luôn **Tắt** theo mặc định.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20Cache%20Boost%20OFF.jpg)
 
@@ -310,7 +310,7 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 
 NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời tất cả truy vấn DNS, sử dụng được các máy chủ ultralow (đối với DNS mã hóa).
 
-* Trình duyệt:
+1. Trình duyệt:
 
 - Chrome/Chromium: Vào Cài đặt > chọn Riêng tư và Bảo mật > chọn Bảo mật ở bên phải > tìm đến dòng Sử dụng DNS an toàn > tick chọn dòng Với > chọn `NextDNS` trong danh sách kết bên. Lưu ý:
   - Phải tick chọn mới có tác dụng
@@ -329,7 +329,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/firefox.png)
 
-* Hệ điều hành:
+2. Hệ điều hành:
 
 - Windows 11 (anycast):
   - Mở Setting
@@ -362,7 +362,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
   - Điền `dns.nextdns.io`
   - Lưu lại để toàn thành.  
 
-* Adguard Hone:
+3. Adguard Hone:
 
 B1: Vào Setting > DNS Setting
 
