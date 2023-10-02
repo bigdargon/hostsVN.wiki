@@ -26,7 +26,7 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 - NextDNS được Firefox thông báo đối tác mới trong việc cung cấp dịch vụ DNS riêng tư và bảo mật cho người dùng https://blog.mozilla.org/en/mozilla/firefox-announces-new-partner-in-delivering-private-and-secure-dns-services-to-users/
 - NextDNS giúp các quốc gia ở Châu Âu xây dựng hệ thống DNS có tên DNS0 https://www.dns0.eu/
 
-Đăng ký (affiliate): https://nextdns.io/?from=s2a4jt7q
+Đăng ký (affiliate): http://gg.gg/hvndns
 > Khi trả phí với link affiliate sẽ giúp dự án hostsVN phát triển bộ lọc lâu dài trong tương lai.
 
 # Chuẩn bị
@@ -392,7 +392,7 @@ B4: Nhấn Apply để lưu lại
 
 # Phần 4: Cấu hình mẫu
 
-B1: Truy cập https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` để đăng ký.
+B1: Truy cập http://gg.gg/hvndns > chọn `my.nextdns.io` để đăng ký.
 
 B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
