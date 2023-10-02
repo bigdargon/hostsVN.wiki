@@ -4,10 +4,11 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 
 # Mục lục
 
-- [Tổng quan](tổng-quan)
-- [Chuẩn bị](chuẩn-bị)
-- [Mức giá](mức-giá)
-- [Quyền riêng tư](quyền-riêng-tư)
+- [Tổng quan](https://github.com/bigdargon/hostsVN/wiki/NextDNS#t%E1%BB%95ng-quan)
+- [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/NextDNS#chu%E1%BA%A9n-b%E1%BB%8B)
+- [Đăng ký](https://github.com/bigdargon/hostsVN/wiki/NextDNS#%C4%91%C4%83ng-k%C3%BD)
+- [Mức giá](https://github.com/bigdargon/hostsVN/wiki/NextDNS#m%E1%BB%A9c-gi%C3%A1)
+- [Quyền riêng tư](https://github.com/bigdargon/hostsVN/wiki/NextDNS#quy%E1%BB%81n-ri%C3%AAng-t%C6%B0)
 - [Phần 1: NextDNS cá nhân](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-1-nextdns-c%C3%A1-nh%C3%A2n)
 - [Phần 2: Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-2-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t)
 - [Phần 3: NextDNS công cộng](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-3-nextdns-c%C3%B4ng-c%E1%BB%99ng)
