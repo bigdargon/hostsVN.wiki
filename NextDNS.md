@@ -2,6 +2,17 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/nextdns.jpg)
 
+# Mục lục
+
+- [Tổng quan](tổng-quan)
+- [Chuẩn bị](chuẩn-bị)
+- [Mức giá](mức-giá)
+- [Quyền riêng tư](quyền-riêng-tư)
+- [Phần 1: NextDNS cá nhân](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-1-nextdns-c%C3%A1-nh%C3%A2n)
+- [Phần 2: Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-2-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t)
+- [Phần 3: NextDNS công cộng](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-3-nextdns-c%C3%B4ng-c%E1%BB%99ng)
+- [Phần 4: Cấu hình mẫu](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-4-c%E1%BA%A5u-h%C3%ACnh-m%E1%BA%ABu)
+
 # Tổng quan
 
 - NextDNS là dịch vụ phân giải tên miền (gọi tắt là DNS) với hơn 132 vị trí máy chủ trên khắp thế giới.
