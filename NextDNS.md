@@ -163,7 +163,7 @@ Khu vực cấu hình các bộ lọc
 
 - Block Disguised Third-Party Trackers (mặc định Bật): Chặn các tên miền máy theo dõi bên thứ 3 được ngụy trang.
 
-- Allow Affiliate & Tracking Links (mặc định Tắt): Cho phép truy cập các tên miền tiếp thị liên kết, liên kết theo dõi trong email hay các liên kết quảng cáo trong kết quả tìm kiếm của Google. Tính năng cho phép truy cập các tên miền theo dõi bằng địa chỉ IP máy chủ của NextDNS.
+- Allow Affiliate & Tracking Links (mặc định Tắt): Cho phép truy cập các tên miền tiếp thị liên kết, theo dõi nhấn chuột trong email hay các liên kết quảng cáo trong kết quả tìm kiếm của Google, đường dẫn chia sẻ các trang thương mại điện tử (shopee, lazada,..). Tính năng cho phép truy cập các tên miền theo dõi thông qua địa chỉ IP máy chủ của NextDNS nên sẽ không làm lộ địa chỉ IP thực của bạn. Chi tiết các tên miền https://github.com/nextdns/click-tracking-domains/blob/main/domains
 
 ## 4. Parental Control
 
@@ -298,7 +298,7 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/10.2.%20Subscribe.png)
 
-- Affiliation: Chia sẻ NextDNS đến tất cả mọi người thông qua đường dẫn tiếp thị, bạn sẽ được 1 khoản hoa hồng khi nhấn vào đường dẫn thanh toán. Số tiền thanh toán thấp nhất là $50.
+- Affiliation: Chia sẻ NextDNS với mọi người thông qua liên kết tiếp thị, bạn sẽ được 1 khoản hoa hồng khi người nhấn vào liên kết tiếp thị thanh toán phí sử dụng. NextDNS sẽ thanh toán hoa hồng thấp nhất là $50.
 
 - Two-Factor Authentication (2FA): Khi bật tính năng xác thực 2 bước, bạn phải tải mã khôi phục ở đâu đó để lưu trữ. Nếu mất mã khôi phục và mã xác thực 2 bước, bạn sẽ mất quyền truy cập tài khoản. Hãy lưu ý khi đang trả phí sử dụng dịch vụ.
 
