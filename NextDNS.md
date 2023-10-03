@@ -29,7 +29,7 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 
 # Đăng ký
 
-Truy cập: http://gg.gg/hvndns
+Truy cập: http://gg.gg/hvndns > chọn `my.nextdns.io` ở góc phải phía trên
 > Khi trả phí với đường dẫn tiếp thị sẽ giúp dự án hostsVN phát triển bộ lọc lâu dài trong tương lai.
 
 # Chuẩn bị
@@ -313,7 +313,7 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 
 NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời tất cả truy vấn DNS, sử dụng được các máy chủ ultralow (đối với DNS mã hóa).
 
-1. Trình duyệt:
+## 1. Trình duyệt:
 
 - Chrome/Chromium: Vào Cài đặt > chọn Riêng tư và Bảo mật > chọn Bảo mật ở bên phải > tìm đến dòng Sử dụng DNS an toàn > tick chọn dòng Với > chọn `NextDNS` trong danh sách kết bên. Lưu ý:
   - Phải tick chọn mới có tác dụng
@@ -332,7 +332,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/firefox.png)
 
-2. Hệ điều hành:
+## 2. Hệ điều hành:
 
 - Windows 11 (anycast):
   - Mở Setting
@@ -365,7 +365,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
   - Điền `dns.nextdns.io`
   - Lưu lại để toàn thành.  
 
-3. Adguard Hone:
+## 3. Adguard Hone:
 
 B1: Vào Setting > DNS Setting
 
