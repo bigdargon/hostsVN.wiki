@@ -165,10 +165,11 @@ B5: Chuyển sang phần DHCP (hoặc LAN). Chọn DHCP Server > Điền địa 
 
 Khu vực cấu hình các bộ lọc
 
-- Blocklists: Chặn các tên miền với các danh sách phổ biến, được cập nhật theo thời gian thực. Bộ lọc nên sử dụng:
+- Blocklists: Chặn các tên miền với các danh sách chặn phổ biến, được cập nhật theo thời gian thực. Bộ lọc nên sử dụng:
   - `NextDNS Ads & Trackers Blocklist`: Bộ lọc mặc định của NextDNS, đã bao gồm các bộ lọc [<chi tiết>](https://github.com/nextdns/blocklists/blob/main/blocklists/nextdns-recommended.json)
-  - `hostsVN`: Bộ lọc tối ưu cho người Việt, ưu tiên sử dụng.
+  - `hostsVN`: Bộ lọc hosts tối ưu cho người Việt, ưu tiên sử dụng.
   - `AdGuard DNS filter`: Bộ lọc DNS của Adguard, đã bao gồm các bộ lọc từ Adguard, Easylist,.. nên không cần chọn thêm các bộ lọc tương tự [<Chi tiết>](https://github.com/AdguardTeam/AdGuardSDNSFilter/blob/master/configuration.json)
+> Bài viết hướng dẫn thêm các danh sách tối ưu nhất với kinh nghiệm đang sử dụng NextDNS. Nếu thêm các bộ lọc khác nêu trên, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/3.1.%20Blocklist.png)
 
@@ -176,7 +177,7 @@ Khu vực cấu hình các bộ lọc
 
 - Block Disguised Third-Party Trackers (mặc định Bật): Chặn các tên miền máy theo dõi bên thứ 3 được ngụy trang.
 
-- Allow Affiliate & Tracking Links (mặc định Tắt): Cho phép truy cập các tên miền tiếp thị liên kết, theo dõi nhấn chuột trong email hay các liên kết quảng cáo trong kết quả tìm kiếm của Google, đường dẫn chia sẻ các trang thương mại điện tử (shopee, lazada,..). Tính năng cho phép truy cập các tên miền theo dõi thông qua địa chỉ IP máy chủ của NextDNS nên sẽ không làm lộ địa chỉ IP thực của bạn. [<Chi tiết>](https://github.com/nextdns/click-tracking-domains/blob/main/domains)
+- Allow Affiliate & Tracking Links (mặc định Tắt): Cho phép truy cập các tên miền tiếp thị liên kết, theo dõi nhấn chuột trong email hay các liên kết quảng cáo trong kết quả tìm kiếm của Google, đường dẫn chia sẻ các trang thương mại điện tử (shopee, lazada,..). Tính năng cho phép truy cập các tên miền theo dõi thông qua địa chỉ IP máy chủ của NextDNS nên sẽ không làm lộ địa chỉ IP thực của bạn. Danh sách các tên miền [<ở đây>](https://github.com/nextdns/click-tracking-domains/blob/main/domains).
 
 ## 4. Parental Control
 
@@ -212,9 +213,12 @@ Khu vực cấu hình quản lý dành cho phụ huynh
 - Khu vực thêm tên miền chặn muốn chặn thủ công.
 - Các tên miền được thêm sẽ chặn luôn tên miền con. VD: Thêm chặn tên miền `abc.com` sẽ chặn các tên miền con `abc.abc.com`, `xyz.abc.com`,..
 
-Danh sách tên miền khuyên chặn:
+Danh sách tên miền tham khảo chặn:
 
 - `connect.facebook.net` & `connect.facebook.com`: Tên miền theo dõi hành vi, thói quen của Facebook được ẩn ở các trang báo, thương mại điện tử,  hay bất kỳ trang web được nhúng vào. Nếu bật các ứng dụng, trò chơi nhúng nút `Kết nối bằng Faceook`, cũng như các bình luận Facebook ở các trang web sẽ bị chặn.
+- `dns.ladipage.com`: Tên miền CNAME thường được các doanh nghiệp sử dụng để chạy quảng cáo chương trình, thông tin doanh nghiệp. Đôi khi, các đối tượng lừa đảo cũng sử dụng CNAME vào các chiến dịch lừa đảo.
+
+> Các trên miền tham khảo dựa trên kinh nghiệm sử dụng, không bắt buộc phải thêm tất cả.
 
 ## 6. Allowlist
 
@@ -224,7 +228,7 @@ Danh sách tên miền khuyên chặn:
 - Nếu cho phép tên miền vừa mới bị chặn, phải chờ cho bản ghi chặn hết hạn ở thiết bị (mặc định TTL bản ghi chặn là 300 giây).
 - Muốn áp dụng `Allowlist` ngay lập tức, bật/tắt chế độ máy bay (thiết bị di động), xóa bộ nhớ cache DNS (thiết bị máy tính).
 
-Danh sách tên miền khuyên bỏ qua:
+Danh sách tên miền tham khảo bỏ qua:
 
 - `imasdk.googleapis.com`: Tên miền tích hợp bộ SDK hiển thị quảng cáo của Google trong các player phát video. Nếu player thông báo đang sử dụng chặn quảng cáo, hãy thử bỏ qua tên miền này.
 - `pagead2.googlesyndication.com`: Một số trang web kiểm tra kết nối đến tên miền này để phát hiện chặn quảng cáo, bỏ qua nếu hiện cảnh báo yêu cầu tắt chặn quảng cáo. Lưu ý, **chỉ nên bật** khi gặp các trang web phát hiện chặn quảng cáo bằng DNS, **cần phải tắt** tên miền này sau khi đã vượt qua cảnh báo do các quảng cáo, theo dõi của Google trong các ứng dụng, trang web đều phân phối qua tên miền này.
@@ -234,6 +238,8 @@ Danh sách tên miền khuyên bỏ qua:
 - `js.monitor.azure.com`: Không thể hiển thị đầy đủ một số dịch vụ của Microsoft và hệ thống phân tích/báo cáo của Azure.
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
 - `js.datadome.co`: Không thể đăng nhập tài khoản các trò chơi do Garena phát hành.
+
+>  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
 ## 7. Analytics
 
@@ -329,7 +335,7 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 
 - Two-Factor Authentication (2FA): Khi bật tính năng xác thực 2 bước, bạn phải tải mã khôi phục ở đâu đó để lưu trữ. Nếu mất mã khôi phục và mã xác thực 2 bước, bạn sẽ mất quyền truy cập tài khoản. Hãy lưu ý khi đang trả phí sử dụng dịch vụ.
 
-- API: Cho phép tạo, chỉnh sửa và xem cấu hình thông qua hàm API được NextDNS cung cấp. Tính năng đang thử nghiệm beta, không cung cấp API cho mất kỳ ai khác không phải là bạn. Xem thông tin API https://nextdns.github.io/api/
+- API: Cho phép tạo, chỉnh sửa và xem cấu hình thông qua hàm API được NextDNS cung cấp. Tính năng đang thử nghiệm beta, không cung cấp API cho mất kỳ ai khác không phải là bạn. Xem thông tin về API [<tại đây>](https://nextdns.github.io/api/).
 
 
 # Phần 2: Hướng dẫn cài đặt
@@ -405,7 +411,7 @@ https://dns1.nextdns.io/
 https://dns2.nextdns.io/
 ```
 
-* Nếu muốn sử dụng DoT/DoQ/DoH3 thì thay https lần lượt với tls/quic/h3
+> Nếu muốn sử dụng DoT/DoQ/DoH3 thì thay https lần lượt với tls/quic/h3
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/AdguardHome/AdguardHome%20DNS%20Setting%202.png)
 
