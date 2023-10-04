@@ -10,22 +10,35 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 - [Mức giá](https://github.com/bigdargon/hostsVN/wiki/NextDNS#m%E1%BB%A9c-gi%C3%A1)
 - [Quyền riêng tư](https://github.com/bigdargon/hostsVN/wiki/NextDNS#quy%E1%BB%81n-ri%C3%AAng-t%C6%B0)
 - [Phần 1: NextDNS cá nhân](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-1-nextdns-c%C3%A1-nh%C3%A2n)
+  - [1. Setup](https://github.com/bigdargon/hostsVN/wiki/NextDNS#1-setup)
+  - [2. Security](https://github.com/bigdargon/hostsVN/wiki/NextDNS#2-security)
+  - [3. Privacy](https://github.com/bigdargon/hostsVN/wiki/NextDNS#3-privacy)
+  - [4. Parental Control](https://github.com/bigdargon/hostsVN/wiki/NextDNS#4-parental-control)
+  - [5. Denylist](https://github.com/bigdargon/hostsVN/wiki/NextDNS#5-denylist)
+  - [6. Allowlist](https://github.com/bigdargon/hostsVN/wiki/NextDNS#6-allowlist)
+  - [7. Analytics](https://github.com/bigdargon/hostsVN/wiki/NextDNS#7-analytics)
+  - [8. Logs](https://github.com/bigdargon/hostsVN/wiki/NextDNS#8-logs)
+  - [9. Settings](https://github.com/bigdargon/hostsVN/wiki/NextDNS#9-settings)
+  - [10. Account](https://github.com/bigdargon/hostsVN/wiki/NextDNS#10-account)
 - [Phần 2: Hướng dẫn cài đặt](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-2-h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%C3%A0i-%C4%91%E1%BA%B7t)
 - [Phần 3: NextDNS công cộng](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-3-nextdns-c%C3%B4ng-c%E1%BB%99ng)
+  - [1. Trình duyệt](https://github.com/bigdargon/hostsVN/wiki/NextDNS#1-tr%C3%ACnh-duy%E1%BB%87t)
+  - [2. Hệ điều hành](https://github.com/bigdargon/hostsVN/wiki/NextDNS#2-h%E1%BB%87-%C4%91i%E1%BB%81u-h%C3%A0nh)
+  - [3. Adguard Hone](https://github.com/bigdargon/hostsVN/wiki/NextDNS#3-adguard-hone)
 - [Phần 4: Cấu hình mẫu](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-4-c%E1%BA%A5u-h%C3%ACnh-m%E1%BA%ABu)
 
 # Tổng quan
 
 - NextDNS là dịch vụ phân giải tên miền (gọi tắt là DNS) với hơn 132 vị trí máy chủ trên khắp thế giới.
-- Đã có máy chủ DNS tại Việt Nam và hoạt động như DNS công cộng (chỉ khả dụng khi sử dụng DNS mã hóa).
+- Đã có máy chủ DNS tại Việt Nam và hoạt động như DNS công cộng (chỉ khả dụng khi sử dụng DNS mã hóa). Trong đó, 2 máy chủ ở Hà Nội và 2 máy chủ ở TP.Hồ Chí Minh (theo yêu cầu [<ở đây>](https://help.nextdns.io/t/y4h4qzg/request-addmove-to-ho-chi-minh-vietnam-server)).
 - Hỗ trợ đầy đủ các kiểu DNS mã hóa hiện nay như DNS-over-HTTPS, DNS-over-HTTP/3, DNS-over-TLS, DNS-over-QUIC.
 - Không lưu trữ nhật ký truy vấn DNS khi sử dụng DNS công cộng (miễn phí).
 - Toàn quyền quyết định việc lưu trữ, thời gian lưu trữ và máy chủ lưu trữ truy vấn DNS khi sử dụng DNS cá nhân (trả phí).
 - Cung cấp dịch vụ ở 2 kiểu: DNS công cộng (miễn phí) và DNS cá nhân (trả phí).
   - Với DNS công cộng, NextDNS sẽ nhận truy vấn từ bất kỳ thiết bị hỏi và trả lời mà không chặn bất kỳ truy vấn DNS nào.
   - Với DNS cá nhân, NextDNS sẽ chặn các tên miền theo các dựa trên bộ lọc được cài đặt khi đăng ký ID.
-- NextDNS được Firefox thông báo đối tác mới trong việc cung cấp dịch vụ DNS riêng tư và bảo mật cho người dùng https://blog.mozilla.org/en/mozilla/firefox-announces-new-partner-in-delivering-private-and-secure-dns-services-to-users/
-- NextDNS giúp các quốc gia ở Châu Âu xây dựng hệ thống DNS có tên DNS0 https://www.dns0.eu/
+- NextDNS được Firefox thông báo đối tác mới trong việc cung cấp dịch vụ DNS riêng tư và bảo mật cho người dùng [<Chi tiết>](https://blog.mozilla.org/en/mozilla/firefox-announces-new-partner-in-delivering-private-and-secure-dns-services-to-users/).
+- NextDNS giúp các quốc gia ở Châu Âu xây dựng hệ thống DNS có tên [DNS0.eu](https://www.dns0.eu/).
 
 # Đăng ký
 
@@ -197,16 +210,29 @@ Khu vực cấu hình quản lý dành cho phụ huynh
 ## 5. Denylist
 
 - Khu vực thêm tên miền chặn muốn chặn thủ công.
-- Các tên miền được thêm sẽ chặn luôn tên miền con.
-- VD: Thêm chặn tên miền `abc.com` sẽ chặn các tên miền con `abc.abc.com`, `xyz.abc.com`,..
+- Các tên miền được thêm sẽ chặn luôn tên miền con. VD: Thêm chặn tên miền `abc.com` sẽ chặn các tên miền con `abc.abc.com`, `xyz.abc.com`,..
+
+Danh sách tên miền khuyên chặn:
+
+- `connect.facebook.net` & `connect.facebook.com`: Tên miền theo dõi hành vi, thói quen của Facebook được ẩn ở các trang báo, thương mại điện tử,  hay bất kỳ trang web được nhúng vào. Nếu bật các ứng dụng, trò chơi nhúng nút `Kết nối bằng Faceook`, cũng như các bình luận Facebook ở các trang web sẽ bị chặn.
 
 ## 6. Allowlist
 
 - Khu vực thêm tên miền muốn cho phép thủ công khi bị chặn bởi bất kỳ danh sách chặn nào.
 - Việc cho phép được ưu tiên hơn mọi thứ khác, bao gồm cả các tính năng ở tab `Security`.
-- Các tên miền được thêm sẽ chặn luôn tên miền con giống tab `Denylist`.
+- Các tên miền được thêm sẽ chặn luôn tên miền con tương tự tab `Denylist`.
 - Nếu cho phép tên miền vừa mới bị chặn, phải chờ cho bản ghi chặn hết hạn ở thiết bị (mặc định TTL bản ghi chặn là 300 giây).
 - Muốn áp dụng `Allowlist` ngay lập tức, bật/tắt chế độ máy bay (thiết bị di động), xóa bộ nhớ cache DNS (thiết bị máy tính).
+
+Danh sách tên miền khuyên bỏ qua:
+
+- `imasdk.googleapis.com`: Tên miền tích hợp bộ SDK hiển thị quảng cáo của Google trong các player phát video. Nếu player thông báo đang sử dụng chặn quảng cáo, hãy thử bỏ qua tên miền này.
+- `pagead2.googlesyndication.com`: Một số trang web kiểm tra kết nối đến tên miền này để phát hiện chặn quảng cáo, bỏ qua nếu hiện cảnh báo yêu cầu tắt chặn quảng cáo. Lưu ý, **chỉ nên bật** khi gặp các trang web phát hiện chặn quảng cáo bằng DNS, **cần phải tắt** tên miền này sau khi đã vượt qua cảnh báo do các quảng cáo, theo dõi của Google trong các ứng dụng, trang web đều phân phối qua tên miền này.
+- `googletagmanager.com`: Tương tự như `pagead2.googlesyndication.com`.
+- `app.appsflyer.com`: Một số nhà phát triển ứng dụng theo dõi số lượt nhấp chuột, cài đặt nên chèn đường dẫn ẩn thông qua dịch vụ của Appsflyer. VD: Nút tải game ở trang web game Liên Quân.
+- `app.adjust.com`: Tương tự như `app.appsflyer.com`.
+- `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
+- `js.datadome.co`: Không thể đăng nhập tài khoản các trò chơi do Garena phát hành.
 
 ## 7. Analytics
 
@@ -313,7 +339,7 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 
 NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời tất cả truy vấn DNS, sử dụng được các máy chủ ultralow (đối với DNS mã hóa).
 
-## 1. Trình duyệt:
+## 1. Trình duyệt
 
 - Chrome/Chromium: Vào Cài đặt > chọn Riêng tư và Bảo mật > chọn Bảo mật ở bên phải > tìm đến dòng Sử dụng DNS an toàn > tick chọn dòng Với > chọn `NextDNS` trong danh sách kết bên. Lưu ý:
   - Phải tick chọn mới có tác dụng
@@ -332,7 +358,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/firefox.png)
 
-## 2. Hệ điều hành:
+## 2. Hệ điều hành
 
 - Windows 11 (anycast):
   - Mở Setting
@@ -365,7 +391,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
   - Điền `dns.nextdns.io`
   - Lưu lại để toàn thành.  
 
-## 3. Adguard Hone:
+## 3. Adguard Hone
 
 B1: Vào Setting > DNS Setting
 
@@ -418,5 +444,7 @@ B3: Qua tab `Parental Control` > tại mục `Categories` > thêm `Porn` để c
 B4: Bật `SafeSearch` để kích hoạt chế độ an toàn của các bộ máy tìm kiếm. Có thể bật thêm `YouTube Restricted Mode` nếu muốn bật chế độ an toàn dành cho Youtube.
 
 B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+
+# Câu hỏi thường gặp
 
 Chúc các bạn thành công!
