@@ -37,12 +37,12 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 - Cung cấp dịch vụ ở 2 kiểu: DNS công cộng (miễn phí) và DNS cá nhân (trả phí).
   - Với DNS công cộng, NextDNS sẽ nhận truy vấn từ bất kỳ thiết bị hỏi và trả lời mà không chặn bất kỳ truy vấn DNS nào.
   - Với DNS cá nhân, NextDNS sẽ chặn các tên miền theo các dựa trên bộ lọc được cài đặt khi đăng ký ID.
-- NextDNS được Firefox thông báo đối tác mới trong việc cung cấp dịch vụ DNS riêng tư và bảo mật cho người dùng [<Chi tiết>](https://blog.mozilla.org/en/mozilla/firefox-announces-new-partner-in-delivering-private-and-secure-dns-services-to-users/).
+- NextDNS được Firefox thông báo đối tác mới trong việc cung cấp dịch vụ DNS riêng tư và bảo mật cho người dùng. [<Chi tiết>](https://blog.mozilla.org/en/mozilla/firefox-announces-new-partner-in-delivering-private-and-secure-dns-services-to-users/)
 - NextDNS giúp các quốc gia ở Châu Âu xây dựng hệ thống DNS có tên [DNS0.eu](https://www.dns0.eu/).
 
 # Đăng ký
 
-Truy cập: http://gg.gg/hvndns > chọn `my.nextdns.io` ở góc phải phía trên
+Truy cập: http://gg.gg/hvndns > chọn `my.nextdns.io` ở góc phải phía trên.
 > Khi trả phí với đường dẫn tiếp thị sẽ giúp dự án hostsVN phát triển bộ lọc lâu dài trong tương lai.
 
 # Chuẩn bị
@@ -123,7 +123,7 @@ Hướng dẫn Link IP:
 
 B1: Đăng nhập modem, tìm mục DDNS (hoặc Dynamic DNS). Xem router hỗ trợ dịch vụ bên nào, thường No-IP được hỗ trợ nhiều nhất
 
-B2: Truy cập trang web dịch vụ DDNS đó (VD: https://www.noip.com/). Đăng ký tài khoản, tạo hostname tùy ý (VD: nextdns123.ddns.net)
+B2: Truy cập trang web dịch vụ DDNS đó (VD: https://www.noip.com). Đăng ký tài khoản, tạo hostname tùy ý (VD: nextdns123.ddns.net)
 
 B3: Truy cập NextDNS, chọn config muốn Link IP. Tại thẻ Setup > Link IP > nhấn Show advenced options > nhấn Configure DDNS > điền hostname đã đăng ký ở B2 > Save lại
 
@@ -166,9 +166,9 @@ B5: Chuyển sang phần DHCP (hoặc LAN). Chọn DHCP Server > Điền địa 
 Khu vực cấu hình các bộ lọc
 
 - Blocklists: Chặn các tên miền với các danh sách phổ biến, được cập nhật theo thời gian thực. Bộ lọc nên sử dụng:
-  - `NextDNS Ads & Trackers Blocklist`: Bộ lọc mặc định của NextDNS, đã bao gồm các bộ lọc https://github.com/nextdns/blocklists/blob/main/blocklists/nextdns-recommended.json
+  - `NextDNS Ads & Trackers Blocklist`: Bộ lọc mặc định của NextDNS, đã bao gồm các bộ lọc [<chi tiết>](https://github.com/nextdns/blocklists/blob/main/blocklists/nextdns-recommended.json)
   - `hostsVN`: Bộ lọc tối ưu cho người Việt, ưu tiên sử dụng.
-  - `AdGuard DNS filter`: Bộ lọc DNS của Adguard, đã bao gồm các bộ lọc từ Adguard, Easylist,.. nên không cần chọn thêm các bộ lọc tương tự https://github.com/AdguardTeam/AdGuardSDNSFilter/blob/master/configuration.json
+  - `AdGuard DNS filter`: Bộ lọc DNS của Adguard, đã bao gồm các bộ lọc từ Adguard, Easylist,.. nên không cần chọn thêm các bộ lọc tương tự [<Chi tiết>](https://github.com/AdguardTeam/AdGuardSDNSFilter/blob/master/configuration.json)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/3.1.%20Blocklist.png)
 
@@ -176,7 +176,7 @@ Khu vực cấu hình các bộ lọc
 
 - Block Disguised Third-Party Trackers (mặc định Bật): Chặn các tên miền máy theo dõi bên thứ 3 được ngụy trang.
 
-- Allow Affiliate & Tracking Links (mặc định Tắt): Cho phép truy cập các tên miền tiếp thị liên kết, theo dõi nhấn chuột trong email hay các liên kết quảng cáo trong kết quả tìm kiếm của Google, đường dẫn chia sẻ các trang thương mại điện tử (shopee, lazada,..). Tính năng cho phép truy cập các tên miền theo dõi thông qua địa chỉ IP máy chủ của NextDNS nên sẽ không làm lộ địa chỉ IP thực của bạn. Chi tiết các tên miền https://github.com/nextdns/click-tracking-domains/blob/main/domains
+- Allow Affiliate & Tracking Links (mặc định Tắt): Cho phép truy cập các tên miền tiếp thị liên kết, theo dõi nhấn chuột trong email hay các liên kết quảng cáo trong kết quả tìm kiếm của Google, đường dẫn chia sẻ các trang thương mại điện tử (shopee, lazada,..). Tính năng cho phép truy cập các tên miền theo dõi thông qua địa chỉ IP máy chủ của NextDNS nên sẽ không làm lộ địa chỉ IP thực của bạn. [<Chi tiết>](https://github.com/nextdns/click-tracking-domains/blob/main/domains)
 
 ## 4. Parental Control
 
@@ -293,7 +293,7 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 - Performance:
   - Anonymized EDNS Client Subnet: Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến và làm mạng chậm (có thể gặp ở nhà mạng Viettel), tắt sẽ khắc phục được.
-  - Cache Boost: Tùy chọn này nextdns sẽ trả lời các bản ghi có TTL nhỏ hơn 300s sẽ được ghi đè lên thành 300s, giúp giảm số bản ghi truy vấn đến server, giảm số lượng truy vấn giúp tiết kiệm giới hạn 300k truy vấn/tháng. Chỉ nên bật khi dùng ID miễn phí và tắt khi dùng ID trả phí.
+  - Cache Boost: Tùy chọn này NextDNS sẽ trả lời các bản ghi có TTL nhỏ hơn 300s sẽ được ghi đè lên thành 300s, giúp giảm số bản ghi truy vấn đến server, giảm số lượng truy vấn giúp tiết kiệm giới hạn 300k truy vấn/tháng. Chỉ nên bật khi dùng ID miễn phí và tắt khi dùng ID trả phí.
   - CNAME Flattening: Tùy chọn này sẽ lượt bỏ các bản ghi CNAME trong trả lời truy vấn DNS. Một số DNS ở thiết bị có xác thực DNSSEC, việc bật tùy chọn này sẽ gây lỗi không truy cập được vào một số trang. Bắt buộc luôn **Tắt** theo mặc định.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20Cache%20Boost%20OFF.jpg)
@@ -427,7 +427,7 @@ B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
 * Cấu hình chặn **cơ bản**:
 
-B3: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee.
+B3: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee. [(kiểm tra)](http://gg.gg/hvnsp)
 
 B4: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
