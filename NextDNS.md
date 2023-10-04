@@ -231,6 +231,7 @@ Danh sách tên miền khuyên bỏ qua:
 - `googletagmanager.com`: Tương tự như `pagead2.googlesyndication.com`.
 - `app.appsflyer.com`: Một số nhà phát triển ứng dụng theo dõi số lượt nhấp chuột, cài đặt nên chèn đường dẫn ẩn thông qua dịch vụ của Appsflyer. VD: Nút tải game ở trang web game Liên Quân.
 - `app.adjust.com`: Tương tự như `app.appsflyer.com`.
+- `js.monitor.azure.com`: Không thể hiển thị đầy đủ một số dịch vụ của Microsoft và hệ thống phân tích/báo cáo của Azure.
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
 - `js.datadome.co`: Không thể đăng nhập tài khoản các trò chơi do Garena phát hành.
 
