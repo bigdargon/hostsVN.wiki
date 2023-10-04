@@ -55,4 +55,6 @@ Tất nhiên là được, bạn có thể dùng tập tin `hosts` (tải về [
 
 Bạn có thể xem thêm bài viết cho hệ điều hành Android [tại đây](https://github.com/bigdargon/hostsVN/wiki/Android).
 
-## Tìm hiểu thêm câu hỏi thường gặp [tại đây](https://github.com/bigdargon/hostsVN/wiki/FAQ)
+## Câu hỏi thường gặp
+
+Xem thêm chi tiết [tại đây](https://github.com/bigdargon/hostsVN/wiki/FAQ)
