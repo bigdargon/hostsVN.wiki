@@ -238,6 +238,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `js.monitor.azure.com`: Không thể hiển thị đầy đủ một số dịch vụ của Microsoft và hệ thống phân tích/báo cáo của Azure.
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
 - `js.datadome.co`: Không thể đăng nhập tài khoản các trò chơi do Garena phát hành.
+- `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
