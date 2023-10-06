@@ -24,7 +24,7 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 - [Phần 3: NextDNS công cộng](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-3-nextdns-c%C3%B4ng-c%E1%BB%99ng)
   - [1. Trình duyệt](https://github.com/bigdargon/hostsVN/wiki/NextDNS#1-tr%C3%ACnh-duy%E1%BB%87t)
   - [2. Hệ điều hành](https://github.com/bigdargon/hostsVN/wiki/NextDNS#2-h%E1%BB%87-%C4%91i%E1%BB%81u-h%C3%A0nh)
-  - [3. Adguard Hone](https://github.com/bigdargon/hostsVN/wiki/NextDNS#3-adguard-hone)
+  - [3. Adguard Home](https://github.com/bigdargon/hostsVN/wiki/NextDNS#3-adguard-home)
 - [Phần 4: Cấu hình mẫu](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-4-c%E1%BA%A5u-h%C3%ACnh-m%E1%BA%ABu)
 
 # Tổng quan
@@ -399,7 +399,7 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
   - Điền `dns.nextdns.io`
   - Lưu lại để toàn thành.  
 
-## 3. Adguard Hone
+## 3. Adguard Home
 
 B1: Vào Setting > DNS Setting
 
