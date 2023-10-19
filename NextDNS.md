@@ -1,4 +1,4 @@
-Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch vụ DNS có tên NextDNS.
+Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch vụ DNS có tên NextDNS. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách vào Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/nextdns.jpg)
 
@@ -435,7 +435,7 @@ B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
 * Cấu hình chặn **cơ bản**:
 
-B3: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee. [(kiểm tra)](http://gg.gg/hvnsp)
+B3: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee.
 
 B4: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
