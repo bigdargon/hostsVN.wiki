@@ -241,6 +241,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
 - `cdnt.netcoresmartech.com`: Không thể chọn chỗ ngồi khi đặt vé xem phim ở trang/ứng dụng CGV.
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
+- `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
@@ -350,6 +351,8 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời tất cả truy vấn DNS, sử dụng được các máy chủ ultralow (đối với DNS mã hóa).
 
 ## 1. Trình duyệt
+
+> Khuyến khích sử dụng DNS mã hóa để trình duyệt kích hoạt tính năng ECH
 
 - Chrome/Chromium: Vào Cài đặt > chọn Riêng tư và Bảo mật > chọn Bảo mật ở bên phải > tìm đến dòng Sử dụng DNS an toàn > tick chọn dòng Với > chọn `NextDNS` trong danh sách kết bên. Lưu ý:
   - Phải tick chọn mới có tác dụng
