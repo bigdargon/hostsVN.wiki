@@ -165,6 +165,8 @@ Bước 11: Bật thành công sẽ có kết quả như hình
 
 Kể từ iOS 14, Apple đã tích hợp DNS vào hệ thống (native DNS), không còn sử dụng VPN để kết nối đến máy chủ DNS bên thứ 3. Mà iOS trực tiếp kết nối đến máy chủ DNS (có hoặc không lọc quảng cáo). Điều này sẽ cắt bớt tiến trình VPN, không gây lãng phí tài nguyên và hiệu năng pin của thiết bị.
 
+> Kết hợp với NextDNS có máy chủ ở Việt Nam và tự quản lý truy vấn DNS. Xem hướng dẫn https://github.com/bigdargon/hostsVN/wiki/NextDNS
+
 Chọn `DNS Implementation` > chọn `Native`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11-1.jpg)
@@ -213,7 +215,7 @@ Bước 18: Tại giao diện `DNS protection` > chọn `DNS server`
 
 Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) bạn muốn sử dụng. Hoặc chọn `Add a custom DNS server` để thêm máy chủ DNS khác (không có trong danh sách) mà bạn muốn.
 
-> Mẹo: Hiện tại, NextDNS có máy chủ ở Việt Nam cho tốc độ nhanh và ổn định nhất. Điền `Server name` là `NextDNS`, `DNS server address` là `https://dns.nextdns.io/fd88ba` > bấm `Save And Select`
+> Mẹo: Tạo ID với [NextDNS](https://github.com/bigdargon/hostsVN/wiki/NextDNS), lấy DoH ở tab Setup. Điền `Server name` là `NextDNS`, `DNS server address` là `https://dns.nextdns.io/<ID>` > bấm `Save And Select`
 
 > Tại sao phải sử dụng DNS mã hóa? Xem [tại đây](https://github.com/bigdargon/hostsVN/wiki/DNS-Encryption).
 
