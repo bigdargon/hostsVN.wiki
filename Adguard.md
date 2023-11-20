@@ -135,7 +135,11 @@ Bước 6: Bật dòng `Advanced mode`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B6.jpg)
 
-# Bật VPN
+# Chế độ hoạt động
+
+Kể từ iOS 14, Apple đã tích hợp DNS vào hệ thống (Native DNS), do đó Adguard đã bổ sung thêm chế độ lọc `Native`. Không còn sử dụng `Local VPN` để lọc quảng cáo, mà trực tiếp kết nối đến máy chủ DNS có lọc quảng cáo để thực hiện chặn quảng cáo. Điều này sẽ cắt bớt tiến trình VPN, không gây lãng phí tài nguyên và hiệu năng pin của thiết bị.
+
+## Chế độ Local VPN
 
 Bước 7: Trở về thẻ `Protection` > `DNS protection`
 
@@ -161,9 +165,7 @@ Bước 11: Bật thành công sẽ có kết quả như hình
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardFreeV4/img_Adguard_v4_B11.jpg)
 
-* Chế độ `Native`
-
-Kể từ iOS 14, Apple đã tích hợp DNS vào hệ thống (native DNS), không còn sử dụng VPN để kết nối đến máy chủ DNS bên thứ 3. Mà iOS trực tiếp kết nối đến máy chủ DNS (có hoặc không lọc quảng cáo). Điều này sẽ cắt bớt tiến trình VPN, không gây lãng phí tài nguyên và hiệu năng pin của thiết bị.
+## Chế độ Native
 
 > Kết hợp với NextDNS có máy chủ ở Việt Nam và tự quản lý truy vấn DNS. Xem hướng dẫn https://github.com/bigdargon/hostsVN/wiki/NextDNS
 
