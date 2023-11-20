@@ -12,7 +12,9 @@ Bài viết dưới đây hướng dẫn cách chặn quảng cáo trên hệ đ
 [Phần II: VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard#ph%E1%BA%A7n-2-vpn)
 
 6. [Chế độ mở rộng](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-m%E1%BB%9F-r%E1%BB%99ng)
-7. [Bật VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BA%ADt-vpn)
+7. [Chế độ hoạt động](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-ho%E1%BA%A1t-%C4%91%E1%BB%99ng)
+   * [Chế độ Local VPN](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-local-vpn)
+   * [Chế độ Native](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-native)
 8. [Bộ lọc DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard#b%E1%BB%99-l%E1%BB%8Dc-dns)
 9. [Thay đổi DNS](https://github.com/bigdargon/hostsVN/wiki/Adguard#thay-%C4%91%E1%BB%95i-dns)
 10. [Chế độ Tunnel](https://github.com/bigdargon/hostsVN/wiki/Adguard#ch%E1%BA%BF-%C4%91%E1%BB%99-tunnel)
@@ -225,7 +227,7 @@ Bước 19: Chọn máy chủ DNS bên thứ 3 (ứng dụng đã cài sẵn) b�
 
 ## Chế độ Tunnel
 
-Adguard cung cấp các chế hộ đường hầm (Tunnel mode) khác nhau để người dùng tùy chọn theo mục đích sử dụng.
+Adguard cung cấp các chế độ đường hầm (Tunnel mode) khác nhau để người dùng tùy chọn theo mục đích sử dụng. Chế độ đường hầm chỉ có tác dụng khi sử dụng chế độ Local VPN.
 
 Bước 20: Vào thẻ `Settings` > `General` > `Advanced settings` > `Low-level settings` > `Tunnel mode` > Chọn chế độ "đường hầm" mà bạn muốn
 
