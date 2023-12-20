@@ -224,8 +224,8 @@ Danh sách tên miền tham khảo chặn:
 
 - Khu vực thêm tên miền muốn cho phép thủ công khi bị chặn bởi bất kỳ danh sách chặn nào.
 - Việc cho phép được ưu tiên hơn mọi thứ khác, bao gồm cả các tính năng ở tab `Security`.
-- Các tên miền được thêm sẽ chặn luôn tên miền con tương tự tab `Denylist`.
-- Nếu cho phép tên miền vừa mới bị chặn, phải chờ cho bản ghi chặn hết hạn ở thiết bị (mặc định TTL bản ghi chặn là 300 giây).
+- Các tên miền được thêm sẽ cho phép luôn tên miền con tương tự tab `Denylist`.
+- Nếu cho phép tên miền cho phép vừa mới bị chặn, phải chờ cho bản ghi chặn hết hạn ở thiết bị (mặc định TTL bản ghi chặn là 300 giây).
 - Muốn áp dụng `Allowlist` ngay lập tức, bật/tắt chế độ máy bay (thiết bị di động), xóa bộ nhớ cache DNS (thiết bị máy tính).
 
 Danh sách tên miền tham khảo bỏ qua:
@@ -344,6 +344,8 @@ Nhấn Subscribe để chọn mức trả phí để sử dụng không giới h
 
 
 # Phần 2: Hướng dẫn cài đặt
+
+Tại tab Setup, xem hướng dẫn cài đặt từng hệ điều hành/thiết bị ở phần Setup Guide
 
 Đang cập nhật...
 
