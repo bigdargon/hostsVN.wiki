@@ -42,7 +42,7 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 
 # Đăng ký
 
-Truy cập: http://gg.gg/hvndns > chọn `my.nextdns.io` ở góc phải phía trên.
+Truy cập: https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` ở góc phải phía trên.
 > Khi trả phí với đường dẫn tiếp thị sẽ giúp dự án hostsVN phát triển bộ lọc lâu dài trong tương lai.
 
 # Chuẩn bị
@@ -437,7 +437,7 @@ B4: Nhấn Apply để lưu lại
 
 # Phần 4: Cấu hình mẫu
 
-B1: Truy cập http://gg.gg/hvndns > chọn `my.nextdns.io` để đăng ký.
+B1: Truy cập https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` để đăng ký.
 
 B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
