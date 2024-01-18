@@ -11,6 +11,7 @@ Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch v
 - [Quyền riêng tư](https://github.com/bigdargon/hostsVN/wiki/NextDNS#quy%E1%BB%81n-ri%C3%AAng-t%C6%B0)
 - [Phần 1: NextDNS cá nhân](https://github.com/bigdargon/hostsVN/wiki/NextDNS#ph%E1%BA%A7n-1-nextdns-c%C3%A1-nh%C3%A2n)
   - [1. Setup](https://github.com/bigdargon/hostsVN/wiki/NextDNS#1-setup)
+    - [Link IP](https://github.com/bigdargon/hostsVN/wiki/NextDNS#link-ip)
   - [2. Security](https://github.com/bigdargon/hostsVN/wiki/NextDNS#2-security)
   - [3. Privacy](https://github.com/bigdargon/hostsVN/wiki/NextDNS#3-privacy)
   - [4. Parental Control](https://github.com/bigdargon/hostsVN/wiki/NextDNS#4-parental-control)
@@ -119,7 +120,7 @@ Lưu ý: ID `fd88ba` chỉ là ví dụ
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/1.5.%20Link%20IP.png)
 
-Hướng dẫn Link IP:
+### Link IP
 
 B1: Đăng nhập modem, tìm mục DDNS (hoặc Dynamic DNS). Xem router hỗ trợ dịch vụ bên nào, thường No-IP được hỗ trợ nhiều nhất
 
