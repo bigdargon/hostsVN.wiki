@@ -177,7 +177,42 @@ Trang chủ: https://dnscheck.tools
 - `IPv6` có màu xanh nếu máy chủ DNS có sử dụng IPv6.
 > Xem thêm về EDNS, DNSSEC, ECS tại [DNS Security](https://github.com/bigdargon/hostsVN/wiki/DNS-Security)
 
+# dnsspeedtest.online
+
+Trang chủ: https://dnsspeedtest.online/
+
+Github: https://github.com/BrainicHQ/DoHSpeedTest
+
+- Ưu điểm:
+  - Đo lường thời gian truy vấn DNS mã hóa của các máy chủ DNS.
+  - Sắp xếp bảng xếp hạng theo ý muốn sau khi chạy kiểm tra (nhấn icon cạnh bên Min/Med/Max).
+  - Lập biểu đồ trên trình duyệt máy tính.
+  - Thêm/xóa các tên miền muốn kiểm tra (icon Cài đặt góc phải phía trên).
+  - Thêm/xóa các máy chủ DNS mã hóa khác (Nâng cao).
+- Nhược điểm:
+  - Chỉ kiểm tra các truy vấn DNS mã hóa.
+
+Để tùy chỉnh thêm/xóa máy chủ DNS, tải/clone repo, chỉnh sửa tập tin `script.js` và mở `index.html`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/DNSBenchmark/dnsspeedtest.onlone.jpg)
+
 # Khả năng chặn mã độc giữa các máy chủ DNS công cộng
+
+## nexxwave.eu (2024)
+
+Trang nexxwave.eu tiếp tục với bài kiểm tra mới và có thêm một số máy chủ DNS công cộng có chặn mã độc
+
+Bài viết: https://techblog.nexxwave.eu/public-dns-malware-filters-tested-in-2024/
+
+Lưu trữ: http://web.archive.org/web/20240122075016/https://techblog.nexxwave.eu/public-dns-malware-filters-tested-in-2024/
+
+Các máy chủ DNS công cộng được thử nghiệm: Google Public DNS, ControlD Malware (Mới), Norton ConnectSafe (Mới), UltraDNS Threat Protection (Mới), Quad9, Cloudflare for Families, dns0.eu, dns0.eu ZERO, CleanBrowsing Security Filter, Comodo Secure DNS.
+
+Script: https://gist.github.com/KrisLowet/675ba34e682c6d2afbc53fc317b41e85
+
+Biểu đồ kết quả
+
+![](https://techblog.nexxwave.eu/content/images/size/w1600/2024/01/data-src-image-bd5965c5-fd08-418f-ae77-f481f573f0cb.png)
 
 ## nexxwave.eu (2023)
 
@@ -189,11 +224,9 @@ Lưu trữ: http://web.archive.org/web/20230909184508/https://techblog.nexxwave.
 
 Các máy chủ DNS công cộng được thử nghiệm: Google Public DNS, Telenet, Proximus, OpenDNS, Quad9, Cloudflare for Families, dns0.eu, dns0.eu ZERO, CleanBrowsing Security Filter, Comodo Secure DNS.
 
-> DNS0.eu là dịch vụ DNS chặn mã độc/quảng cáo/nội dung độc hại dành cho các quốc gia ở châu Âu. Được hỗ trợ bởi lập trình viên sáng lập NextDNS https://dns0.eu
-
 Script: https://gist.github.com/KrisLowet/675ba34e682c6d2afbc53fc317b41e85
 
-- Bảng kết quả
+Bảng kết quả
 
 ![](https://techblog.nexxwave.be/content/images/2023/05/image-1.png)
 
