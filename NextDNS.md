@@ -302,15 +302,25 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 - Block Page (luôn **Tắt** theo mặc định): Hiển thị trang thông báo đã bị chặn bởi NextDNS với bộ tên bộ lọc cụ thể. Đối với các kết nối HTTPS bắt buộc phải cài chứng chỉ gốc. Khi bật, một số dịch vụ/ứng dụng/trang web bị ghi đè chứng chỉ gốc sẽ không hoạt động. Hãy chắc chắn rằng bạn bật tính năng này khi đã hiểu rõ nó.
 
-- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến hoặc làm mạng chậm (có thể gặp ở nhà mạng Viettel), tắt sẽ khắc phục được.
+![](https://pbs.twimg.com/media/EakFw7qWsAAhVS1?format=jpg&name=4096x4096)
+
+- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến hoặc làm mạng chậm (có thể gặp ở nhà mạng Viettel), **tắt** sẽ khắc phục được.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20EDNS%20ON.png)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20EDNS%20OFF.png)
 
 - Cache Boost (mặc định tắt): Tùy chọn này NextDNS sẽ trả lời các bản ghi có TTL nhỏ hơn 300s sẽ được ghi đè lên thành 300s, giúp giảm số bản ghi truy vấn đến server, giảm số lượng truy vấn giúp tiết kiệm giới hạn 300k truy vấn/tháng. Chỉ nên bật khi dùng ID miễn phí và tắt khi dùng ID trả phí.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20Cache%20Boost%20OFF.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.3.%20Cache%20Boost%20OFF.jpg)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.3.%20Cache%20Boost%20ON.jpg)
 
 - CNAME Flattening (mặc định tắt): Tùy chọn này sẽ lượt bỏ các bản ghi CNAME trong trả lời truy vấn DNS, nhằm giúp bạn theo dõi Logs gọn gàng hơn. Một số trình phân giải DNS ở thiết bị có xác thực DNSSEC, việc bật tùy chọn này sẽ gây lỗi không truy cập được vào một số trang.
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.4.%20CNAME%20Flattening%20OFF.png)
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.4.%20CNAME%20Flattening%20ON.png)
 
 - Web3: Truy cập các tên miền địa chỉ Web phiên bản thứ 3, không thuộc quản lý tên miền của IANA. Tính năng đang thử nghiệm beta.
 
@@ -357,9 +367,8 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
 
 > Khuyến khích sử dụng DNS mã hóa để trình duyệt kích hoạt tính năng ECH
 
-- Chrome/Chromium: Vào Cài đặt > chọn Riêng tư và Bảo mật > chọn Bảo mật ở bên phải > tìm đến dòng Sử dụng DNS an toàn > tick chọn dòng Với > chọn `NextDNS` trong danh sách kết bên. Lưu ý:
-  - Phải tick chọn mới có tác dụng
-  - Một số máy sẽ không có NextDNS, chỉ cần chọn Tùy chỉnh và thêm `https://dns.nextdns.io/` là được.
+- Chrome/Chromium: Vào Cài đặt > chọn Quyền riêng tư và bảo mật > chọn Bảo mật ở bên phải > Bật ở dòng Mã hoá tên các trang web bạn truy cập > chọn `NextDNS` trong danh sách Chọn nhà cung cấp DNS. Lưu ý:
+  - Một số máy có thể không có NextDNS, chỉ cần chọn Thêm nhà cung cấp DNS tùy chỉnh và thêm `https://dns.nextdns.io/` là được.
   - Sau khi thêm tùy chỉnh, có thể báo lỗi màu đỏ (lỗi của Chrome/Chromium), chỉ cần nhấn chuột ra ngoài, nhấn lại vào ô Tùy chỉnh là được.
   
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/chrome.png)
