@@ -302,20 +302,21 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.1.%20Logs.png)
 
-- Block Page (bắt buộc luôn **Tắt** theo mặc định): Hiển thị trang thông báo đã bị chặn bởi NextDNS. Đối với các kết nối HTTPS bắt buộc phải cài chứng chỉ gốc. Hướng dẫn https://help.nextdns.io/t/g9hmv0a/how-to-install-and-trust-nextdns-root-ca
+- Block Page (luôn **Tắt** theo mặc định): Hiển thị trang thông báo đã bị chặn bởi NextDNS với bộ tên bộ lọc cụ thể. Đối với các kết nối HTTPS bắt buộc phải cài chứng chỉ gốc. Khi bật, một số dịch vụ/ứng dụng/trang web bị ghi đè chứng chỉ gốc sẽ không hoạt động. Hãy chắc chắn rằng bạn bật tính năng này khi đã hiểu rõ nó.
 
-- Performance:
-  - Anonymized EDNS Client Subnet: Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến và làm mạng chậm (có thể gặp ở nhà mạng Viettel), tắt sẽ khắc phục được.
-  - Cache Boost: Tùy chọn này NextDNS sẽ trả lời các bản ghi có TTL nhỏ hơn 300s sẽ được ghi đè lên thành 300s, giúp giảm số bản ghi truy vấn đến server, giảm số lượng truy vấn giúp tiết kiệm giới hạn 300k truy vấn/tháng. Chỉ nên bật khi dùng ID miễn phí và tắt khi dùng ID trả phí.
-  - CNAME Flattening: Tùy chọn này sẽ lượt bỏ các bản ghi CNAME trong trả lời truy vấn DNS. Một số DNS ở thiết bị có xác thực DNSSEC, việc bật tùy chọn này sẽ gây lỗi không truy cập được vào một số trang. Bắt buộc luôn **Tắt** theo mặc định.
+- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến hoặc làm mạng chậm (có thể gặp ở nhà mạng Viettel), tắt sẽ khắc phục được.
+
+- Cache Boost (mặc định tắt): Tùy chọn này NextDNS sẽ trả lời các bản ghi có TTL nhỏ hơn 300s sẽ được ghi đè lên thành 300s, giúp giảm số bản ghi truy vấn đến server, giảm số lượng truy vấn giúp tiết kiệm giới hạn 300k truy vấn/tháng. Chỉ nên bật khi dùng ID miễn phí và tắt khi dùng ID trả phí.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20Cache%20Boost%20OFF.jpg)
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.3.%20Cache%20Boost%20ON.jpg)
 
+- CNAME Flattening (mặc định tắt): Tùy chọn này sẽ lượt bỏ các bản ghi CNAME trong trả lời truy vấn DNS, nhằm giúp bạn theo dõi Logs gọn gàng hơn. Một số trình phân giải DNS ở thiết bị có xác thực DNSSEC, việc bật tùy chọn này sẽ gây lỗi không truy cập được vào một số trang.
+
 - Web3: Truy cập các tên miền địa chỉ Web phiên bản thứ 3, không thuộc quản lý tên miền của IANA. Tính năng đang thử nghiệm beta.
 
-- Rewrites: Ghi đè địa chỉ IP lên các tên miền nội bộ hoặc chuyển tiếp qua CNAME khác.
+- Rewrites: Ghi đè địa chỉ IP lên các tên miền nội bộ hoặc chuyển tiếp qua CNAME/IP mà bạn muốn.
 
 - Access: Mời bất kỳ ai đó xem hoặc chỉnh sửa cấu hình. Tính năng đang thử nghiệm beta.
 
