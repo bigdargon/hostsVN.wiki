@@ -136,11 +136,11 @@ B5: Chuyển sang phần DHCP (hoặc LAN). Chọn DHCP Server > Điền địa 
 
 > Khuyến cáo để mặc định của NextDNS khi tạo cấu hình, chỉ bật/tắt khi bạn biết chắc chắn đã hiểu rõ tính năng đó và không nên bật các tính năng đang beta để tránh bị chặn nhầm!
 
-- Threat Intelligence Feeds (mặc định Bật): Bộ lọc chặn mã độc, lừa đảo bởi các danh sách chặn uy tín, ít chặn nhầm nhất và cập nhật liên tục theo thời gian thực.
+- Threat Intelligence Feeds (mặc định Bật): Bộ lọc chặn mã độc, lừa đảo bởi các danh sách chặn uy tín, ít chặn nhầm nhất và cập nhật liên tục theo thời gian thực. Đã có bộ lọc chặn mã độc, lừa đảo ở Việt Nam.
 
 - AI-Driven Threat Detection (mặc định Tắt): Nhận diện mối nguy hiểm mới tự động bằng AI. Tính năng đang thử nghiệm beta.
 
-- Google Safe Browsing (mặc định Bật): Tương tự như tính năng `Threat Intelligence Feeds` nhưng sử dụng API của Google Safe Browsing để chặn.
+- Google Safe Browsing (mặc định Bật): Tương tự như tính năng `Threat Intelligence Feeds` nhưng sử dụng API của Google Safe Browsing để chặn. Khuyến khích **Tắt**, do trong một số trường hợp tính năng này chặn nhầm các tên miền CDN.
 
 - Cryptojacking Protection (mặc định Bật): Chặn các tên miền đào tiền ảo trái phép trên thiết bị của bạn. Nếu thường xuyên truy cập các trang đào tiền ảo, có thể Tắt.
 
