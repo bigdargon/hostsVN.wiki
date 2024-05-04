@@ -11,7 +11,7 @@
   - Extensions
   - [Opt out](Opt-out)
 - [DNS](DNS)
-  - [DNS Security](DNS-Security)
+  - [EDNS](EDNS)
   - [DNS Encryption](DNS-Encryption)
   - [DNS Benchmark](DNS-Benchmark)
   - Software
