@@ -27,10 +27,7 @@ Bảng dưới đây so sánh một số tính năng cơ bản dùng để chặ
 
 Vậy chọn ứng dụng nào phù hợp? Theo kinh nghiệm cá nhân
 - Để chặn trên `Safari`, sử dụng [Adguard Free](https://github.com/bigdargon/hostsVN/wiki/Adguard)/[Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) (nếu đã mua).
-- Để chặn `in-app`, có 3 lựa chọn:
-  * **Miễn phí**, sử dụng [Surge](https://github.com/bigdargon/hostsVN/wiki/Surge) **nhưng** `VPN` không tự bật khi khởi động.
-  * Tối ưu **khả năng chặn**, sử dụng [Quantumult X](https://github.com/bigdargon/hostsVN/wiki/Quantumult-X) **do** `VPN` tự bật khi khởi động, chặn được trong một số ứng dụng có giao thức `https` **nhưng** hao pin đáng kể.
-  * Tối ưu **thời lượng pin**, sử dụng [Adguard Premium](https://github.com/bigdargon/hostsVN/wiki/Adguard#ph%E1%BA%A7n-2-vpn)/[Pro](https://github.com/bigdargon/hostsVN/wiki/Adguard-Pro) **do** `VPN` tự động bật, ít tốn pin **nhưng** không chặn được trong một số ứng dụng có giao thức `https`.
+- Để chặn `in-app`, sử dụng [NextDNS](https://github.com/bigdargon/hostsVN/wiki/NextDNS).
 
 # Câu hỏi thường gặp
 
