@@ -20,5 +20,4 @@
     - DNSCrypt-proxy
     - Stubby
     - Unbound
-  - Public DNS
-    - [NextDNS](NextDNS)
+  - [NextDNS](NextDNS)
