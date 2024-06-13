@@ -304,7 +304,7 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 ![](https://pbs.twimg.com/media/EakFw7qWsAAhVS1?format=jpg&name=4096x4096)
 
-- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến hoặc làm mạng chậm (có thể gặp ở nhà mạng Viettel), **tắt** sẽ khắc phục được.
+- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến hoặc làm mạng chậm, **tắt** sẽ khắc phục được.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20EDNS%20ON.png)
 
