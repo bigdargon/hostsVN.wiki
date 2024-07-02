@@ -216,6 +216,7 @@ Danh sách tên miền tham khảo chặn:
 
 - `connect.facebook.net` & `connect.facebook.com`: Tên miền theo dõi hành vi, thói quen của Facebook được ẩn ở các trang báo, thương mại điện tử,  hay bất kỳ trang web được nhúng vào. Nếu bật các ứng dụng, trò chơi nhúng nút `Kết nối bằng Faceook`, cũng như các bình luận Facebook ở các trang web sẽ bị chặn.
 - `dns.ladipage.com`: Tên miền CNAME thường được các doanh nghiệp sử dụng để chạy quảng cáo chương trình, thông tin doanh nghiệp. Đôi khi, các đối tượng lừa đảo cũng sử dụng CNAME vào các chiến dịch lừa đảo.
+- `dns.webcake.io`: Tương tự như `dns.ladipage.com`.
 
 > Các trên miền tham khảo dựa trên kinh nghiệm sử dụng, không bắt buộc phải thêm tất cả.
 
@@ -242,6 +243,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
 - `api.statsig.com`: Ứng dụng ChatGPT không thể vượt qua bước Checking system health sau khi đăng nhập.
+- `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
