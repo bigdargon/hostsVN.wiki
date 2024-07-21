@@ -239,7 +239,6 @@ Danh sách tên miền tham khảo bỏ qua:
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
 - `js.datadome.co`: Không thể đăng nhập tài khoản các trò chơi do Garena phát hành.
 - `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
-- `cdnt.netcoresmartech.com`: Không thể chọn chỗ ngồi khi đặt vé xem phim ở trang/ứng dụng CGV.
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
 - `api.statsig.com`: Ứng dụng ChatGPT không thể vượt qua bước Checking system health sau khi đăng nhập.
