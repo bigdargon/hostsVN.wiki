@@ -450,7 +450,7 @@ B4: Nhấn Apply để lưu lại
 
 B1: Truy cập https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` để đăng ký.
 
-B2: Nếu sử dụng Viettel (hoặc mạng khác bị chậm) > vào tab Setting > tắt Anonymized EDNS Client Subnet.
+B2: Nếu sử dụng Viettel (hoặc mạng khác bị chậm) > vào tab `Setting` > tắt `Anonymized EDNS Client Subnet`.
 
 B3: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
