@@ -305,7 +305,7 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 ![](https://pbs.twimg.com/media/EakFw7qWsAAhVS1?format=jpg&name=4096x4096)
 
-- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp gặp lỗi định tuyến hoặc làm mạng chậm, **tắt** sẽ khắc phục được.
+- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp mạng chậm (thường gặp ở mạng Viettel), **tắt** sẽ khắc phục được.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20EDNS%20ON.png)
 
@@ -450,27 +450,29 @@ B4: Nhấn Apply để lưu lại
 
 B1: Truy cập https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` để đăng ký.
 
-B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
+B2: Nếu sử dụng Viettel (hoặc mạng khác bị chậm) > vào tab Setting > tắt Anonymized EDNS Client Subnet.
+
+B3: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
 * Cấu hình chặn **cơ bản**:
 
-B3: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee.
+B4: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee.
 
-B4: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
 * Cấu hình chặn **nghiêm ngặt**:
 
-B3: Qua tab `Parental Control` > tại mục `Categories` > thêm `Gambling` để chặn các nội dung cờ bạc.
+B4: Qua tab `Parental Control` > tại mục `Categories` > thêm `Gambling` để chặn các nội dung cờ bạc.
 
-B4: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
 * Cấu hình cho **trẻ em**:
 
-B3: Qua tab `Parental Control` > tại mục `Categories` > thêm `Porn` để chặn nội dung khiêu dâm và `Gambling` để chặn các nội dung cờ bạc.
+B4: Qua tab `Parental Control` > tại mục `Categories` > thêm `Porn` để chặn nội dung khiêu dâm và `Gambling` để chặn các nội dung cờ bạc.
 
-B4: Bật `SafeSearch` để kích hoạt chế độ an toàn của các bộ máy tìm kiếm. Có thể bật thêm `YouTube Restricted Mode` nếu muốn bật chế độ an toàn dành cho Youtube.
+B5: Bật `SafeSearch` để kích hoạt chế độ an toàn của các bộ máy tìm kiếm. Có thể bật thêm `YouTube Restricted Mode` nếu muốn bật chế độ an toàn dành cho Youtube.
 
-B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+B6: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
 # Câu hỏi thường gặp
 
