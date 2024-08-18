@@ -231,14 +231,12 @@ Danh sách tên miền tham khảo chặn:
 Danh sách tên miền tham khảo bỏ qua:
 
 - `imasdk.googleapis.com`: Tên miền tích hợp bộ SDK hiển thị quảng cáo của Google trong các player phát video. Nếu player thông báo đang sử dụng chặn quảng cáo, hãy thử bỏ qua tên miền này.
-- `jnn-pa.googleapis.com`: Tên miền APIs sử dụng để quản lý người dùng, không phải tên miền theo dõi của Google.
 - `pagead2.googlesyndication.com`: Một số trang web kiểm tra kết nối đến tên miền này để phát hiện chặn quảng cáo, bỏ qua nếu hiện cảnh báo yêu cầu tắt chặn quảng cáo. Lưu ý, **chỉ nên bật** khi gặp các trang web phát hiện chặn quảng cáo bằng DNS, **cần phải tắt** tên miền này sau khi đã vượt qua cảnh báo do các quảng cáo, theo dõi của Google trong các ứng dụng, trang web đều phân phối qua tên miền này.
 - `googletagmanager.com`: Tương tự như `pagead2.googlesyndication.com`.
 - `app.appsflyer.com`: Một số nhà phát triển ứng dụng theo dõi số lượt nhấp chuột, cài đặt nên chèn đường dẫn ẩn thông qua dịch vụ của Appsflyer. VD: Nút tải game ở trang web game Liên Quân.
 - `app.adjust.com`: Tương tự như `app.appsflyer.com`.
 - `js.monitor.azure.com`: Không thể hiển thị đầy đủ một số dịch vụ của Microsoft và hệ thống phân tích/báo cáo của Azure.
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
-- `js.datadome.co`: Không thể đăng nhập tài khoản các trò chơi do Garena phát hành.
 - `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
