@@ -21,3 +21,4 @@
     - Stubby
     - Unbound
   - [NextDNS](NextDNS)
+- [Donate](Donate)
