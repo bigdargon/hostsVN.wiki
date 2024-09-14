@@ -237,6 +237,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `app.adjust.com`: Tương tự như `app.appsflyer.com`.
 - `js.monitor.azure.com`: Không thể hiển thị đầy đủ một số dịch vụ của Microsoft và hệ thống phân tích/báo cáo của Azure.
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
+- `measure.office.com`: Office không thể kiểm tra kết nối internet do chặn tên miền `sdwan.measure.office.com` (CNAME của các tên miền `connectivity-test.usercontent.microsoft, connectivity-test.static.microsoft, connectivity-test.cloud.microsoft`)
 - `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
