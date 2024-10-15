@@ -1,4 +1,6 @@
-Bài viết hướng dẫn cách kiểm tra hiệu năng phân giải của máy chủ DNS.
+Bài viết hướng dẫn cách kiểm tra hiệu năng phân giải của máy chủ DNS. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách [<ở đây>](https://github.com/bigdargon/hostsVN/wiki/Donate). Cám ơn!
+
+> Với trình độ tiếng Anh ít ỏi và kiến thức hạn hẹp nên bài viết sẽ không thể tránh khỏi nhiều thiếu sót. Nếu có vấn đề gì sai sót trong quá trình viết bài, vui lòng cho mình biết để chỉnh sửa.
 - Việc ping đến máy chủ không đánh giá hoàn toàn hiệu năng phân giải của máy chủ DNS.
 - Máy chủ DNS phân giải tên miền nhanh hay chậm phụ thuộc vào:
   - Số lượng thiết bị kết nối đến máy chủ DNS.
