@@ -1,4 +1,4 @@
-Bài viết dưới đây hướng dẫn cách chặn quảng cáo trên hệ điều hành iOS bằng Adguard Free. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách vào Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
+Bài viết dưới đây hướng dẫn cách chặn quảng cáo trên hệ điều hành iOS bằng Adguard Free. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách [<ở đây>](https://github.com/bigdargon/hostsVN/wiki/Donate). Cám ơn!
 
 1. [Giới thiệu](https://github.com/bigdargon/hostsVN/wiki/Adguard#gi%E1%BB%9Bi-thi%E1%BB%87u)
 2. [Chuẩn bị](https://github.com/bigdargon/hostsVN/wiki/Adguard#chu%E1%BA%A9n-b%E1%BB%8B)
