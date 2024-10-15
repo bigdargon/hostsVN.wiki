@@ -1,4 +1,4 @@
-Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch vụ DNS có tên NextDNS. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách vào Shopee [<tại đây>](http://gg.gg/hvnsp). Cám ơn!
+Bài viết dưới đây giới thiệu và hướng dẫn sử dụng dịch vụ DNS có tên NextDNS. Nếu thấy bài viết hữu ích, hãy ủng hộ dự án bằng cách [<ở đây>](https://github.com/bigdargon/hostsVN/wiki/Donate). Cám ơn!
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/nextdns.jpg)
 
