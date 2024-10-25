@@ -48,7 +48,7 @@ Bước 6: Tại màn hình `Setting` chọn `Import DNS rules`
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B06.jpg)
 
-Bước 7: Dán địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/wildcard.txt vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
+Bước 7: Dán địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt vào trường `DOMAIN LIST LOCATION`, kiểm tra dòng `ASSGIN TO IP/GROUP` có đúng dãy IP mà bạn đã thêm ở `Bước 5` chưa? Nếu đã đúng chọn `Done` để ứng dụng bắt đầu thêm tên miền
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN/gh-pages/wiki/img_Adblock_B07.jpg)
 
