@@ -449,29 +449,27 @@ B4: Nhấn Apply để lưu lại
 
 B1: Truy cập https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` để đăng ký.
 
-B2: Nếu sử dụng Viettel (hoặc mạng khác bị chậm) > vào tab `Setting` > tắt `Anonymized EDNS Client Subnet`.
-
-B3: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
+B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
 
 * Cấu hình chặn **cơ bản**:
 
-B4: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee.
+B3: Bật thêm `Allow Affiliate & Tracking Links` để nhấn được vào các đường dẫn trong kết quả tìm kiếm google hay các liên kết tiếp thị như lazada/shopee.
 
-B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+B4: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
 * Cấu hình chặn **nghiêm ngặt**:
 
-B4: Qua tab `Parental Control` > tại mục `Categories` > thêm `Gambling` để chặn các nội dung cờ bạc.
+B3: Qua tab `Parental Control` > tại mục `Categories` > thêm `Gambling` để chặn các nội dung cờ bạc.
 
-B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+B4: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
 * Cấu hình cho **trẻ em**:
 
-B4: Qua tab `Parental Control` > tại mục `Categories` > thêm `Porn` để chặn nội dung khiêu dâm và `Gambling` để chặn các nội dung cờ bạc.
+B3: Qua tab `Parental Control` > tại mục `Categories` > thêm `Porn` để chặn nội dung khiêu dâm và `Gambling` để chặn các nội dung cờ bạc.
 
-B5: Bật `SafeSearch` để kích hoạt chế độ an toàn của các bộ máy tìm kiếm. Có thể bật thêm `YouTube Restricted Mode` nếu muốn bật chế độ an toàn dành cho Youtube.
+B4: Bật `SafeSearch` để kích hoạt chế độ an toàn của các bộ máy tìm kiếm. Có thể bật thêm `YouTube Restricted Mode` nếu muốn bật chế độ an toàn dành cho Youtube.
 
-B6: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
+B5: Chuyển qua tab `Setup` > Cài đặt theo hướng dẫn ở `Setup Guide`.
 
 # Câu hỏi thường gặp
 
