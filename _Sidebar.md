@@ -7,9 +7,7 @@
   - [Surge (iOS)](Surge)
   - [Android](Android)
   - [FAQ](FAQ)
-- Privacy
-  - Extensions
-  - [Opt out](Opt-out)
+- [Donate](Donate)
 - [DNS](DNS)
   - [EDNS](EDNS)
   - [DNS Encryption](DNS-Encryption)
@@ -21,4 +19,6 @@
     - Stubby
     - Unbound
   - [NextDNS](NextDNS)
-- [Donate](Donate)
+- Privacy
+  - Extensions
+  - [Opt out](Opt-out)
