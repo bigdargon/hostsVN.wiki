@@ -7,7 +7,6 @@
   - [Surge (iOS)](Surge)
   - [Android](Android)
   - [FAQ](FAQ)
-- [Donate](Donate)
 - [DNS](DNS)
   - [EDNS](EDNS)
   - [DNS Encryption](DNS-Encryption)
@@ -22,3 +21,4 @@
 - Privacy
   - Extensions
   - [Opt out](Opt-out)
+- [Donate](Donate)
