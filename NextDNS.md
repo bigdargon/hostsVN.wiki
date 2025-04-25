@@ -218,6 +218,7 @@ Danh sách tên miền tham khảo chặn:
 - `ep2.facebook.com` và `ep7.facebook.com` (hoặc các tên miền `ep*.facebook.com` tương tự): Facebook mở rộng hệ thống theo dõi hành vi (loại ứng dụng/trò chơi, tần suất sử dụng, thời gian sử dụng,.. để không ảnh hưởng bởi hệ chống từ chối theo dõi của Apple và Google) bằng tên miền mới để hiển thị các quảng cáo và chia sẻ cho bên thứ 3.
 - `dns.ladipage.com`: Tên miền CNAME thường được các doanh nghiệp sử dụng để chạy quảng cáo chương trình, thông tin doanh nghiệp. Đôi khi, các đối tượng lừa đảo cũng sử dụng CNAME vào các chiến dịch lừa đảo.
 - `dns.webcake.io`: Tương tự như `dns.ladipage.com`.
+- `invl.io`: Tên miền liên kết tiếp thị được chèn trong các player xem video.
 
 > Các trên miền tham khảo dựa trên kinh nghiệm sử dụng, không bắt buộc phải thêm tất cả.
 
@@ -244,6 +245,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
 - `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
+- `wsapi.master.live`: App Nimo TV không hoạt động.
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
