@@ -243,7 +243,6 @@ Danh sách tên miền tham khảo bỏ qua:
 - `measure.office.com`: Office không thể kiểm tra kết nối internet do chặn tên miền `sdwan.measure.office.com` (CNAME của các tên miền `connectivity-test.usercontent.microsoft, connectivity-test.static.microsoft, connectivity-test.cloud.microsoft`)
 - `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
-- `gecko-sg.byteoversea.com`: Không thể vào mục tìm kiếm trong ứng dụng Capcut.
 - `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
 - `wsapi.master.live`: App Nimo TV không hoạt động.
 
