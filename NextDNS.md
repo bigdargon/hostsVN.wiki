@@ -246,6 +246,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
 - `wsapi.master.live`: App Nimo TV không hoạt động.
+- `dd.garena.com`: Không thể đăng nhập các dịch vụ/game của Garena.
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
