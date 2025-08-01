@@ -240,7 +240,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `app.adjust.com`: Tương tự như `app.appsflyer.com`.
 - `js.monitor.azure.com`: Không thể hiển thị đầy đủ một số dịch vụ của Microsoft và hệ thống phân tích/báo cáo của Azure.
 - `c.office.com`: Các trang biểu mẫu Office có sử dụng bộ đếm giời gian không thể nhấn Bắt đầu. VD: Học sinh/sinh viên làm bài trắc nghiệm trực tuyến.
-- `measure.office.com`: Office không thể kiểm tra kết nối internet do chặn tên miền `sdwan.measure.office.com` (CNAME của các tên miền `connectivity-test.usercontent.microsoft, connectivity-test.static.microsoft, connectivity-test.cloud.microsoft`)
+- `measure.office.com`: Office không thể kiểm tra kết nối internet do chặn tên miền `sdwan.measure.office.com` (CNAME của các tên miền `connectivity-test.usercontent.microsoft`, `connectivity-test.static.microsoft`, `connectivity-test.cloud.microsoft`)
 - `click.discord.com`: Không thể đăng nhập và xác minh trong Discord.
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
@@ -309,7 +309,7 @@ Tên miền được bỏ qua bởi tính năng `Allow Affiliate & Tracking Link
 
 ![](https://pbs.twimg.com/media/EakFw7qWsAAhVS1?format=jpg&name=4096x4096)
 
-- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp mạng chậm (thường gặp ở mạng Viettel), **tắt** sẽ khắc phục được.
+- Anonymized EDNS Client Subnet (mặc định bật): Tính năng này giống như ECS của Google DNS, OpenDNS, Quad9 ECS nhưng khác biệt ở chỗ là ECS gửi đi là ẩn danh giúp client không bị lộ IP với máy chủ DNS quản lý. Trong trường hợp mạng chậm khi gửi ECS, **tắt** sẽ khắc phục được.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/9.2.%20EDNS%20ON.png)
 
@@ -454,7 +454,7 @@ B4: Nhấn Apply để lưu lại
 
 B1: Truy cập https://nextdns.io/?from=s2a4jt7q > chọn `my.nextdns.io` để đăng ký.
 
-B2: Qua tab `Privacy` > thêm 2 Blocklist `hostsVN` và `AdGuard DNS filter`.
+B2: Qua tab `Privacy` > thêm 2 danh sách chặn `hostsVN` và `AdGuard DNS filter`.
 
 * Cấu hình chặn **cơ bản**:
 
