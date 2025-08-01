@@ -235,7 +235,6 @@ Danh sách tên miền tham khảo bỏ qua:
 - `imasdk.googleapis.com`: Tên miền tích hợp bộ SDK hiển thị quảng cáo của Google trong các player phát video. Nếu player thông báo đang sử dụng chặn quảng cáo, hãy thử bỏ qua tên miền này.
 - `pagead2.googlesyndication.com`: Một số trang web kiểm tra kết nối đến tên miền này để phát hiện chặn quảng cáo, bỏ qua nếu hiện cảnh báo yêu cầu tắt chặn quảng cáo. Lưu ý, **chỉ nên bật** khi gặp các trang web phát hiện chặn quảng cáo bằng DNS, **cần phải tắt** tên miền này sau khi đã vượt qua cảnh báo do các quảng cáo, theo dõi của Google trong các ứng dụng, trang web đều phân phối qua tên miền này.
 - `googletagmanager.com`: Tương tự như `pagead2.googlesyndication.com`.
-- `html-load.com`: Tên miền kiểm tra kết nối ở một số trang (như `dictionary.cambridge.org`,..), tương tự như `pagead2.googlesyndication.com`
 - `analytics.google.com`: Một số ứng dụng dừng hoạt động khi không tải được tên miền này.
 - `app.appsflyer.com`: Một số nhà phát triển ứng dụng theo dõi số lượt nhấp chuột, cài đặt nên chèn đường dẫn ẩn thông qua dịch vụ của Appsflyer. VD: Nút tải game ở trang web game Liên Quân.
 - `app.adjust.com`: Tương tự như `app.appsflyer.com`.
@@ -246,6 +245,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
 - `wsapi.master.live`: App Nimo TV không hoạt động.
+- `html-load.com`: Tên miền kiểm tra kết nối ở một số trang (như `dictionary.cambridge.org`,..) để phát hiện đang chặn quảng cáo.
 - `dd.garena.com`: Không thể đăng nhập các dịch vụ/game của Garena.
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
