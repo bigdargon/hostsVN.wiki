@@ -215,7 +215,7 @@ Khu vực cấu hình quản lý dành cho phụ huynh
 Danh sách tên miền tham khảo chặn:
 
 - `connect.facebook.net` & `connect.facebook.com`: Tên miền theo dõi hành vi, thói quen của Facebook được ẩn ở các trang báo, thương mại điện tử,  hay bất kỳ trang web được nhúng vào. Nếu bật các ứng dụng, trò chơi nhúng nút `Kết nối bằng Faceook`, cũng như các bình luận Facebook ở các trang web sẽ bị chặn.
-- `ep2.facebook.com` và `ep7.facebook.com` (hoặc các tên miền `ep*.facebook.com` tương tự): Facebook mở rộng hệ thống theo dõi hành vi (loại ứng dụng/trò chơi, tần suất sử dụng, thời gian sử dụng,.. để không ảnh hưởng bởi hệ chống từ chối theo dõi của Apple và Google) bằng tên miền mới để hiển thị các quảng cáo và chia sẻ cho bên thứ 3.
+- `ep1.facebook.com`, `ep2.facebook.com`, `ep6.facebook.com`, `ep7.facebook.com`, `ep8.facebook.com` và `ep9.facebook.com` (hoặc các tên miền `ep*.facebook.com` tương tự): Facebook mở rộng hệ thống theo dõi hành vi (loại ứng dụng/trò chơi, tần suất sử dụng, thời gian sử dụng,.. để không ảnh hưởng bởi hệ chống từ chối theo dõi của Apple và Google) bằng tên miền mới để hiển thị các quảng cáo và chia sẻ cho bên thứ 3.
 - `dns.ladipage.com`: Tên miền CNAME thường được các doanh nghiệp sử dụng để chạy quảng cáo chương trình, thông tin doanh nghiệp. Đôi khi, các đối tượng lừa đảo cũng sử dụng CNAME vào các chiến dịch lừa đảo.
 - `dns.webcake.io` và `dns.storecake.io`: Tương tự như `dns.ladipage.com`.
 - `invl.io` và `invl.me`: Tên miền liên kết tiếp thị được chèn trong các player xem video.
