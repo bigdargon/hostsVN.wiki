@@ -247,6 +247,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `wsapi.master.live`: App Nimo TV không hoạt động.
 - `html-load.com`: Tên miền kiểm tra kết nối ở một số trang (như `dictionary.cambridge.org`,..) để phát hiện đang chặn quảng cáo.
 - `dd.garena.com`: Không thể đăng nhập các dịch vụ/game của Garena.
+- `analytics.adjust.com`, `analytics.adjust.io`, `analytics.adjust.net.in` và `analytics.adjust.world`: Một số ứng dụng không thể đăng ký tài khoản (Ứng dụng Liobank trên iOS,..)
 
 >  Các tên miền tham khảo dựa trên các danh sách chặn được chọn ở Blocklists, không bắt buộc phải thêm hết tất cả. Nếu sử dụng các danh sách chặn khác, bạn phải biết xem Logs để xử lý các tên miền khi bị chặn gây lỗi không truy cập được trang web, ứng dụng.
 
