@@ -245,7 +245,7 @@ Danh sách tên miền tham khảo bỏ qua:
 - `za.zalo.me`: Không thể truy cập các đường dẫn trong Zalo PC.
 - `cdn.cookielaw.org`: Một số trang web sử dụng dịch vụ Cookie Law để thông báo quyền riêng tư, trang web sẽ không hoạt động được nếu bị chặn.
 - `wsapi.master.live`: App Nimo TV không hoạt động.
-- `html-load.com`: Tên miền kiểm tra kết nối ở một số trang (như `dictionary.cambridge.org`,..) để phát hiện đang chặn quảng cáo.
+- `html-load.com`, `content-loader.com`: Tên miền kiểm tra kết nối ở một số trang (như `dictionary.cambridge.org`,..) để phát hiện đang chặn quảng cáo.
 - `dd.garena.com`: Không thể đăng nhập các dịch vụ/game của Garena.
 - `analytics.adjust.com`, `analytics.adjust.io`, `analytics.adjust.net.in` và `analytics.adjust.world`: Một số ứng dụng không thể đăng ký tài khoản (Ứng dụng Liobank trên iOS,..)
 
