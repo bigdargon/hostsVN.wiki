@@ -385,9 +385,15 @@ NextDNS cung cấp máy chủ DNS công cộng, tiếp nhận và trả lời t�
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/edge.png)
 
-- Firefox: Vào Cài đặt > chọn Riêng tư & Bảo mật > tìm đến Kích hoạt DNS an toàn sử dụng > chọn Bảo vệ tối đa > Chọn nhà cung cấp chọn `NextDNS`
+- Firefox: Vào Cài đặt > chọn Riêng tư & Bảo mật > tìm đến DNS qua HTTPS chọn Cài đặt nâng cao (hoặc gõ `about:preferences#dnsOverHttps` trên thanh địa chỉ) > chọn Tuỳ chỉnh > Chọn nhà cung cấp `NextDNS`
+
+Tùy chọn Luôn cảnh báo tôi nếu DNS bảo mật không khả dụng được chọn sẵn, với ý nghĩa Firefox sẽ chỉ sử dụng DNS mà bạn đã chọn, không truy vấn qua máy chủ DNS dự phòng và hiện thông báo nếu tên miền không được tìm thấy.
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/firefox.png)
+
+Firefox ESR: Vào Cài đặt > chọn Riêng tư & Bảo mật > tìm đến Kích hoạt DNS an toàn sử dụng > chọn Bảo vệ tối đa > Chọn nhà cung cấp `NextDNS`
+
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/Browser/firefox_esr.png)
 
 ## 2. Hệ điều hành
 
@@ -442,9 +448,9 @@ https://dns2.nextdns.io/
 B3: Sửa thông số trong phần Bootstrap DNS Servers. Sử dụng các máy chủ DNS có ECS sẽ phân giải 2 tên miền ở trên tương ứng với 2 máy chủ NextDNS ở trong nước
 
 ```
-8.8.8.8
-9.9.9.11
 208.67.222.222
+9.9.9.11
+8.8.8.8
 ```
 
 ![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/NextDNS/AdguardHome/AdguardHome%20Bootstrap%20DNS%20servers.png)
