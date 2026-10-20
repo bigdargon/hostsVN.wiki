@@ -7,9 +7,8 @@ Cám ơn bạn đã có ý định quyên góp cho dự án hostsVN. Bạn có t
 
 ## Gián tiếp:
 
-> Trước khi đăng ký tài khoản (NextDNS) hay bỏ món đồ vào giỏ hàng mua sắm (Shopee), khi thực hiện thanh toán, bạn cũng đã trích 1 phần tiền thanh toán để chi trả hoa hồng cho mình.
+> Nhấn đường dẫn dịch vụ trước khi thực hiện thanh toán, bạn cũng đã trích 1 phần tiền thanh toán để chi trả hoa hồng cho mình.
 
   - NextDNS: https://nextdns.io/?from=s2a4jt7q
-  - Shopee: https://collshp.com/hostsvn
 
 Chân thành cám ơn!
